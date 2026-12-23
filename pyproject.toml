@@ -3,6 +3,8 @@ name = "conlang"
 version = "0.1.0"
 description = "Parser, glosser and vocabulary builder for a council-designed conlang"
 requires-python = ">=3.13"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = ["typer"]
 
 [project.scripts]

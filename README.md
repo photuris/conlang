@@ -39,3 +39,8 @@ uv run conlang tree "or marko we parta"             # show the parse
 uv run conlang lexicon                              # rebuild docs/lexicon.md
 scripts/check.sh                                    # every test
 ```
+
+## License
+
+- The language is under [CC BY 4.0](LICENSE-CC-BY-4.0): the documents, lexicon, texts, council record, experiment records and assets. Use it, change it and build on it, and credit "Nulsa" with a link to <https://github.com/photuris/conlang>.
+- The code is under the [MIT License](LICENSE): `src/`, `tests/`, `scripts/` and the Python files in `experiments/`.

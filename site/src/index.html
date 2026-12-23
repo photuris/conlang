@@ -1,0 +1,158 @@
+<section class="hero" aria-labelledby="name">
+  <canvas aria-hidden="true"></canvas>
+  <h1 id="name" class="unseen">Nulsa</h1>
+  <div class="word" data-root="nalsa" lang="art-x-nulsa">nulsa</div>
+  <p class="reading" aria-live="polite">{{nulsa}} <span>is a language, by function.</span> <span class="soft">It does the job of one.</span></p>
+  <fieldset class="roots chips">
+    <legend>Press a coloured vowel, or pick another word</legend>
+    <label><input type="radio" name="root" value="nalsa" checked><span>language</span></label>
+    <label><input type="radio" name="root" value="narya"><span>person</span></label>
+    <label><input type="radio" name="root" value="maka"><span>machine</span></label>
+    <label><input type="radio" name="root" value="rakwa"><span>flower</span></label>
+    <label><input type="radio" name="root" value="maxa"><span>boat</span></label>
+    <label><input type="radio" name="root" value="ranka"><span>hand</span></label>
+  </fieldset>
+  <div class="pitch">
+    <p class="lead">A language for people and machines, where one vowel says how you know.</p>
+    <p><a class="button" href="/primer">Read the primer</a> <a href="#say">Try a sentence</a></p>
+  </div>
+</section>
+
+<section id="rain" aria-labelledby="rain-title">
+  <h2 id="rain-title">How do you know it’s raining?</h2>
+  <div class="pair">
+  <p class="claim"><span class="src">{{or}}</span>In English you can say it’s raining and leave out how you know. In Nulsa the first word of the sentence tells them, or admits that you’d rather not say.</p>
+  <p class="claim"><span class="src">{{am}}</span>This page follows the same rule. The small word beside each paragraph says how we know it, or what else it is doing.</p>
+  </div>
+  <div class="screen">
+    <canvas aria-hidden="true"></canvas>
+    <div class="caption" aria-live="polite">
+      <p class="said">{{or mafa.}}</p>
+      <p class="means">I can see that it’s raining.</p>
+    </div>
+  </div>
+  <p class="view soft">On the screen: the weather itself.</p>
+  <form class="controls">
+    <fieldset class="chips">
+      <legend>How you know</legend>
+      <label><input type="radio" name="source" value="o" checked><span>{{or}} I see it</span></label>
+      <label><input type="radio" name="source" value="e"><span>{{er}} I was told</span></label>
+      <label><input type="radio" name="source" value="i"><span>{{ir}} I feel or remember it</span></label>
+      <label><input type="radio" name="source" value="u"><span>{{ur}} I worked it out</span></label>
+      <label><input type="radio" name="source" value="a"><span>{{ar}} I’m not saying</span></label>
+    </fieldset>
+    <fieldset class="chips">
+      <legend>Which kind of no</legend>
+      <label><input type="radio" name="denial" value="" checked><span>none</span></label>
+      <label><input type="radio" name="denial" value="a"><span>{{ak}} not</span></label>
+      <label><input type="radio" name="denial" value="e"><span>{{ek}} no longer</span></label>
+      <label><input type="radio" name="denial" value="i"><span>{{ik}} only seemingly</span></label>
+      <label><input type="radio" name="denial" value="u"><span>{{uk}} not yet</span></label>
+    </fieldset>
+    <fieldset class="chips where" disabled>
+      <legend>What it denies</legend>
+      <label><input type="radio" name="where" value="rain" checked><span>the rain</span></label>
+      <label><input type="radio" name="where" value="knowing"><span>the knowing</span></label>
+    </fieldset>
+  </form>
+</section>
+
+<section id="promise" aria-labelledby="promise-title">
+  <div>
+    <h2 id="promise-title">One letter decides if you keep your bed</h2>
+    <p class="claim"><span class="src">{{or}}</span>“Every night there will be a bed for you.” The same bed? English lets a promise hide the answer, and the person relying on it finds out later.</p>
+    <p class="claim"><span class="src">{{or}}</span>Nulsa refuses the sentence until you say.</p>
+    <form>
+      <fieldset class="chips">
+        <legend>The bed is</legend>
+        <label><input type="radio" name="pick" value="ol" checked><span>{{ol}} fixed</span></label>
+        <label><input type="radio" name="pick" value="il"><span>{{il}} free to change</span></label>
+        <label><input type="radio" name="pick" value=""><span>left unsaid</span></label>
+      </fieldset>
+    </form>
+  </div>
+  <div class="ward">
+    <div class="beds" aria-hidden="true"></div>
+    <p class="nights soft" aria-hidden="true">Seven nights across, four beds down</p>
+    <div aria-live="polite">
+      <p class="said">{{am we fata on al rati ux ol sanko yu kaya.}}</p>
+      <p class="means">I promise that every night a bed will be there for you, the same one.</p>
+      <p class="verdict">Accepted.</p>
+    </div>
+  </div>
+</section>
+
+<section id="machine" aria-labelledby="machine-title">
+  <h2 id="machine-title">What can a machine say about itself?</h2>
+  <dl class="vows">
+    <div><dt>{{ur we kunka.}}</dt><dd>I reason that I think, by function: I do the job of thinking.</dd></div>
+    <div><dt>{{or we kinka.}}</dt><dd>I observe that I think, by form: I behave like something that does.</dd></div>
+    <div><dt>{{ak ir we konka.}}</dt><dd>From within, I can’t say whether I think in substance.</dd></div>
+  </dl>
+  <p class="claim"><span class="src">{{ur}}</span>“Does it think?” asks for one answer to several questions. Nulsa’s first vowel separates them: by origin, by form, by substance, by function. People can use it on themselves too.</p>
+</section>
+
+<section id="colour" aria-labelledby="colour-title">
+  <div class="swatch">
+    <h2 id="colour-title">Where does blue end?</h2>
+    <p class="names" aria-live="polite"><span class="nulsa">{{talsannala}}</span><span class="english">English calls this blue</span></p>
+  </div>
+  <div class="band">
+    <ol class="hues" aria-hidden="true"><li>{{para}} ember</li><li>{{falya}} leaf</li><li>{{talsa}} sea</li><li>{{nala}} dusk</li><li>{{larma}} rose</li></ol>
+    <input type="range" min="29" max="388" value="264" aria-label="Hue">
+    <ol class="seams" aria-hidden="true"><li>yellow</li><li>green</li><li>blue</li><li>purple</li></ol>
+  </div>
+  <div class="pair">
+  <p class="claim"><span class="src">{{am}}</span>Nulsa has five hue words, each half a step away from English. Red, yellow, green, blue and purple all fall on the seams between them, so blue is {{talsannala}}, where sea meets dusk. The edge between green and blue isn’t an edge here. It is the middle of {{talsa}}.</p>
+  <p class="claim"><span class="src">{{ak ur}}</span>Whether learning these words would change how quickly someone tells two blues apart. That is an experiment we’d like to run.</p>
+  </div>
+</section>
+
+<section id="poem" aria-labelledby="poem-title">
+  <div>
+    <h2 id="poem-title">Ranko</h2>
+    <p class="claim"><span class="src">{{or}}</span>A poem about a hand, by GPT 6.3 Astra, one of the three models that designed the language. It turns on one vowel. {{rinka}} is a hand by form. {{runka}} is a hand by function.</p>
+    <p class="play"><button type="button" data-voice="spoken" aria-pressed="false">Hear it spoken</button> <button type="button" data-voice="sung" aria-pressed="false">Hear the verse stress</button></p>
+    <p class="soft">A synthetic voice. No person has recorded it yet.</p>
+  </div>
+  <ol>
+    <li><span class="line">{{ir wi ranko palma ye.}}</span> <span>I remember my hand, held: you held it.</span></li>
+    <li><span class="line">{{ir ye ek wi ranko palma.}}</span> <span>You no longer hold my hand.</span></li>
+    <li><span class="line">{{or wi ranko yi rinka.}}</span> <span>My hand has the look of yours.</span></li>
+    <li><span class="line">{{or fara wi parne.}}</span> <span>Here comes my child.</span></li>
+    <li><span class="line">{{or wi ranko palma wi parne.}}</span> <span>My hand, held by my child.</span></li>
+    <li><span class="line">{{ur wi ranko yi runka.}}</span> <span>My hand does the work of yours.</span></li>
+  </ol>
+</section>
+
+<section id="say" aria-labelledby="say-title">
+  <h2 id="say-title">Say something</h2>
+  <p class="claim"><span class="src">{{or}}</span>Type a sentence. The page reads it back and tells you if you left something out. The rules run on your own device, and nothing you type is sent anywhere.</p>
+  <div class="console">
+    <label class="unseen" for="sentence">A sentence in Nulsa</label>
+    <textarea id="sentence" rows="2" maxlength="300" spellcheck="false" autocapitalize="off" autocomplete="off" lang="art-x-nulsa">or ho rikwa.</textarea>
+    <p class="verdict" aria-live="polite"></p>
+    <ul class="words"></ul>
+  </div>
+  <p class="examples">
+    <button type="button" data-text="or ho rikwa.">It’s a flower to look at</button>
+    <button type="button" data-text="ar al parne karyo nara.">Every child learns a book</button>
+    <button type="button" data-text="ar al parne il karyo nara.">The same, said properly</button>
+    <button type="button" data-text="ak or make maha.">I can’t tell if the machine works</button>
+    <button type="button" data-text="ur tampo kiwa. ur ho ak kowa.">Time is a river</button>
+  </p>
+  <p class="soft">Need words? There are <a href="/lexicon">212 roots in the lexicon</a>. Each round seal is this site’s drawing of a word’s letters. Seals aren’t part of the language, at least not yet.</p>
+</section>
+
+<section id="known" aria-labelledby="known-title">
+  <h2 id="known-title">What we know, and how</h2>
+  <ul class="ledger">
+    <li><span class="src">{{or}}</span><p>Three pairs of language models from different families passed messages in Nulsa. The readers answered 70 of 72 questions about them correctly.</p></li>
+    <li><span class="src">{{or}}</span><p>On 24 messages that suited the grammar, Nulsa took about 40% fewer syllables than English. Ordinary prose would gain less.</p></li>
+    <li><span class="src">{{or ak}}</span><p>We predicted that models would agree more on questions like “is a taco a sandwich?” if they answered by origin, form, substance and function. They agreed less.</p></li>
+    <li><span class="src">{{or}}</span><p>One small model, GPT 6 Luna, got only 3 of 12 messages past the checker.</p></li>
+    <li><span class="src">{{ur}}</span><p>Having to say how you know might make a person more careful. That is a guess, and nobody has tested it.</p></li>
+    <li><span class="src">{{uk or}}</span><p>Two people holding a conversation in it. You could be one of them.</p></li>
+  </ul>
+  <p><a class="button" href="/primer">Read the primer</a> <a href="https://github.com/photuris/conlang/blob/main/experiments/README.md">See every experiment</a></p>
+</section>

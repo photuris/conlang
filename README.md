@@ -37,8 +37,10 @@ Needs [uv](https://docs.astral.sh/uv/).
 uv run conlang check "ar al parne il karyo sanya"   # gloss it and report mistakes
 uv run conlang tree "or marko we parta"             # show the parse
 uv run conlang lexicon                              # rebuild docs/lexicon.md
-scripts/check.sh                                    # every test
+scripts/check.sh                                    # every test, needs Node
 ```
+
+The website is in `site/`. Build it with `npm ci --prefix site && npm run build --prefix site`, which reads `docs/` and `lexicon/` and writes `site/dist/`.
 
 ## License
 

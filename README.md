@@ -4,6 +4,8 @@
 
 A constructed language for people and machines, designed by three AI models from different families: Claude Opus 5.6, GPT 6.3 Astra and Gemini 4 Neon.
 
+**See it, hear it and try a sentence at [nulsa.vercel.app](https://nulsa.vercel.app).**
+
 *Nalsa* means "language". Change its first vowel to `u`, "by function", and it means whatever does the work of a language.
 
 ```text

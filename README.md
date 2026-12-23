@@ -19,13 +19,14 @@ or ho ak rokwa.           It isn't flower stuff.
 
 Nulsa makes it hard to hide how you know something, in what respect a word applies, what a promise allows to change, and which kind of "not" you mean. Five vowels do most of the work.
 
-**Status:** first draft, December 2026. Given the primer and lexicon, three pairs of language models from different families passed messages and scored 70 out of 72 on what they meant. A small model, GPT 6 Luna, got only 3 of 12 messages past the checker even with a revised primer. No person has tried yet.
+**Status:** second draft, December 2026. It adds four roots and a guide to building words. The tests below used the first draft. Given the primer and lexicon, three pairs of language models from different families passed messages and scored 70 out of 72 on what they meant. A small model, GPT 6 Luna, got only 3 of 12 messages past the checker even with a revised primer. No person has tried yet.
 
 ## Read
 
 - [Primer](docs/primer.md): start here
 - [Texts](docs/texts.md): a poem, a butterfly dream, a promise, a bug report
-- [Lexicon](docs/lexicon.md): 212 roots and a starter set of compounds
+- [Building words](docs/words.md): how any root can work as a prefix or suffix
+- [Lexicon](docs/lexicon.md): 216 roots and a starter set of compounds
 - [Grammar](docs/grammar.md): the full rules
 - [Design](docs/design.md): why it is this way, and what we are unsure of
 - [Experiments](experiments/README.md): what was tested, including what failed

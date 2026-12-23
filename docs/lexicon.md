@@ -103,6 +103,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `rata` | night | Hindi *rāt* |
 | `fasa` | year | Finnish *vuosi* |
 | `larya` | moment | coined |
+| `pansa` | again, repeat | Sanskrit *punas* |
 
 ## Quality
 
@@ -134,6 +135,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `taxa` | same | Russian *tozhe* |
 | `pasta` | different | Basque *beste* |
 | `palya` | whole | coined |
+| `tarsa` | opposite | Turkish *ters* |
 
 ## Sight
 
@@ -295,6 +297,8 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `ralya` | belong, have | coined |
 | `parpa` | test, check | Latin *probare* |
 | `farsa` | copy | coined |
+| `talya` | worthy, deserve | Irish *tuill* |
+| `falta` | lack, absence | Spanish *falta* |
 
 ## Number
 
@@ -315,78 +319,109 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 
 | Word | Built from | Meaning |
 | --- | --- | --- |
-| `falanfata` | law-&-promise | contract, treaty |
-| `falenkata` | law-from-can | right, what the law lets you do |
-| `falyantalsa` | leaf-&-sea-hue | green, where leaf meets sea |
-| `fantenmaxa` | wind-from-boat | sailboat |
-| `farnenkapa` | return-from-joy | joy of reunion |
-| `farnontama` | return-of-hope | hope of returning |
-| `farsenkalta` | copy-from-mistake | transcription error |
-| `faskinrama` | water-like-stone | glass, crystal |
-| `fatansama` | promise-&-gift | pledge given as a gift |
-| `fawonmala` | live-of-begin | birth |
-| `kaltenmarna` | mistake-from-grief | regret, remorse |
-| `kankinmaka` | think-like-machine | stochastic mimic |
-| `kankunmaka` | think-for-machine | AI, thinking machine |
-| `karyenraspa` | book-from-answer | answer drawn from a text |
-| `karyonparta` | book-of-see | reading |
-| `karyonraspa` | book-of-answer | answer about a text |
-| `karyunnarpa` | book-for-house | library |
-| `kawunrasta` | river-for-road | bridge |
-| `lakonnaspa` | metal-of-money | coin |
-| `laninmaska` | tree-like-pattern | branching pattern |
-| `larmanpara` | rose-&-ember | red, where rose meets ember |
-| `mafenfaska` | rain-from-water | rainwater |
-| `mafunfasta` | rain-for-cloth | rainwear |
-| `mahennaspa` | work-from-money | wage, salary |
-| `mahenrafa` | work-from-friend | friend from work |
-| `makenmasa` | machine-from-say | machine-generated speech |
-| `makonkalta` | machine-of-mistake | software bug |
-| `makunfarpa` | machine-for-word | prompt, command |
-| `makunnalsa` | machine-for-language | language for machines |
-| `makuntanya` | machine-for-ask | query for a machine |
-| `malkunranta` | before-for-longing | nostalgia |
-| `malminmaska` | world-like-pattern | model, simulation |
-| `marnenlala` | grief-from-song | lament |
-| `marnennansa` | grief-from-anger | anger born of grief |
-| `marnunlala` | grief-for-song | song of consolation |
-| `marsinkalta` | true-like-mistake | hallucination, plausible falsehood |
-| `masenkaxa` | say-from-story | rumor, hearsay |
-| `maxannarpa` | boat-&-house | houseboat |
-| `maxonsana` | boat-of-part | part of a boat |
-| `maxunnarpa` | boat-for-house | boathouse |
-| `nalanlarma` | dusk-&-rose | purple, where dusk meets rose |
-| `narenkarya` | learn-from-book | notes, learned weights/record |
-| `narponfarka` | house-of-above | roof, space above a house |
-| `narpontaspa` | house-of-inside | inside of a house |
-| `narsunfaska` | drink-for-water | drinking water |
-| `narunkarya` | learn-for-book | textbook, training corpus |
-| `narunnarpa` | learn-for-house | school |
-| `narunparma` | learn-for-example | training example |
-| `naryinmasa` | person-like-say | humanlike speech |
-| `naryunnalsa` | person-for-language | human language |
-| `pahonmapa` | sea-of-edge | coastline, shore |
-| `panonkasa` | bread-of-food | sandwich, filled bread |
-| `pantuntaka` | door-for-tool | key |
-| `paranfalya` | ember-&-leaf | yellow, where ember meets leaf |
-| `parpunmansa` | test-for-measure | benchmark, metric |
-| `parpunparma` | test-for-example | test case |
-| `partenkaxa` | see-from-story | eyewitness account |
-| `rafensama` | friend-from-gift | gift from a friend |
-| `rafunsama` | friend-for-gift | gift for a friend |
-| `rakwinmarka` | flower-like-bird | butterfly |
-| `ramonnarpa` | stone-of-house | stone house |
-| `rankunfasta` | hand-for-cloth | glove |
-| `rawunransa` | bright-for-vessel | lantern, lamp |
-| `salkunpaxa` | trade-for-place | marketplace |
-| `sansonfarsa` | meaning-of-copy | translation |
-| `saryinraspa` | certain-like-answer | confident-sounding answer |
-| `talinfama` | heart-like-understand | empathy |
-| `talonraha` | heart-of-peace | serenity, inner peace |
-| `talontaya` | heart-of-hear | conscience, hearing the heart |
-| `talsannala` | sea-hue-&-dusk | blue, where sea meets dusk |
-| `tarmanfaxa` | fear-&-wonder | awe |
-| `tarminkapa` | fear-like-joy | nervous excitement |
-| `tarmonmampa` | fear-of-dream | nightmare |
-| `taskuntalta` | help-for-group | support group |
-| `tawanrarsa` | four-&-two | forty-two |
+| `falanfata` | promise-&-law | contract, treaty |
+| `falenkata` | can-from-law | right, what the law lets you do |
+| `falyantalsa` | sea-hue-&-leaf | green, where leaf meets sea |
+| `fantenmaxa` | boat-from-wind | sailboat |
+| `farnenkapa` | joy-from-return | joy of reunion |
+| `farnontama` | hope-of-return | hope of returning |
+| `farsenkalta` | mistake-from-copy | transcription error |
+| `faryontalya` | worthy-of-believe | trustworthy, worthy of trust |
+| `faskinrama` | stone-like-water | glass, crystal |
+| `faskonfalta` | lack-of-water | drought, lack of water |
+| `faskonsana` | part-of-water | drop of water |
+| `faskunpanta` | door-for-water | tap, door for water |
+| `faskunrasta` | road-for-water | canal, road for water |
+| `fatansama` | gift-&-promise | pledge given as a gift |
+| `fawonmala` | begin-of-live | birth |
+| `kaltenmarna` | grief-from-mistake | regret, remorse |
+| `kankinmaka` | machine-like-think | stochastic mimic |
+| `kankunmaka` | machine-for-think | AI, thinking machine |
+| `karyenraspa` | answer-from-book | answer drawn from a text |
+| `karyonfama` | understand-of-book | understanding of a text |
+| `karyonparta` | see-of-book | reading |
+| `karyonraspa` | answer-of-book | answer about a text |
+| `karyunnarpa` | house-for-book | library |
+| `kasonfalta` | lack-of-food | food shortage |
+| `kasunransa` | vessel-for-food | food container: lunchbox, flour jar |
+| `kawunrasta` | road-for-river | bridge |
+| `lakonnaspa` | money-of-metal | coin |
+| `lalunnarya` | person-for-song | singer |
+| `laninmaska` | pattern-like-tree | branching pattern |
+| `lankontarsa` | opposite-of-long | short |
+| `larmanpara` | ember-&-rose | red, where rose meets ember |
+| `latanmarka` | bird-&-small | little bird |
+| `mafenfaska` | water-from-rain | rainwater |
+| `mafunfasta` | cloth-for-rain | rainwear |
+| `mahennaspa` | money-from-work | wage, salary |
+| `mahenrafa` | friend-from-work | friend from work |
+| `makenmasa` | say-from-machine | machine-generated speech |
+| `makonkalta` | mistake-of-machine | software bug |
+| `makunfarpa` | word-for-machine | prompt, command |
+| `makunnalsa` | language-for-machine | language for machines |
+| `makuntanya` | ask-for-machine | query for a machine |
+| `malkunranta` | longing-for-before | nostalgia |
+| `malminmaska` | pattern-like-world | model, simulation |
+| `markenparna` | child-from-bird | chick, young of a bird |
+| `markontalta` | group-of-bird | flock of birds |
+| `marnenlala` | song-from-grief | lament |
+| `marnennansa` | anger-from-grief | anger born of grief |
+| `marnunlala` | song-for-grief | song of consolation |
+| `marsinkalta` | mistake-like-true | hallucination, plausible falsehood |
+| `marsontarsa` | opposite-of-true | false |
+| `masenkaxa` | story-from-say | rumor, hearsay |
+| `maskenkalta` | mistake-from-pattern | overfitting, a mistake made from a pattern |
+| `maxannarpa` | house-&-boat | houseboat |
+| `maxonsana` | part-of-boat | part of a boat |
+| `maxunnarpa` | house-for-boat | boathouse |
+| `nalanlarma` | rose-&-dusk | purple, where dusk meets rose |
+| `nanontarsa` | opposite-of-beautiful | ugly |
+| `narenkarya` | book-from-learn | notes, learned weights/record |
+| `narponfarka` | above-of-house | roof, space above a house |
+| `narpontaspa` | inside-of-house | inside of a house |
+| `narsunfaska` | water-for-drink | drinking water |
+| `narunkarya` | book-for-learn | textbook, training corpus |
+| `narunnarpa` | house-for-learn | school |
+| `narunparma` | example-for-learn | training example |
+| `naryinmasa` | say-like-person | humanlike speech |
+| `naryunnalsa` | language-for-person | human language |
+| `pahonmapa` | edge-of-sea | coastline, shore |
+| `pakwunpaxa` | place-for-sleep | place to sleep |
+| `panonkasa` | food-of-bread | sandwich, filled bread |
+| `pantuntaka` | tool-for-door | key |
+| `panyontarsa` | opposite-of-many | few |
+| `paranfalya` | leaf-&-ember | yellow, where ember meets leaf |
+| `parnenlala` | song-from-child | song by a child |
+| `parninlala` | song-like-child | childlike song |
+| `parnonlala` | song-of-child | song about a child |
+| `parnunkaryunnarpa` | house-for-book-for-child | children's library |
+| `parnunlala` | song-for-child | song for a child |
+| `parpenfarya` | believe-from-test | trust earned by testing |
+| `parpunmansa` | measure-for-test | benchmark, metric |
+| `parpunparma` | example-for-test | test case |
+| `partenkaxa` | story-from-see | eyewitness account |
+| `partontalya` | worthy-of-see | worth seeing |
+| `rafensama` | gift-from-friend | gift from a friend |
+| `rafunsama` | gift-for-friend | gift for a friend |
+| `rakwinmarka` | bird-like-flower | butterfly |
+| `ralsuntaka` | tool-for-cut | cutting tool: knife, scissors |
+| `ramonnarpa` | house-of-stone | stone house |
+| `rankunfasta` | cloth-for-hand | glove |
+| `raskontarsa` | opposite-of-heavy | light in weight |
+| `rawunransa` | vessel-for-bright | lantern, lamp |
+| `salkunnarya` | person-for-trade | merchant, trader |
+| `salkunpaxa` | place-for-trade | marketplace |
+| `salyontarsa` | opposite-of-strong | weak |
+| `sansonfarsa` | copy-of-meaning | translation |
+| `saryinraspa` | answer-like-certain | confident-sounding answer |
+| `talinfama` | understand-like-heart | empathy |
+| `talonfata` | promise-of-heart | personal vow, promise of the heart |
+| `talonraha` | peace-of-heart | serenity, inner peace |
+| `talontaya` | hear-of-heart | conscience, hearing the heart |
+| `talsannala` | dusk-&-sea-hue | blue, where sea meets dusk |
+| `taltonkufa` | head(by-function)-of-group | leader, head of a group by function |
+| `tarmanfaxa` | wonder-&-fear | awe |
+| `tarminkapa` | joy-like-fear | nervous excitement |
+| `tarmonmampa` | dream-of-fear | nightmare |
+| `taskuntalta` | group-for-help | support group |
+| `tawanrarsa` | two-&-four | forty-two |

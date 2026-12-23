@@ -36,7 +36,7 @@ Never leave a noun in its dictionary form. There is no "the" or "a", no plural a
 
 **Pronouns** are one consonant and the same last vowel. `w-` is I or we, `y-` is you, `h-` is the topic, `x-` asks who or what. So `we` I (doing), `wo` me, `wu` to me, `wi` my.
 
-**Compounds** join roots with `n`. The vowel before the `n` says how they relate: `parnunkarya` is a book for children, `parnenkarya` a book from children, `parnonkarya` a book of (about) children.
+**Compounds** join roots with `n`. The vowel before the `n` says how they relate: `parnunkarya` is a book for children, `parnenkarya` a book from children, `parnonkarya` a book of (about) children. This is how Nulsa makes most of its words, and you can make your own: see [Building words](words.md).
 
 ## Sentences
 

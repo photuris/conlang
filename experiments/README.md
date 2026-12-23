@@ -122,3 +122,20 @@ A count over the 84 different example sentences in `docs/`, with no subjects. Na
 Stressing the last vowel gives more variety, because most words leave the respect vowel as `a`. We wrote these examples ourselves, so other texts may differ. The count says nothing about which rule people prefer or hear better.
 
 Run `PYTHONPATH=tests uv run python experiments/stress.py`.
+
+## 8. Can newcomers build words from the guide?
+
+**Method.** Models that had never seen the language read the primer, a draft of [Building words](../docs/words.md) and the list of roots. They chose the meaning of 12 words and sentences from four options each, and wrote 8 of their own. None of the 20 appeared in what they read. A fourth model got the questions without the guide.
+
+| Reader | Understood | Built |
+| --- | --- | --- |
+| Claude Haiku 5.5 | 12/12 | 8/8 |
+| Kimi K3 | 12/12 | 8/8 |
+| GPT 6 Luna | 11/12 | 3/8 |
+| DeepSeek V4 Pro, no guide | 9/12 | not asked |
+
+**Result.** Two of three could build words at once. Luna made five construction errors. Two were impossible shapes, `laspanutaka` and `lalao`. Three were legal words that meant something else: `rafonrarka` is a thing of a friend, not a group, `makannarpa` is a house that is also a machine, not the reverse, and `saltontarsa` is the opposite of sweet, not of clear. We then added the numbered steps to the guide and have not tested whether they help.
+
+**Caution.** The first half is weak evidence. A model with no guide got 9 of 12 from the wording of the options, where blind chance is 3. We made the same mistake in experiment 4, set A. The second half cannot be guessed that way.
+
+Run `uv run python experiments/score_word_building.py`.

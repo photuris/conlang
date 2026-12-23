@@ -81,10 +81,10 @@ def gloss_word(word: Word) -> str:
         return word.text
     if word.kind == "pronoun":
         return f"{PERSON[word.text[0]]}.{ROLE[word.ending]}"
-    parts = word.roots
-    joined = "".join(f"{gloss_root(p)}-{LINK[p[-1]]}-" for p in parts[:-1])
+    head, *rest = reversed(word.roots)
+    joined = "".join(f"-{LINK[p[-1]]}-{gloss_root(p)}" for p in rest)
 
-    return f"{joined}{gloss_root(parts[-1])}.{ROLE[word.ending]}"
+    return f"{gloss_root(head)}{joined}.{ROLE[word.ending]}"
 
 
 def gloss(text: str) -> str:

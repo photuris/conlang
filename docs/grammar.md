@@ -69,7 +69,7 @@ A respect says how a word applies. It does not say the word fails to apply in ot
 
 ### Links
 
-The link vowel states how the first root relates to the second. The second root is the head and carries the ending. A respect can be marked on either root.
+The link vowel states how the first root relates to the second. The second root is the head and carries the ending. With three roots or more, join from the left: `parnunkaryunnarpa` is a house for [books for children]. A respect can be marked on any root. [Building words](words.md) shows how to make your own.
 
 ## Particles
 
@@ -149,6 +149,10 @@ Further conditions:
 | To say | Use | Example |
 | --- | --- | --- |
 | can, want to, try to, about one's own act | the word in `-i` before the predicate | `or parne kati pakwa` the child can sleep |
+| begin, continue, do again, do mistakenly | `mali`, `sarmi`, `pansi`, `kalti` before the predicate | `or parne mali pakwa` the child falls asleep |
+| can be done | `kati` before the predicate, with nobody named as doing it | `ar kaso kati fanka` the food can be eaten |
+| the opposite | an `-on-` compound with `tarsa` | `lankontarsa` short |
+| put back as it was | `farna` with the earlier state in `-u` | `um ye taha on ul karyo malki masku farna` please return this text to its earlier form |
 | want or know that something is so | `on` clause | `ir we naha on ye mana` I want you to stay |
 | before, now, after | a setting or a quality | `ir we malki parta` I saw |
 | in, on, under | an `-on-` compound with a place word, in `-i` | `or marko narponfarki pakwa` the bird sleeps above the house |

@@ -50,7 +50,8 @@ def votes() -> dict[str, str]:
 
 
 def score() -> None:
-    ballots, words = votes(), meanings()
+    ballots = votes()
+    words = meanings()[: len(next(iter(ballots.values())))]
     pairs = list(itertools.combinations(ballots.values(), 2))
     same = sum(x == y for a, b in pairs for x, y in zip(a, b, strict=True)) / (
         len(pairs) * len(words)

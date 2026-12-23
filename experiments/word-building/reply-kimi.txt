@@ -1,0 +1,20 @@
+A1 b
+A2 a
+A3 d
+A4 c
+A5 b
+A6 a
+A7 d
+A8 c
+A9 b
+A10 d
+A11 a
+A12 c
+B1 laspuntaka
+B2 rafontalta
+B3 narpanmaka
+B4 lawontalya
+B5 salontarsa
+B6 um ye pansi tanya
+B7 ar lalo kati taya
+B8 makunlalo

@@ -17,3 +17,6 @@ feeling: love; fear; joy; grief; anger; hope; wonder; calm; shame; longing
 society: law, rule; duty; trade; peace
 abstract: thing; event; way, manner; part; kind, type; pattern; measure, amount; problem; goal; world; reason; example; certain, sure; likely; surpass, be more than; exist; belong, have; test, check; copy
 number: zero; one; two; three; four; five; six; seven; eight; nine
+quality: opposite
+time: again, repeat
+abstract: worthy, deserve; lack, absence

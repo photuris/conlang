@@ -17,9 +17,9 @@ This is also a list of what goes wrong between people and AI systems. "The tests
 
 | Source | What we took | What we did with it |
 | --- | --- | --- |
-| Esperanto | Lego words, the table of correlatives | Compounds state how their parts relate, so a boathouse and a houseboat cannot be confused. The table of small words is a grid of vowels and consonants. |
+| Esperanto | Lego words, the table of correlatives | Any root can be an affix, and compounds state how their parts relate, so a boathouse and a houseboat cannot be confused. The table of small words is a grid of vowels and consonants. |
 | Lojban | Every sentence has one parse, vocabulary built by computer | Kept both. Dropped numbered argument slots, which are hard to memorise, for five endings that never change. |
-| Toki Pona | A small vocabulary that nudges thought | 212 roots, but precise ones. |
+| Toki Pona | A small vocabulary that nudges thought | 216 roots, but precise ones. |
 | Ithkuil | Meaning packed into grammar | Only as much as fits in two vowels. |
 | Quenya | Open syllables, liquids and nasals, the linking *n* | The sound of the whole language. |
 | Arabic and Hebrew | Consonants hold the concept, vowels shift it | Every root is two consonant slots. The first vowel says in what respect, the last says what part. |
@@ -87,6 +87,8 @@ Details are in the [experiment log](../experiments/README.md).
 - **Neon:** natural origin and official status should not share `e`. A tomato is a fruit by growth and a vegetable by court ruling, and Nulsa calls both "origin".
 - **Neon:** the language should have a short hedge. Doubt now takes ordinary words such as `kalsa`, likely, and that is too long for something people should do often.
 - **Astra:** speakers may hear `il` as "must differ" when it means "may differ". If that happens in practice, the language has created the planning error it was built to prevent.
+- **Astra:** draft 2 should have added three roots and left the fourth place open. `falta`, lack, took it.
+- **Astra:** dignity should not be built from `talya`, worthy, because worth suggests something earned. The council agreed, so the word is still missing.
 - **Opus:** all of this has been tested on language models. The first person to try to hold a conversation will find things we did not.
 
 ## Next
@@ -94,6 +96,7 @@ Details are in the [experiment log](../experiments/README.md).
 1. Put it in front of a person. An hour with the primer will teach us more than another round of models.
 2. Record a human voice, and check that listeners can tell the light pronouns `we` and `wo` apart. Say `or we yo parta` and `or wo ye parta` in a noisy room and ask who saw whom. The samples in `assets/audio/` are synthetic.
 3. Test whether anyone hears `il` as "must differ".
-4. Settle "fixed per child". One learner wrote `ol sanko ox parne`, a fixed bed for each child, which the rules forbid in favour of `il sanko ox parne`. Its reader understood it anyway. The learner may have the better idea.
-5. Grow the vocabulary where the texts ran out: *free*, *dignity*, *read*, kin terms, weather, the body.
-6. Decide whether official status deserves its own marking.
+4. Give the commonest opposites roots of their own. `lankontarsa`, short, is four syllables, and it begins with the same `lank-` as `lanka`, the word it reverses. Test whether listeners confuse them.
+5. Settle "fixed per child". One learner wrote `ol sanko ox parne`, a fixed bed for each child, which the rules forbid in favour of `il sanko ox parne`. Its reader understood it anyway. The learner may have the better idea.
+6. Grow the vocabulary where the texts ran out: *free*, *dignity*, *read*, kin terms, weather, the body.
+7. Decide whether official status deserves its own marking.

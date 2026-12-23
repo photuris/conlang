@@ -42,7 +42,7 @@ uv run conlang lexicon                              # rebuild docs/lexicon.md
 scripts/check.sh                                    # every test, needs Node
 ```
 
-The website is in `site/`. Build it with `npm ci --prefix site && npm run build --prefix site`, which reads `docs/` and `lexicon/` and writes `site/dist/`.
+The website is in `site/`. Build it with `npm ci --prefix site && npm run build --prefix site`, which reads `docs/` and `lexicon/` and writes `site/dist/`. Vercel publishes every push to `main`.
 
 ## License
 

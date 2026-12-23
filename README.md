@@ -1,5 +1,41 @@
 <img src="assets/icon.svg" width="64" height="64" alt="">
 
-# conlang
+# Nulsa
 
-Created in [T3 Code](https://t3.codes).
+A constructed language for people and machines, designed by three AI models from different families: Claude Opus 5.6, GPT 6.3 Astra and Gemini 4 Neon.
+
+*Nalsa* means "language". Change its first vowel to `u`, "by function", and it means whatever does the work of a language.
+
+```text
+or marko we parta.        I see a bird. (I perceived it myself.)
+er marko parta.           I'm told a bird was seen.
+or ak mafa.               I see that it isn't raining.
+ak or mafa.               From looking, I can't say whether it's raining.
+or ho rikwa.              It's a flower to look at.
+or ho ak rokwa.           It isn't flower stuff.
+```
+
+Nulsa makes it hard to hide how you know something, in what respect a word applies, what a promise allows to change, and which kind of "not" you mean. Five vowels do most of the work.
+
+**Status:** first draft, December 2026. Given the primer and lexicon, three pairs of language models from different families passed messages and scored 70 out of 72 on what they meant. A small model, GPT 6 Luna, got only 3 of 12 messages past the checker even with a revised primer. No person has tried yet.
+
+## Read
+
+- [Primer](docs/primer.md): start here
+- [Texts](docs/texts.md): a poem, a butterfly dream, a promise, a bug report
+- [Lexicon](docs/lexicon.md): 212 roots and a starter set of compounds
+- [Grammar](docs/grammar.md): the full rules
+- [Design](docs/design.md): why it is this way, and what we are unsure of
+- [Experiments](experiments/README.md): what was tested, including what failed
+- [Council record](council/): the proposals, attacks and rulings, unedited
+
+## Use
+
+Needs [uv](https://docs.astral.sh/uv/).
+
+```bash
+uv run conlang check "ar al parne il karyo sanya"   # gloss it and report mistakes
+uv run conlang tree "or marko we parta"             # show the parse
+uv run conlang lexicon                              # rebuild docs/lexicon.md
+scripts/check.sh                                    # every test
+```

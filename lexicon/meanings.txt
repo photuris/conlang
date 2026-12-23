@@ -1,0 +1,19 @@
+people: person; child; parent; friend; group; self, identity
+body: body; head; hand; eye; mouth; heart, feeling centre
+living: animal; bird; fish; tree; flower; seed
+nature: sun; moon; star; sky; earth, ground; water; fire; wind, air; stone; sea; river; mountain; rain; metal
+made: house; door; road, path; tool; boat; food; bread; cloth, clothing; book, text; picture; bed; vessel, container; machine; thread, line; money; gift
+space: place; inside; outside; above; below; near; far; edge, border; middle
+time: time; now; before, past; after, future; day; night; year; moment
+quality: big; small; long; hot; cold; new; old; good; bad; beautiful; true; strong; heavy; soft; hard; fast; slow; full; empty; sweet; sharp; clear; many; same; different; whole
+sight: bright, light; dark; ember, the hue between red and yellow; leaf, the hue between yellow and green; sea-hue, the hue between green and blue; dusk, the hue between blue and purple; rose, the hue between purple and red
+motion: go; come; stay; return; fall; rise; flow; carry; send
+deed: give; take; hold; make; break; open; close; eat; drink; cut; join; divide; build; hide; search; find; lose; use; work; play; help; fight; dance
+life: live; die; sleep; grow
+change: begin; end; change; become; cause to be; continue
+mind: see; hear; touch; know; think; remember; forget; understand; doubt; believe, trust; choose; want; need; can, be able; try; learn; count; dream
+speech: say; ask; answer; name; word; language; story; song; promise; meaning; mistake
+feeling: love; fear; joy; grief; anger; hope; wonder; calm; shame; longing
+society: law, rule; duty; trade; peace
+abstract: thing; event; way, manner; part; kind, type; pattern; measure, amount; problem; goal; world; reason; example; certain, sure; likely; surpass, be more than; exist; belong, have; test, check; copy
+number: zero; one; two; three; four; five; six; seven; eight; nine

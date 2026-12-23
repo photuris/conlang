@@ -1,0 +1,226 @@
+Use no tools beyond reading this file, and work only from what is written here.
+
+For each concept below, decide which ONE respect people mainly rely on when
+they judge whether something really is that kind of thing.
+
+a = all round: everything taken together, no single respect stands out
+e = by origin: where it came from, birth, making, or an official act
+i = by form: how it looks, sounds, feels or behaves
+o = by substance: what it is made of, its inner stuff
+u = by function: the job it does, what it is for
+
+Reply with one line per concept: its number, a space and one letter. No other
+text. Give every number from 1 to 212.
+
+1. person
+2. child
+3. parent
+4. friend
+5. group
+6. self, identity
+7. body
+8. head
+9. hand
+10. eye
+11. mouth
+12. heart, feeling centre
+13. animal
+14. bird
+15. fish
+16. tree
+17. flower
+18. seed
+19. sun
+20. moon
+21. star
+22. sky
+23. earth, ground
+24. water
+25. fire
+26. wind, air
+27. stone
+28. sea
+29. river
+30. mountain
+31. rain
+32. metal
+33. house
+34. door
+35. road, path
+36. tool
+37. boat
+38. food
+39. bread
+40. cloth, clothing
+41. book, text
+42. picture
+43. bed
+44. vessel, container
+45. machine
+46. thread, line
+47. money
+48. gift
+49. place
+50. inside
+51. outside
+52. above
+53. below
+54. near
+55. far
+56. edge, border
+57. middle
+58. time
+59. now
+60. before, past
+61. after, future
+62. day
+63. night
+64. year
+65. moment
+66. big
+67. small
+68. long
+69. hot
+70. cold
+71. new
+72. old
+73. good
+74. bad
+75. beautiful
+76. true
+77. strong
+78. heavy
+79. soft
+80. hard
+81. fast
+82. slow
+83. full
+84. empty
+85. sweet
+86. sharp
+87. clear
+88. many
+89. same
+90. different
+91. whole
+92. bright, light
+93. dark
+94. ember, the hue between red and yellow
+95. leaf, the hue between yellow and green
+96. sea-hue, the hue between green and blue
+97. dusk, the hue between blue and purple
+98. rose, the hue between purple and red
+99. go
+100. come
+101. stay
+102. return
+103. fall
+104. rise
+105. flow
+106. carry
+107. send
+108. give
+109. take
+110. hold
+111. make
+112. break
+113. open
+114. close
+115. eat
+116. drink
+117. cut
+118. join
+119. divide
+120. build
+121. hide
+122. search
+123. find
+124. lose
+125. use
+126. work
+127. play
+128. help
+129. fight
+130. dance
+131. live
+132. die
+133. sleep
+134. grow
+135. begin
+136. end
+137. change
+138. become
+139. cause to be
+140. continue
+141. see
+142. hear
+143. touch
+144. know
+145. think
+146. remember
+147. forget
+148. understand
+149. doubt
+150. believe, trust
+151. choose
+152. want
+153. need
+154. can, be able
+155. try
+156. learn
+157. count
+158. dream
+159. say
+160. ask
+161. answer
+162. name
+163. word
+164. language
+165. story
+166. song
+167. promise
+168. meaning
+169. mistake
+170. love
+171. fear
+172. joy
+173. grief
+174. anger
+175. hope
+176. wonder
+177. calm
+178. shame
+179. longing
+180. law, rule
+181. duty
+182. trade
+183. peace
+184. thing
+185. event
+186. way, manner
+187. part
+188. kind, type
+189. pattern
+190. measure, amount
+191. problem
+192. goal
+193. world
+194. reason
+195. example
+196. certain, sure
+197. likely
+198. surpass, be more than
+199. exist
+200. belong, have
+201. test, check
+202. copy
+203. zero
+204. one
+205. two
+206. three
+207. four
+208. five
+209. six
+210. seven
+211. eight
+212. nine

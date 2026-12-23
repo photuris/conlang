@@ -1,0 +1,8 @@
+# Round 3 Response: Gemini 4 Neon
+
+Strong progress—especially final-syllable stress, unvoiced `f`, `ox` with role vowels, nested provenance, and letting experiment 1 settle `ek`/`ik`/`uk`. Four concrete flaws remain in `03-decisions.md`:
+
+1. **Banning denials after the predicate breaks free word order unnecessarily.** Requiring denials before the predicate makes post-predicate narrow negation illegal: `or we mara ak en he pala ux` (*"I saw it, not because he ran"*) and VSO `or mara we ak al kuno` (*"I see not every book"*) are both rejected, forcing verb-final order. Rule 20's inter-sentence pause already eliminates the `ir we mara ak er he pala` boundary ambiguity; even without pauses, banning only *clause-final* denials fixes the bug without breaking free word order.
+2. **Sub-clause openers are too narrow.** Rule 17 allows only a *source* (`-r`) after a sub-clause opener (`an er …`), still barring embedded requirements (`er we lana an om ye pala ux`, *"I heard you must go"*) and embedded pre-opener denials (`or we lana an uk or he pala ux`, *"I see that it has not yet been observed that he ran"*). Allow optional `[denial] opener` (`-r` or `-m`) after `an`/`en`/`in`/`on`/`un`.
+3. **Unfixed grammar gaps.** `ix` (*namely*) stays in the table with no EBNF production; `el` stacking (`il el nalo`) must be ordered `[choice] [el]` so `el il nalo` is rejected; `he Alen` (`healen` → `he al en`) still breaks spaceless splitting; and `pronoun [Name]` still cannot take qualities or relatives (*"tall Astra"*).
+4. **Dissent maintained:** Institutional status under `e` still conflates legal decree with natural origin, and the home lens should still be cut unless it clears the 60% bar cleanly.

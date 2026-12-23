@@ -1,0 +1,89 @@
+This is a guessing game about an invented language. Use no tools and read no
+files. Work only from what is written here.
+
+The language has five vowels, and each has one core sense:
+
+a = the whole
+e = out of
+i = like
+o = of
+u = toward
+
+Small words are a vowel plus a consonant. The consonant gives the family. The
+vowel picks one of five meanings in that family. Below, each family's five
+meanings are listed in random order. For each family, match each vowel to one
+meaning, using every meaning once.
+
+Reply with exactly ten lines and nothing else. Each line is the family letter
+followed by the numbers of the meanings for a, e, i, o, u in that order.
+Example of the format: R 3 1 5 2 4
+
+
+R. Opens a claim and says how the speaker knows
+  1. I perceived the thing itself
+  2. I feel it or remember it
+  3. not saying how I know
+  4. I worked it out by reasoning
+  5. someone told me
+
+S. Opens a question and says what kind of answer is wanted
+  1. an answer on any basis
+  2. what you feel or remember
+  3. what you have seen of the thing itself
+  4. what you have heard from others
+  5. what you reckon
+
+M. Opens a sentence that is not a claim
+  1. please do it, let's do it
+  2. a rule or duty requires it
+  3. I hereby declare it so
+  4. imagine it, suppose it
+  5. I wish it were so
+
+L. Stands before a noun and says which one
+  1. one, which may differ from case to case
+  2. this one, that one
+  3. every one
+  4. a certain one, already settled
+  5. some amount
+
+N. Opens a clause inside a sentence
+  1. that (the content of knowing or saying)
+  2. if, given that
+  3. which (describes the noun before it)
+  4. so that
+  5. because
+
+X. Links or closes
+  1. and
+  2. per, depending on
+  3. end of the clause
+  4. namely
+  5. or
+
+K. Ways of being false (o is unused: write 0 for it)
+  1. only seemingly: looks true but is not
+  2. no longer
+  3. not yet
+  4. plain not
+
+T. The last vowel of a word: its part in the sentence
+  1. a quality or manner
+  2. the one affected or described
+  3. the doer or the cause
+  4. the recipient or the goal
+  5. the thing being said: the predicate
+
+V. The first vowel of a noun: in what respect it counts as one
+  1. by function: the job it does
+  2. by form: how it looks or behaves
+  3. by substance: what it is made of
+  4. all round, everything taken together
+  5. by origin: birth, making or official act
+
+C. The vowel joining two nouns, K and Y
+  1. a Y that resembles K
+  2. a Y that is also a K
+  3. a Y for K
+  4. a Y from K
+  5. a Y made of K

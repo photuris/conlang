@@ -1,0 +1,69 @@
+This is a guessing game about an invented language. Use no tools and read no
+files. Work only from what is written here.
+
+The language has five vowels, and each has one core sense:
+
+a = the whole
+e = out of
+i = like
+o = of
+u = toward
+
+Small words are a vowel plus a consonant. The consonant gives the family. The
+vowel picks one of five meanings in that family. Below, each family's five
+meanings are listed in random order. For each family, match each vowel to one
+meaning, using every meaning once.
+
+Reply with exactly seven lines and nothing else. Each line is the family letter
+followed by the numbers of the meanings for a, e, i, o, u in that order.
+Example of the format: R 3 1 5 2 4
+
+
+R. Opens a claim and says how the speaker knows
+  1. I feel it or remember it
+  2. someone told me
+  3. I perceived it
+  4. I worked it out by reasoning
+  5. not saying how I know
+
+S. Opens a question and says what kind of answer is wanted
+  1. what it is like for you
+  2. what you can see or hear
+  3. what you reckon
+  4. what you have heard from others
+  5. an answer on any basis
+
+M. Opens a sentence that is not a claim
+  1. please do it, let's do it
+  2. I hereby declare it so
+  3. I wish it were so
+  4. a rule or duty requires it
+  5. imagine it, suppose it
+
+L. Stands before a noun and says which one
+  1. every one
+  2. one, which may differ from case to case
+  3. a certain one, already settled
+  4. this one, that one
+  5. some amount
+
+N. Opens a clause inside a sentence
+  1. if, given that
+  2. so that
+  3. that (the content of knowing or saying)
+  4. which (describes the noun before it)
+  5. because
+
+X. Links or closes
+  1. per, depending on
+  2. end of the clause
+  3. or
+  4. and
+  5. namely
+
+K. Ways of being false
+  1. not in the least
+  2. plain not
+  3. only seemingly: looks true but is not
+  4. no longer
+  5. not yet

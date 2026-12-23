@@ -1,6 +1,8 @@
 import { COMPOUNDS, ROOTS } from './data.mjs';
 import { check } from './nulsa.mjs';
-import { nameHue, RAIN, rainSentence } from './phrases.mjs';
+import {
+  buildWord, nameHue, RAIN, rainSentence,
+} from './phrases.mjs';
 import { seal } from './seal.mjs';
 import { Weather } from './weather.mjs';
 import {
@@ -182,6 +184,23 @@ function promise() {
   show();
 }
 
+// Boathouse or houseboat?
+function build() {
+  const form = $('#build form');
+  const known = new Map(COMPOUNDS.map((c) => [c.word, c.meaning]));
+  function show() {
+    const { word, meaning } = buildWord(
+      ...['first', 'link', 'second'].map((name) => chosen(form, name)),
+    );
+    const listed = known.get(word);
+    $('#build .said').innerHTML = paint(word);
+    $('#build .means').innerHTML = meaning
+      + (listed ? ` <span class="soft">In the lexicon: ${listed}.</span>` : '');
+  }
+  form.addEventListener('change', show);
+  show();
+}
+
 // Where does blue end?
 function colour() {
   const slider = $('#colour input');
@@ -290,4 +309,4 @@ function say() {
   show();
 }
 
-[dial, rain, promise, colour, poem, say].forEach((start) => start());
+[dial, rain, promise, build, colour, poem, say].forEach((start) => start());

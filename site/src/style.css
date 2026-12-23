@@ -220,6 +220,12 @@ main > section > h2 { margin-bottom: 2rem; }
 .vows dt b { font-weight: 600; font-variation-settings: "ELSH" var(--shape); }
 .vows dd { margin: 0.35rem 0 0; font-size: 1.2rem; }
 
+/* Word-building */
+.made { margin: 2.75rem 0 2rem; }
+.made .said .nu { font: 500 clamp(2.9rem, 9.6vw, 8rem) / 0.95 Handjet, monospace; }
+.made .said b { font-weight: 600; font-variation-settings: "ELSH" var(--shape); }
+.made .means { margin-top: 0.5rem; min-height: 3.2em; }
+
 /* Colour */
 #colour.first, main > #colour { padding-inline: 0; }
 .swatch {
@@ -304,7 +310,7 @@ textarea:focus-visible { outline: 0; border-color: var(--a); }
 .doc ol { list-style: decimal; }
 .doc li + li { margin-top: 0.4rem; }
 .doc img { width: 100%; height: auto; border-radius: 3px; }
-.doc code { font: 0.95em "Atkinson Mono", monospace; }
+.doc code { font: 0.95em "Atkinson Mono", monospace; white-space: nowrap; }
 .wide { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-size: 1.05rem; line-height: 1.45; }
 th, td { text-align: left; vertical-align: top; padding: 0.55rem 1.1rem 0.55rem 0; border-bottom: 1px solid var(--line); }

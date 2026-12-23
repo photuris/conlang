@@ -16,7 +16,7 @@ function filter() {
     group.hidden = !any;
   });
   count.textContent = shown
-    ? `${shown} words`
+    ? `${shown} ${shown === 1 ? 'word' : 'words'}`
     : 'No word for that yet. The language is young.';
 }
 input.addEventListener('input', filter);

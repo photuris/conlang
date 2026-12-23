@@ -3,7 +3,9 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
 import { check, classify } from '../src/js/nulsa.mjs';
-import { nameHue, RAIN, rainSentence } from '../src/js/phrases.mjs';
+import {
+  buildWord, nameHue, RAIN, rainSentence,
+} from '../src/js/phrases.mjs';
 
 const text = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
 const pages = ['index', 'shell', 'lexicon'].map(
@@ -48,4 +50,23 @@ test('hue names change at the seams', () => {
   assert.equal(nameHue(264).nulsa, 'talsannala');
   assert.equal(nameHue(200).nulsa, 'talsa');
   for (let hue = 29; hue <= 388; hue += 1) assert.ok(nameHue(hue).english);
+});
+
+test('every word the builder can make is a legal compound', () => {
+  const choices = (name) => [
+    ...pages.matchAll(new RegExp(`name="${name}" value="(\\w+)"`, 'g')),
+  ].map(([, value]) => value);
+  const made = choices('first').flatMap((first) => (
+    choices('link').flatMap((link) => (
+      choices('second').map((second) => buildWord(first, link, second))
+    ))
+  ));
+  assert.equal(made.length, 125);
+  made.forEach(({ word, meaning }) => {
+    assert.equal(classify(word).kind, 'word');
+    assert.match(meaning, /^A \w+ (that is also a|from a|like a|of|for) \w+\.$/);
+  });
+  assert.equal(
+    buildWord('maxa', 'u', 'narpa').meaning, 'A house for boats.',
+  );
 });

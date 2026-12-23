@@ -85,3 +85,34 @@ export function nameHue(hue) {
 
   return { nulsa: word, english: `something between ${left} and ${right}` };
 }
+
+const FIRST = {
+  maxa: ['a boat', 'boats'],
+  marka: ['a bird', 'birds'],
+  karya: ['a book', 'books'],
+  maka: ['a machine', 'machines'],
+  rafa: ['a friend', 'friends'],
+};
+const SECOND = {
+  narpa: 'a house',
+  talta: 'a group',
+  parna: 'a child',
+  paxa: 'a place',
+  lara: 'a picture',
+};
+const JOINS = {
+  a: ([one]) => `that is also ${one}`,
+  e: ([one]) => `from ${one}`,
+  i: ([one]) => `like ${one}`,
+  o: ([, many]) => `of ${many}`,
+  u: ([, many]) => `for ${many}`,
+};
+
+export function buildWord(first, link, second) {
+  const meaning = `${SECOND[second]} ${JOINS[link](FIRST[first])}`;
+
+  return {
+    word: `${first.slice(0, -1)}${link}n${second}`,
+    meaning: `${meaning[0].toUpperCase()}${meaning.slice(1)}.`,
+  };
+}

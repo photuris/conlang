@@ -12,7 +12,8 @@ const here = (path) => new URL(path, import.meta.url);
 const text = (path) => readFileSync(here(path), 'utf8');
 const REPO = 'https://github.com/photuris/conlang';
 const DOCS = {
-  primer: 'Primer', grammar: 'Grammar', texts: 'Texts', design: 'Design',
+  primer: 'Primer', words: 'Building words', grammar: 'Grammar',
+  texts: 'Texts', design: 'Design',
 };
 const FONTS = [
   ['handjet', 'handjet-latin-full-normal'],
@@ -158,7 +159,13 @@ writeFileSync(here('dist/js/data.mjs'), [
 
 const ABOUT = 'A constructed language for people and machines, where one '
   + 'vowel says how you know.';
-page('index', 'Nulsa', ABOUT, text('src/index.html'), 'home');
+page(
+  'index',
+  'Nulsa',
+  ABOUT,
+  text('src/index.html').replace('<!--roots-->', roots.length),
+  'home',
+);
 page(
   'lexicon',
   'Lexicon · Nulsa',

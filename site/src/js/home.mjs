@@ -1,9 +1,9 @@
 import { COMPOUNDS, ROOTS } from './data.mjs';
 import { check } from './nulsa.mjs';
 import {
-  buildWord, nameHue, RAIN, rainSentence,
+  buildWord, nameHue, RAIN, rainMeaning, rainSentence,
 } from './phrases.mjs';
-import { seal } from './seal.mjs';
+import { entry } from './seal.mjs';
 import { Weather } from './weather.mjs';
 import {
   dictionary, paint, RESPECTS, VOWELS,
@@ -133,9 +133,7 @@ function rain() {
     const said = rainSentence(source, denial, where);
     const hidden = where === 'knowing';
     $('#rain .said').innerHTML = paint(said);
-    $('#rain .means').textContent = hidden
-      ? RAIN.unknown[source][denial]
-      : `${RAIN.source[source]} ${RAIN.world[denial]}.`;
+    $('#rain .means').textContent = rainMeaning(source, denial, where);
     $('#rain .view').textContent = hidden
       ? 'On the screen: static. There may be rain behind it, or not.'
       : RAIN.view[source];
@@ -277,10 +275,8 @@ function say() {
       try {
         const { meaning, part, missing: unlisted } = describe(word);
         missing ||= unlisted;
-        const drawn = /^[ptkmnslrf]/.test(word) ? seal(word) : '';
 
-        return `<li><div class="seals">${drawn}</div>${paint(word)}`
-          + `<span>${meaning}</span><small>${part}</small></li>`;
+        return entry(word, meaning, part);
       }
       catch (error) {
         trouble ||= `${error.message[0].toUpperCase()}${

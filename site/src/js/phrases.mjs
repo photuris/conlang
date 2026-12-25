@@ -65,6 +65,12 @@ export function rainSentence(source, denial, where) {
   ].filter(Boolean).join(' ')}.`;
 }
 
+export const rainMeaning = (source, denial, where) => (
+  where === 'knowing'
+    ? RAIN.unknown[source][denial]
+    : `${RAIN.source[source]} ${RAIN.world[denial]}.`
+);
+
 const HUE_WORDS = [
   ['para', 29, 110], ['falya', 110, 142], ['talsa', 142, 264],
   ['nala', 264, 305], ['larma', 305, 389],
@@ -86,14 +92,14 @@ export function nameHue(hue) {
   return { nulsa: word, english: `something between ${left} and ${right}` };
 }
 
-const FIRST = {
+export const FIRST = {
   maxa: ['a boat', 'boats'],
   marka: ['a bird', 'birds'],
   karya: ['a book', 'books'],
   maka: ['a machine', 'machines'],
   rafa: ['a friend', 'friends'],
 };
-const SECOND = {
+export const SECOND = {
   narpa: 'a house',
   talta: 'a group',
   parna: 'a child',

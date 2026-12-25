@@ -5,7 +5,7 @@ import {
 import { marked } from 'marked';
 
 import { classify } from './src/js/nulsa.mjs';
-import { seal } from './src/js/seal.mjs';
+import { entry, seal } from './src/js/seal.mjs';
 import { paint } from './src/js/words.mjs';
 
 const here = (path) => new URL(path, import.meta.url);
@@ -113,10 +113,6 @@ const wrapTables = (html) => html.replaceAll('<table>', '<div class="wide"><tabl
   .replaceAll('</table>', '</table></div>');
 
 function entries() {
-  const item = (word, meaning, note) => (
-    `<li><div class="seals">${seal(word)}</div>${paint(word)}`
-    + `<span>${meaning}</span><small>${note}</small></li>`
-  );
   const group = (title, items) => (
     `<section class="group"><h2>${title}</h2><ul class="words">${
       items.join('')}</ul></section>`
@@ -126,13 +122,13 @@ function entries() {
   return [
     ...fields.map((field) => group(
       field[0].toUpperCase() + field.slice(1),
-      roots.filter((r) => r.field === field).map((r) => item(
+      roots.filter((r) => r.field === field).map((r) => entry(
         r.root,
         r.meaning,
         r.language === 'coined' ? 'coined' : `${r.language} <i>${r.hook}</i>`,
       )),
     )),
-    group('Compounds', compounds.map((c) => item(c.word, c.meaning, ''))),
+    group('Compounds', compounds.map((c) => entry(c.word, c.meaning, ''))),
   ].join('');
 }
 
@@ -150,7 +146,11 @@ FONTS.forEach(([family, file]) => cpSync(
 ));
 writeFileSync(here('dist/js/data.mjs'), [
   `export const ROOTS = ${JSON.stringify(
-    roots.map(({ root, meaning }) => ({ root, meaning })),
+    roots.map(({
+      root, meaning, field, hook, language,
+    }) => ({
+      root, meaning, field, hook, language,
+    })),
   )};`,
   `export const COMPOUNDS = ${JSON.stringify(
     compounds.map(({ word, meaning }) => ({ word, meaning })),
@@ -173,6 +173,13 @@ page(
   text('src/lexicon.html').replace('<!--entries-->', entries),
   'lexicon',
 );
+page(
+  'practice',
+  'Practice · Nulsa',
+  'Learn the words and vowels of Nulsa a few at a time.',
+  text('src/practice.html'),
+  'practice',
+);
 Object.entries(DOCS).forEach(([name, title]) => page(
   name,
   `${title} · Nulsa`,
@@ -188,4 +195,4 @@ page(
     + 'say whether it exists. It isn’t at this address.</p>'
     + '<p><a href="/">Go to the front page</a></p></article>',
 );
-console.log(`built ${Object.keys(DOCS).length + 3} pages`);
+console.log(`built ${Object.keys(DOCS).length + 4} pages`);

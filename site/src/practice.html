@@ -1,0 +1,35 @@
+<section class="practice">
+  <h1>Practice</h1>
+  <p class="lead">A few words and vowels a day.</p>
+  <div class="console card" role="group" tabindex="-1" aria-labelledby="ask front">
+    <p class="ask soft" id="ask"></p>
+    <div class="done" hidden>
+      <p class="said">{{or ye nara.}}</p>
+      <p class="means">I can see that you’re learning.</p>
+      <p class="next soft"></p>
+    </div>
+    <div class="front" id="front"><noscript>Practice needs JavaScript, which is turned off here.</noscript></div>
+    <div class="back" aria-live="polite"></div>
+    <div class="answers"></div>
+  </div>
+  <p class="tally soft"></p>
+  <form>
+    <fieldset class="chips">
+      <legend>What to practise</legend>
+      <label><input type="radio" name="deck" value="all" checked><span>both</span></label>
+      <label><input type="radio" name="deck" value="words"><span>words</span></label>
+      <label><input type="radio" name="deck" value="vowels"><span>vowels</span></label>
+    </fieldset>
+  </form>
+  <div class="pair">
+    <p class="claim"><span class="src">{{am}}</span>A card you get right comes back the next day, then after two days, then four, and so on. One you miss comes back in a minute. Once you know a word in Nulsa, you’ll be asked for it from English too.</p>
+    <p class="claim"><span class="src">{{or}}</span>Your progress stays in this browser and is never sent anywhere. Clearing your browsing data erases it, and Safari can do that by itself if you stay away for a week. Save a copy to be safe, or to move to another device.</p>
+  </div>
+  <p class="play">
+    <button type="button" class="save">Save a copy</button>
+    <button type="button" class="restore">Add a saved copy</button>
+    <input type="file" accept=".json,application/json" aria-label="Saved copy" hidden>
+  </p>
+  <p class="note" aria-live="polite"></p>
+  <p class="claim"><span class="src">{{er}}</span>The “sounds like” hints came from three language models’ memory and nobody has checked them against dictionaries. Nulsa is still changing too. If a word changes, its card starts again.</p>
+</section>

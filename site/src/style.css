@@ -30,6 +30,18 @@
   font-weight: 200 800;
   font-display: swap;
 }
+/* Lunya. Not under /fonts, which browsers keep for a year: it may change. */
+@font-face {
+  font-family: Lunya;
+  src: url("/assets/font/Nulsa-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: Lunya;
+  src: url("/assets/font/Nulsa-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+}
 
 :root {
   color-scheme: dark;
@@ -89,6 +101,9 @@ a:hover { color: var(--o); }
 .v-o { --tone: var(--o); --shape: 8; }
 .v-u { --tone: var(--u); --shape: 15; }
 :is(.v-a, .v-e, .v-i, .v-o, .v-u) { color: var(--tone); }
+
+.lunya { font: italic clamp(2.5rem, 7.5vw, 5rem)/1.45 Lunya, Atkinson, sans-serif; white-space: pre-wrap; }
+.lunya.upright { font-style: normal; }
 
 header {
   position: relative; z-index: 2;
@@ -298,6 +313,17 @@ textarea:focus-visible { outline: 0; border-color: var(--a); }
 .seals { display: flex; min-height: 3.5rem; margin-bottom: 0.4rem; }
 .seals .seal + .seal { margin-left: -0.5rem; }
 .examples { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.75rem; }
+
+#say .lunya { min-height: 1.45em; margin-top: 0.75rem; font-size: clamp(2.25rem, 5vw, 3.5rem); }
+
+/* Script */
+#script > .lunya { font-size: clamp(2.6rem, 11vw, 9rem); line-height: 1.3; }
+#script .pair { margin-top: 2.75rem; }
+#try { margin-top: 2.5rem; }
+#try h2 { margin: 0 0 1rem; }
+#try textarea { margin-top: 0.5rem; }
+#try .lunya { min-height: 1.45em; margin: 1rem 0; }
+#try .examples { margin: 1rem 0 0; }
 
 /* Ledger */
 .ledger { margin-bottom: 2.75rem; }

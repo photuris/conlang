@@ -8,7 +8,7 @@ import {
 } from '../src/js/phrases.mjs';
 
 const text = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
-const pages = ['index', 'shell', 'lexicon', 'practice'].map(
+const pages = ['index', 'shell', 'lexicon', 'practice', 'script'].map(
   (name) => text(`../src/${name}.html`),
 ).join('') + text('../build.mjs');
 

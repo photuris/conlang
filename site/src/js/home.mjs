@@ -291,6 +291,7 @@ function say() {
   }
   function show() {
     const text = input.value;
+    $('#say .lunya').textContent = text;
     const words = text.match(/[A-Za-z]+/g) ?? [];
     let trouble = '';
     let missing = false;

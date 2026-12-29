@@ -12,8 +12,8 @@ const here = (path) => new URL(path, import.meta.url);
 const text = (path) => readFileSync(here(path), 'utf8');
 const REPO = 'https://github.com/photuris/conlang';
 const DOCS = {
-  primer: 'Primer', words: 'Building words', grammar: 'Grammar',
-  texts: 'Texts', design: 'Design',
+  primer: 'Primer', words: 'Building words', script: 'Lunya',
+  grammar: 'Grammar', texts: 'Texts', design: 'Design',
 };
 const FONTS = [
   ['handjet', 'handjet-latin-full-normal'],
@@ -180,13 +180,19 @@ page(
   text('src/practice.html'),
   'practice',
 );
-Object.entries(DOCS).forEach(([name, title]) => page(
-  name,
-  `${title} · Nulsa`,
-  ABOUT,
-  `<article class="doc">${
-    wrapTables(marked.parse(text(`../docs/${name}.md`)))}</article>`,
-));
+Object.entries(DOCS).forEach(([name, title]) => {
+  const article = wrapTables(marked.parse(text(`../docs/${name}.md`)));
+  const isScript = name === 'script';
+  page(
+    name,
+    `${title} · Nulsa`,
+    isScript ? 'Lunya, the script of Nulsa. Type a word and see it.' : ABOUT,
+    `<article class="doc">${isScript
+      ? article.replace('<h2', () => `${text('src/script.html')}<h2`)
+      : article}</article>`,
+    isScript ? 'script' : '',
+  );
+});
 page(
   '404',
   'Not found · Nulsa',

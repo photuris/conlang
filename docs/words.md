@@ -53,6 +53,7 @@ Every root can do this. These are the ones you will reach for most. If you know 
 | `kufa` head, by function | `taltonkufa` leader | working head of a group | *-estr* |
 | `talya` worthy | `faryontalya` trustworthy | worthy of trust | *-ind* |
 | `falta` lack | `faskonfalta` drought | lack of water | *sen-* |
+| `tara` need | `kasuntara` hunger | need for food | |
 | `tarsa` opposite | `lankontarsa` short | opposite of long | *mal-* |
 
 A built word can describe things too. Put it in `-i`, in front of the noun:
@@ -60,6 +61,27 @@ A built word can describe things too. Put it in `-i`, in front of the noun:
 ```text
 or we faskonfalti ranso parta.      I see a vessel without water.
 ```
+
+## Everyday things
+
+Most ordinary words are built this way. A few show the method at its best:
+
+| Word | Literally | |
+| --- | --- | --- |
+| `samenkapa` | joy from a gift | gratitude |
+| `farnonkarta` | duty of returning | debt |
+| `farnunfarma`, `farnunkalka` | give to return, take to return | lend, borrow |
+| `rawunpanta` | door for light | window |
+| `nartonfasta` | cloth of the sky | cloud |
+| `nartonnansa` | anger of the sky | thunder |
+| `salsunranka` | hand for going | foot |
+| `tanunranka` | hand for the ground | shovel |
+| `tamanmana` | staying in hope | patience |
+| `fahanfampa`, `nantanfampa` | parent who is a woman, a man | mother, father |
+
+**The listener decides.** We built `tanunranka` to mean "foot". All four models we tried it on, none of which had seen the language before, took it for a shovel or a spade. So that is what it means, and a foot is a hand for going.
+
+A root is for what no picture settles. We could not build `sarka` pain, `kaska` almost or `lalta` dignity without saying something else. "Wait" failed twice: one attempt was read as "visit", the other as "patience". It is now `sasta`.
 
 ## Little, slight and dear
 
@@ -96,6 +118,8 @@ With something people do, `tarsa` is the deed that goes the other way: `raxontar
 
 Many opposites have a root of their own, such as `mawa` big and `lata` small, or `parya` open and `fana` close. Use the root when there is one. It is shorter.
 
+Be careful with `falsa`, full, and `falta`, lack. They are nearly opposites and only one consonant apart, so for a dirty hand say `nafontarsi ranko`, the opposite of clean, and not "full of earth".
+
 Some words have no clear opposite. The council would not build "hate" from love, because indifference has as good a claim.
 
 ## Before the verb
@@ -108,6 +132,8 @@ Some of Esperanto's affixes change how a deed happens. In Nulsa those are roots 
 | `sarmi` continue | `or parne sarmi pakwa` | the child goes on sleeping | *-ad* |
 | `pansi` again | `um ye pansi masa` | please say it again | *re-* |
 | `kalti` mistakenly | `or parne kalti masa` | the child misspeaks | *mis-* |
+| `kaski` almost | `or marko kaski pafa` | the bird almost fell | |
+| `larpi` pretend | `or parne larpi pakwa` | the child pretends to sleep | |
 | `kati` can | `ar kaso kati fanka` | the food can be eaten | *-ebl* |
 
 The last one names no eater, so it says only that someone can eat the food. It does not say that eating it is a good idea. To describe a noun this way, use a clause: `kaso in ho kati fanka ux`, food that can be eaten. The `ho` stands for the food. Its `-o` says that the food gets eaten and does not do the eating.

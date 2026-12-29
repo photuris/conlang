@@ -20,3 +20,10 @@ number: zero; one; two; three; four; five; six; seven; eight; nine
 quality: opposite
 time: again, repeat
 abstract: worthy, deserve; lack, absence
+body: pain, hurt; sick, ill; itch
+people: sibling; woman; man
+quality: clean; almost
+deed: pretend
+society: free, at liberty; dignity
+space: left, the left side; right, the right side
+motion: wait

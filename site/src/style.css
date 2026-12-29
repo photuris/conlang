@@ -359,6 +359,10 @@ main > section:is(.lexicon, .practice) { padding-top: 2.5rem; }
 .group { margin-top: 3rem; }
 .group h2 { font-size: 2.4rem; }
 
+.lexicon .lunya { font-size: 3rem; line-height: 1.4; white-space: nowrap; }
+.lexicon .long { grid-column: span 2; }
+.lexicon .lunya::before { content: attr(data-word); }
+
 /* Practice */
 .practice h1 { margin-bottom: 1rem; }
 .practice form { margin-bottom: 2.75rem; }

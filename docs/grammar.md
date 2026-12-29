@@ -12,10 +12,11 @@ The reference. Start with the [primer](primer.md). The parser in `src/conlang/` 
 | Liquids | | l, r | | | |
 | Glides | w | | y | | |
 
-Vowels are `a e i o u`. There are no other sounds, no tones and no length contrasts.
+Vowels are `a e i o u`. There are no other sounds and no tones. Vowel length never tells two words apart.
 
 - `p t k` may be voiced. No word depends on it.
 - `w` may be said as *v*. `f` must stay voiceless, or `we ho` and `feho` would sound the same.
+- Where a join meets a root in *n*, as in `fahannaryo`, say both. In a short reply one *n* can change the sentence: `or fahannaryo`, a woman, and `or faha naryo`, a person is female.
 - Any *r* will do. Before `k`, `n` may be said as in *sink*.
 
 **Stress** falls on the last vowel of every content word: *ranKO*, *parnunkarYO*. That vowel carries the word's part in the sentence, which is the costliest thing to mishear. Particles and pronouns are light, so the stresses of two Nulsa words never meet: *wi ranKO yi runKA*. If a sentence has no content word or name, every pronoun in `-a` takes the stress: *or HA*, *or HA ax HA*. If there is none of those either, the last pronoun does: *os XO*, *os xe XO*. A name keeps its own stress, which may land beside another.
@@ -81,7 +82,7 @@ The link vowel states how the first root relates to the second. The second root 
 | o | perceived | what have you perceived | I wish | a certain one | that | per | *unused* |
 | u | reasoned | what do you reckon | please | this, that | so that | close | not yet |
 
-`ok` is unused on purpose, because most of the world already says it for "yes".
+`ok` is unused on purpose, because a listener may hear "yes".
 
 ## Formal grammar
 

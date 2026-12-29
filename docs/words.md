@@ -77,7 +77,7 @@ Most ordinary words are built this way. A few show the method at its best:
 | `salsunranka` | hand for going | foot |
 | `tanunranka` | hand for the ground | shovel |
 | `tamanmana` | staying in hope | patience |
-| `fahanfampa`, `nantanfampa` | parent who is a woman, a man | mother, father |
+| `fahanfampa`, `nantanfampa` | female parent, male parent | mother, father |
 
 **The listener decides.** We built `tanunranka` to mean "foot". All four models we tried it on, none of which had seen the language before, took it for a shovel or a spade. So that is what it means, and a foot is a hand for going.
 
@@ -94,6 +94,38 @@ Esperanto's *-et* covers all three of these. Nulsa makes you say which you mean.
 | dear to someone | `lawi marko` | a dear bird |
 
 Take care with "slightly" in front of a noun. Every quality there describes the noun, so `lati karmi fasko` is water that is hot and small. Say it with a clause instead: `fasko in ho lati karma ux`, water that is slightly hot.
+
+## Female and male
+
+`narya`, person, is the everyday word for anyone. When sex matters, `faha`, female, and `nanta`, male, describe any living thing. They go in front, like `mawi`, big:
+
+```text
+or we mawi marko parta.      I see a big bird.
+or we fahi marko parta.      I see a female bird.
+or we fahi naryo parta.      I see a female person.
+or we fihi marko parta.      I see a bird that looks or behaves female.
+```
+
+The last `i` only says that the word describes the next one. `fahi marko` is female, as `mawi marko` is big. Looks and behaviour are the job of the first vowel, as in `fihi`.
+
+To say what someone is, or to name a kind, prefer the joined word. `or ho fahannarya`: she's a woman.
+
+| | |
+| --- | --- |
+| `fahannarya`, `nantannarya` | woman, man |
+| `fahanparna`, `nantanparna` | girl, boy |
+| `fahanfampa`, `nantanfampa` | mother, father |
+| `fahanrarma`, `nantanrarma` | sister, brother |
+
+Say both *n*'s in `fahannarya`. "Whom did you see?" `or fahannaryo`, a woman. With one *n* that becomes `or faha naryo`, a person is female.
+
+The two are not opposites. Someone can be both, `fahi ax nanti naryo`, or neither.
+
+**Take care with the first vowel.** The plain `a` does not say on what grounds. `feha` claims female by birth or by official record, `fiha` by looks or behaviour, `foha` by body or by what someone feels inside, and `fuha` by the part played. These can differ for one person, and `feha` and `foha` each cover two things that can differ. When it matters, say in words which one you mean. When it doesn't, the plain form is enough.
+
+Neither word means "feminine" or "masculine". What counts as either changes from place to place, so name the quality itself.
+
+`faha` and `nanta` meant woman and man until 29 December 2026.
 
 ## Not, and the opposite
 

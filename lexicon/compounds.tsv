@@ -1,5 +1,6 @@
 word	meaning	member
-fahanfampa	mother, a parent who is a woman	astra, opus
+fahanfampa	mother, a female parent	astra, opus
+fahannarya	woman	opus
 fahanparna	girl	opus
 fahanrarma	sister	opus
 falanfata	contract, treaty	neon
@@ -105,7 +106,8 @@ maxunnarpa	boathouse	astra
 nafontarsa	dirty	opus
 nalanlarma	purple, where dusk meets rose	opus
 nanontarsa	ugly	opus
-nantanfampa	father, a parent who is a man	astra, opus
+nantanfampa	father, a male parent	astra, opus
+nantannarya	man	opus
 nantanparna	boy	opus
 nantanrarma	brother	opus
 narenkarya	notes, learned weights/record	neon

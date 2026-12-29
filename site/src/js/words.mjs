@@ -36,7 +36,7 @@ export const PARTICLES = {
   ak: 'not',
   ek: 'no longer',
   ik: 'only seemingly',
-  ok: 'left unused, since the world already says it for yes',
+  ok: 'left unused, since a listener may hear yes',
   uk: 'not yet',
 };
 export const RESPECTS = {

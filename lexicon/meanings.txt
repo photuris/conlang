@@ -21,7 +21,8 @@ quality: opposite
 time: again, repeat
 abstract: worthy, deserve; lack, absence
 body: pain, hurt; sick, ill; itch
-people: sibling; woman; man
+people: sibling
+living: female; male
 quality: clean; almost
 deed: pretend
 society: free, at liberty; dignity

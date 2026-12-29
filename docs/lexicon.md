@@ -15,8 +15,6 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `talta` | group | Basque *talde* |
 | `sapa` | self, identity | Russian *sebya* |
 | `rarma` | sibling | Spanish *hermano* |
-| `faha` | woman | Arabic *fatāh* |
-| `nanta` | man | Greek *ándras* |
 
 ## Body
 
@@ -42,6 +40,8 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `lana` | tree | Hebrew *ilan* |
 | `rakwa` | flower | coined |
 | `saya` | seed | coined |
+| `faha` | female | Arabic *fatāh* |
+| `nanta` | male | Greek *ándras* |
 
 ## Nature
 
@@ -333,9 +333,10 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 
 | Word | Built from | Meaning |
 | --- | --- | --- |
-| `fahanfampa` | parent-&-woman | mother, a parent who is a woman |
-| `fahanparna` | child-&-woman | girl |
-| `fahanrarma` | sibling-&-woman | sister |
+| `fahanfampa` | parent-&-female | mother, a female parent |
+| `fahannarya` | person-&-female | woman |
+| `fahanparna` | child-&-female | girl |
+| `fahanrarma` | sibling-&-female | sister |
 | `falanfata` | promise-&-law | contract, treaty |
 | `falenkata` | can-from-law | right, what the law lets you do |
 | `falontana` | earth-of-law | country, land under one law |
@@ -439,9 +440,10 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `nafontarsa` | opposite-of-clean | dirty |
 | `nalanlarma` | rose-&-dusk | purple, where dusk meets rose |
 | `nanontarsa` | opposite-of-beautiful | ugly |
-| `nantanfampa` | parent-&-man | father, a parent who is a man |
-| `nantanparna` | child-&-man | boy |
-| `nantanrarma` | sibling-&-man | brother |
+| `nantanfampa` | parent-&-male | father, a male parent |
+| `nantannarya` | person-&-male | man |
+| `nantanparna` | child-&-male | boy |
+| `nantanrarma` | sibling-&-male | brother |
 | `narenkarya` | book-from-learn | notes, learned weights/record |
 | `narponfarka` | above-of-house | roof, space above a house |
 | `narponmapa` | edge-of-house | wall, edge of a house |

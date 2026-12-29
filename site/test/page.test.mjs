@@ -12,11 +12,10 @@ const pages = ['index', 'shell', 'lexicon', 'practice'].map(
   (name) => text(`../src/${name}.html`),
 ).join('') + text('../build.mjs');
 
-const correct = (sentence) => assert.deepEqual(
-  check(sentence),
-  { parses: 1, problems: [] },
-  sentence,
-);
+function correct(sentence) {
+  const { parses, problems } = check(sentence);
+  assert.deepEqual([parses, problems], [1, []], sentence);
+}
 
 test('every sentence on the site is correct Nulsa', () => {
   const found = [...pages.matchAll(/\{\{(.+?)\}\}/g)].map(([, said]) => said)
@@ -32,6 +31,13 @@ test('the examples are correct, except the one that shows a refusal', () => {
   const refused = said.filter((s) => check(s).problems.length);
   assert.deepEqual(refused, ['ar al parne karyo nara.']);
   said.filter((s) => !refused.includes(s)).forEach(correct);
+});
+
+test('a short answer is refused only when it hides a choice', () => {
+  const answers = [...pages.matchAll(/name="answer" value="(.+?)"/g)].map(
+    ([, value]) => check(`ar xe karyo nara? ${value}`).problems.length,
+  );
+  assert.deepEqual(answers, [1, 0, 0]);
 });
 
 test('every kind of rain is a correct sentence with an English line', () => {

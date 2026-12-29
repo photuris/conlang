@@ -17,6 +17,9 @@ def stresses(words: Sequence[Word], *, sung: bool = False) -> list[int | None]:
     beats = [w.kind in ("word", "name") for w in words]
     if not any(beats):
         beats = [w.kind == "pronoun" and w.ending == "a" for w in words]
+    if not any(beats):
+        last = max(i for i, w in enumerate(words) if w.kind == "pronoun")
+        beats[last] = True
     found: list[int | None] = []
     for word, beat in zip(words, beats, strict=True):
         vowels = [i for i, c in enumerate(word.text.lower()) if c in VOWELS]

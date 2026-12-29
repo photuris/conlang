@@ -19,6 +19,9 @@ from conlang.words import VOWELS, read
         ("os xa ho", "os S'a ho", "os S'a ho"),
         ("or marko xa", "mark'o Sa", "m'arko Sa"),
         ("or ha ax ha", "or h'a aS h'a", "or h'a aS h'a"),
+        ("os xo", "os S'o", "os S'o"),
+        ("os xe xo", "os Se S'o", "os Se S'o"),
+        ("os en xa", "os en S'a", "os en S'a"),
         ("or he Astra marka", "astr'a mark'a", "astr'a m'arka"),
     ],
 )

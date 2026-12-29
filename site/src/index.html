@@ -82,6 +82,35 @@
   </div>
 </section>
 
+<section id="reply" aria-labelledby="reply-title">
+  <div>
+    <h2 id="reply-title">What did you say?</h2>
+    <p class="claim"><span class="src">{{or}}</span>If you miss part of a sentence, ask for just that part. A reply keeps its first word and can leave out the action, because each word’s ending shows where it goes.</p>
+    <ol class="turns">
+      <li>{{or parne marko parta.}} <span>The child saw a bird.</span></li>
+      <li>{{os xo?}} <span>Saw what?</span></li>
+      <li>{{or marko.}} <span>A bird.</span></li>
+      <li>{{or ak marko. or rakwo.}} <span>Not a bird. A flower.</span></li>
+    </ol>
+  </div>
+  <div class="ward">
+    <p class="claim"><span class="src">{{or}}</span>A short answer still can’t hide a choice. Someone asks {{ar xe karyo nara?}} “Who learns a book?” Pick an answer.</p>
+    <form>
+      <fieldset class="chips">
+        <legend class="unseen">Your answer</legend>
+        <label><input type="radio" name="answer" value="ar al parne." checked><span>every child</span></label>
+        <label><input type="radio" name="answer" value="ar al parne ol karyo."><span>every child, one book</span></label>
+        <label><input type="radio" name="answer" value="ar al parne il karyo."><span>every child, a book each</span></label>
+      </fieldset>
+    </form>
+    <div aria-live="polite">
+      <p class="said">{{ar al parne.}}</p>
+      <p class="means">Every child.</p>
+      <p class="verdict bad">Refused. Is it one book, or may each child’s be different?</p>
+    </div>
+  </div>
+</section>
+
 <section id="machine" aria-labelledby="machine-title">
   <h2 id="machine-title">What can a machine say about itself?</h2>
   <dl class="vows">
@@ -176,6 +205,7 @@
     <button type="button" data-text="or ho rikwa.">It’s a flower to look at</button>
     <button type="button" data-text="ar al parne karyo nara.">Every child learns a book</button>
     <button type="button" data-text="ar al parne il karyo nara.">The same, said properly</button>
+    <button type="button" data-text="or parne marko parta. or ak marko. or rakwo.">Not a bird, a flower</button>
     <button type="button" data-text="ak or make maha.">I can’t tell if the machine works</button>
     <button type="button" data-text="ur tampo kiwa. ur ho ak kowa.">Time is a river</button>
   </p>
@@ -189,6 +219,7 @@
     <li><span class="src">{{or}}</span><p>On 24 messages that suited the grammar, Nulsa took about 40% fewer syllables than English. Ordinary prose would gain less.</p></li>
     <li><span class="src">{{or ak}}</span><p>We predicted that models would agree more on questions like “is a taco a sandwich?” if they answered by origin, form, substance and function. They agreed less.</p></li>
     <li><span class="src">{{or}}</span><p>One small model, GPT 6 Luna, got only 3 of 12 messages past the checker.</p></li>
+    <li><span class="src">{{or}}</span><p>We built {{tanunranka}}, a hand for the ground, to mean “foot”. Four models that had never seen Nulsa all took it for a shovel or a spade, so that is what it means now.</p></li>
     <li><span class="src">{{ur}}</span><p>Having to say how you know might make a person more careful. That is a guess, and nobody has tested it.</p></li>
     <li><span class="src">{{uk or}}</span><p>Two people holding a conversation in it. You could be one of them.</p></li>
   </ul>

@@ -13,6 +13,21 @@ ur ha.                      I reckon so.
 ak ur ha.                   I can't work it out.
 ```
 
+## A sick child
+
+Two parents. After the first line, most of what they say is a [short reply](grammar.md#short-replies).
+
+```text
+or wi parno mali marpa.         My child has fallen sick.
+os xi tampi ux?                 When did it start?
+or rati ux.                     In the night.
+as xo sarka?                    What hurts?
+er kafo. er ak palkonmayo.      The head, they say. Not the belly.
+um ye marpuntako farankanya.    Please bring medicine.
+am we ha.                       I will, and you can hold me to it.
+ir we yu kapa. om rato fansa.   Thank you. Good night.
+```
+
 ## A promise
 
 One letter decides whether they can move you.
@@ -133,20 +148,20 @@ em ak ye ul karyo kasta.        You must not change this text.
 
 ## All human beings, adapted
 
-After Article 1 of the Universal Declaration of Human Rights. This is a paraphrase. The language has no words yet for *free* or *dignity*.
+After Article 1 of the Universal Declaration of Human Rights. This is a paraphrase.
 
 ```text
-am al naryo fawonmali taxa.
-We declare every person the same at birth.
+am al naryo fawonmali malya ax taxa.
+We declare every person free and equal from birth.
 
-am al narye ol falenkato ralya.
-We declare that every person has certain rights, the same for all.
+am al narye ol lalto ax ol falenkato ralya.
+We declare that every person has dignity and rights, the same for all.
 
 ur al narye kanka ax talontaya.
 Every person, we reason, thinks and hears the heart.
 
-em al narye al naryo rafi taska.
-Every person must help every person as a friend.
+em al narye al naryo rarmi taska.
+Every person must help every person as a brother or sister.
 ```
 
 ## Time

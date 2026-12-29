@@ -6,7 +6,7 @@ Everything you need to start reading and writing. The name is `nalsa`, language,
 
 Say the vowels as in Spanish: `a e i o u`. Say the consonants as in English, with `x` as the *sh* in *ship*. You may voice `p t k` into *b d g* and say `w` as *v* if that is easier, because no two words depend on it. Keep `f` voiceless.
 
-Stress the last vowel of every word: *mar-KO*, *par-TA*. Two-letter words such as `or` and `we` stay light, but say their vowels in full. The exception is a sentence made only of these small words, where each one in `-a` takes the stress: *or HA*. Names keep their own stress. Pause between sentences. When you sing or recite, you may stress the vowel before the last instead: *MAR-ko*, *PAR-ta*.
+Stress the last vowel of every word: *mar-KO*, *par-TA*. Two-letter words such as `or` and `we` stay light, but say their vowels in full. The exception is a sentence made only of these small words, where each one in `-a` takes the stress: *or HA*. If there is none in `-a`, stress the last pronoun: *os XO*. Names keep their own stress. Pause between sentences. When you sing or recite, you may stress the vowel before the last instead: *MAR-ko*, *PAR-ta*.
 
 ## Five vowels
 
@@ -40,7 +40,7 @@ Never leave a noun in its dictionary form. There is no "the" or "a", no plural a
 
 ## Sentences
 
-Every sentence starts by saying what kind of sentence it is. Then come one word in `-a` and everything else, in whatever order you like. What comes first is the topic, and what comes last gets the weight.
+Every sentence starts by saying what kind of sentence it is. Then come one word in `-a` and everything else, in whatever order you like. What comes first is the topic, and what comes last gets the weight. Only [short replies](#short-replies) can leave out the `-a` word.
 
 ```text
 or we marko parta.      I see a bird.
@@ -95,6 +95,59 @@ There is no separate word for "whether": `ak or make maha` is "I can't tell by l
 `ha` answers for the whole thing just asked. `or ha` yes, I saw it. `ur ak ha` I reckon not. `ak or ha` I can't tell by looking.
 
 With a requirement: `em P` must, `em ak P` must not, `ak em P` need not, `ak em ak P` may.
+
+## Short replies
+
+When you answer somebody, leave out what they already said, even the `-a` word. Each ending shows where your piece belongs.
+
+```text
+or parne marko parta.         The child saw a bird.
+os xo?                        Saw what?
+or marko.                     A bird.
+or ak marko. or rakwo.        Not a bird. A flower.
+```
+
+```text
+or parne ak salsa.            The child isn't going.
+os en xa?                     Why not?
+or en mafa.                   Because it's raining.
+```
+
+**Keep the opener**, and pause before and after. To read a short reply in full, put its pieces into the last full sentence:
+
+| They said | You reply | In full |
+| --- | --- | --- |
+| `or parne marko parta.` | `os xo?` | `os parne xo parta?` |
+| `or parne ak salsa.` | `os en xa?` | `os en xa ux parne ak salsa?` |
+| `ar al parne il karyo nara.` | `ar ak ol karyo.` | `ar ak al parne ol karyo nara.` |
+| `os ye marko parta?` | `or laro.` | `or we laro parta.` |
+
+- A word goes where the word with the same ending was.
+- Something new goes first, straight after the opener.
+- "Not" goes in front of everything, straight after the opener. `ar ak ol karyo` says there is no one book that every child learns.
+- The rest stays, "not" included. `os en xa?` asks why the child is *not* going.
+- Only the main sentence changes, never one inside `on … ux`.
+- Say it from your own side: their `ye`, you, is your `we`, I.
+
+What you refuse is dropped, and the next reply starts from what still stands.
+
+**You answer for the whole sentence.** After `os xe marko parta?`, who saw a bird, `or parne` says that you saw it happen. If you only worked it out, say `ur parne`.
+
+**You still can't hide a choice.** "Who learns a book?" "Every child" is refused, because it could be one book or a book each.
+
+```text
+ar xe karyo nara?             Who learns a book?
+ar al parne il karyo.         Every child, and their books may differ.
+```
+
+These are worth learning whole:
+
+| | |
+| --- | --- |
+| `or ha. os yo?` | Yes. And you? (after `os yo fansa?`, are you well?) |
+| `um fasko.` | Water, please. Only `um` and `om` can start a conversation this way. |
+| `om sanko.` | Oh, for a bed! |
+| `ak ir xi ux.` | I don't remember when. (Or where, or how: the talk decides.) |
 
 ## Which one, and what may change
 

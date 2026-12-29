@@ -13,6 +13,14 @@ from test_docs import examples
 from conlang.grammar import parses, problems
 
 SEEDS = 3000
+TURNS = (
+    "ar al parne il karyo nara; ar xe karyo nara; as ol karyo; ar ak ol karyo;"
+    "ar ha; ar ak ha; ar karyo; ar al parne; ar il karyo ox parne; ar wi rafe;"
+    "ar al kani ux we il karyo ox kani nara; ar al rati ux; os xo; ak or laro;"
+    "ar al parne ha; ar ak wi rafe ha; ar rati ux; or en mafa; as ye karyo;"
+    "ar al kani ux al rati ux; ar ak uk ha; ak ar ha; as xi ux; as lalo;"
+    "ar parne karyo laro nara; ir we ak ol laro parta"
+).split(";")
 
 
 def verdict(text: str) -> dict:
@@ -20,9 +28,14 @@ def verdict(text: str) -> dict:
         trees = parses(text)
     except ValueError:
         return {"text": text, "error": True}
-    found = problems(trees[0]) if len(trees) == 1 else []
+    (tree,) = trees if len(trees) == 1 else [("text", [])]
 
-    return {"text": text, "parses": len(trees), "problems": found}
+    return {
+        "text": text,
+        "parses": len(trees),
+        "short": sum(name == "short" for name, _ in tree[1]),
+        "problems": problems(tree),
+    }
 
 
 def damaged(words: list[str], rng: random.Random) -> list[str]:
@@ -44,9 +57,11 @@ def damaged(words: list[str], rng: random.Random) -> list[str]:
 def main() -> None:
     texts = examples()
     for seed in range(SEEDS):
-        words = Speaker(seed).sentence()
-        rng = random.Random(seed)
+        speaker, rng = Speaker(seed), random.Random(seed)
+        words, reply = speaker.sentence(), speaker.reply()
         texts += [" ".join(words), " ".join(damaged(words, rng))]
+        texts.append(f"{' '.join(words)}. {' '.join(reply)}. or karyo.")
+        texts.append(". ".join(rng.choices(TURNS, k=rng.randint(2, 6))))
     texts.append(". ".join(examples()[:4]))
     json.dump([verdict(t) for t in texts], sys.stdout)
 

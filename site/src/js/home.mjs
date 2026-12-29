@@ -182,6 +182,29 @@ function promise() {
   show();
 }
 
+// Every child what?
+function reply() {
+  const form = $('#reply form');
+  const MEANS = {
+    'ar al parne.': 'Every child.',
+    'ar al parne ol karyo.': 'Every child, and it’s one book for all of them.',
+    'ar al parne il karyo.': 'Every child, and their books may differ.',
+  };
+  function show() {
+    const said = chosen(form, 'answer');
+    const refused = check(`ar xe karyo nara? ${said}`).problems.length > 0;
+    const verdict = $('#reply .verdict');
+    $('#reply .ward .said').innerHTML = paint(said);
+    $('#reply .means').textContent = MEANS[said];
+    verdict.textContent = refused
+      ? 'Refused. Is it one book, or may each child’s be different?'
+      : 'Accepted.';
+    verdict.classList.toggle('bad', refused);
+  }
+  form.addEventListener('change', show);
+  show();
+}
+
 // Boathouse or houseboat?
 function build() {
   const form = $('#build form');
@@ -288,10 +311,16 @@ function say() {
     });
     out.innerHTML = cards.join('');
     if (words.length) trouble ||= judge(text);
-    const fine = missing
-      ? 'This reads exactly one way, but it uses a word the lexicon doesn’t '
-        + 'have yet.'
-      : 'This reads exactly one way and breaks no rules.';
+    let fine = 'This reads exactly one way and breaks no rules.';
+    if (missing) {
+      fine = 'This reads exactly one way, but it uses a word the lexicon '
+        + 'doesn’t have yet.';
+    }
+    else if (words.length && !trouble && check(text).short) {
+      fine = 'This reads exactly one way. Without a main word ending in -a, '
+        + 'a sentence is a short reply. It borrows that word from an earlier '
+        + 'one.';
+    }
     verdict.textContent = trouble || (words.length ? fine : '');
     verdict.classList.toggle('bad', Boolean(trouble));
   }
@@ -305,4 +334,6 @@ function say() {
   show();
 }
 
-[dial, rain, promise, build, colour, poem, say].forEach((start) => start());
+[dial, rain, promise, reply, build, colour, poem, say].forEach(
+  (start) => start(),
+);

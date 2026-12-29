@@ -10,12 +10,14 @@ from functools import wraps
 from conlang.words import Word, read
 
 type Tree = tuple[str, list[Tree | Word]]
+type Parts = list[Tree | Word]
 type Found = list[tuple[list[Tree | Word], int]]
 type Rule = Callable[[Parser, int], Found]
 
 ROLES = "eou"
 DENIALS = ("ak", "ek", "ik", "uk")
 WHICH = ("al", "il", "ol", "ul")
+SETTINGS = ("setting", "doubted")
 
 
 def node(name: str) -> Callable[[Rule], Rule]:
@@ -195,13 +197,12 @@ class Parser:
 
         return then(body, self.close)
 
+    def piece(self, i: int) -> Found:
+        """Any part of a sentence but its -a word."""
+        return self.phrase(i) + self.setting(i) + self.subclause(i)
+
     def item(self, i: int) -> Found:
-        body = (
-            self.phrase(i)
-            + self.predicate(i)
-            + self.setting(i)
-            + self.subclause(i)
-        )
+        body = self.piece(i) + self.predicate(i)
 
         return body + then(self.particle(i, *DENIALS), self.item)
 
@@ -210,8 +211,13 @@ class Parser:
         return [
             (parts, j)
             for parts, j in many(self.item(i), self.item)
-            if sum(is_tree(p) and p[0] == "predicate" for p in parts) == 1
+            if sum(map(is_predicate, parts)) == 1
         ]
+
+    @node("reply")
+    def reply(self, i: int) -> Found:
+        """Pieces with no -a word. A denial can only come first."""
+        return many(then(self.denials(i), self.piece), self.piece)
 
     @node("opener")
     def opener(self, i: int) -> Found:
@@ -220,10 +226,11 @@ class Parser:
 
         return one + then(linked, self.opener)
 
-    def source(self, i: int) -> Found:
-        start = many([([], i)], lambda j: self.particle(j, *DENIALS))
+    def denials(self, i: int) -> Found:
+        return many([([], i)], lambda j: self.particle(j, *DENIALS))
 
-        return then(start, self.opener)
+    def source(self, i: int) -> Found:
+        return then(self.denials(i), self.opener)
 
     def sourced(self, i: int) -> Found:
         """A clause inside a sentence, which may name its own source."""
@@ -233,8 +240,14 @@ class Parser:
     def sentence(self, i: int) -> Found:
         return then(self.source(i), self.clause)
 
+    @node("short")
+    def short(self, i: int) -> Found:
+        """A sentence without its -a word, which has to be borrowed."""
+        return then(self.source(i), self.reply)
+
     def text(self) -> Iterator[Tree]:
-        for parts, j in many(self.sentence(0), self.sentence):
+        """Full sentences run together, or one short reply by itself."""
+        for parts, j in many(self.sentence(0), self.sentence) + self.short(0):
             if j == len(self.words):
                 yield ("text", parts)
 
@@ -265,14 +278,137 @@ def picked(noun: Tree) -> bool:
     return any(w.text in WHICH or w.kind == "pronoun" for w in own)
 
 
-def problems(tree: Tree) -> list[str]:
-    """Break the rule that says what may vary, clause by clause."""
-    found = []
-    for name, parts in walk(tree):
-        if name == "clause":
-            found += clause_problems(parts)
+def problems(text: Tree) -> list[str]:
+    """Hidden choices, with each short reply read in full."""
+    found: list[str] = []
+    said: Parts = []
+    before: Parts = []
+    for name, (*opening, (_, items)) in text[1]:
+        borrows = name == "short" or is_answer(items)
+        pieces = [p for p in items if not is_predicate(p)]
+        refused = denies(opening) or denies(pieces)
+        asked = opening[-1][1][0].ending == "s"
+        whole = complete(said, pieces) if borrows else items
+        old = clause_problems(said) if borrows else []
+        found += unplaced(said, pieces) if borrows else []
+        found += [p for p in clause_problems(whole) if p not in old]
+        found += [p for item in items for p in inner_problems(item)]
+        if not borrows:
+            said = before = whole
+        elif not refused:
+            said, before = whole, said if asked else whole
+        else:
+            said = take_back(said, before, pieces)
 
     return found
+
+
+def denies(parts: Parts) -> bool:
+    """Two denials cancel out: ak uk is already, and ak ek is still."""
+    return sum(isinstance(p, Word) for p in parts) % 2 == 1
+
+
+def take_back(said: Parts, before: Parts, refused: Parts) -> Parts:
+    """Drop what a question brought in, or only the pieces refused."""
+    slots = {slot(p) for p in refused} - {""}
+    kept = [p for p in said if slot(p) not in {*slots, ""} and p not in before]
+
+    return complete(before, kept) if slots else before
+
+
+def inner_problems(item: Tree | Word) -> list[str]:
+    if not is_tree(item):
+        return []
+
+    return [
+        problem
+        for name, parts in walk(item)
+        if name == "clause"
+        for problem in clause_problems(parts)
+    ]
+
+
+def complete(said: Parts, reply: Parts) -> Parts:
+    """Put each piece in place of its like, or in front if it has none."""
+    news = any(
+        slot(p) == "ux" and not asks(p) and p not in said for p in reply
+    )
+    whole = [loosen(p) if news else p for p in said]
+    added = []
+    for piece in reply:
+        alike = [i for i, p in enumerate(said) if replaces(piece, p)]
+        rivals = [p for p in reply if slot(p) == slot(piece)]
+        if slot(piece) and piece in said:
+            whole[said.index(piece)] = piece
+        elif len(alike) == len(rivals) == 1:
+            whole[alike[0]] = piece
+        else:
+            added.append(piece)
+
+    return added + whole
+
+
+def loosen(part: Tree | Word) -> Tree | Word:
+    """Doubt an al setting once a new one arrives.
+
+    People can tell a time from a place. This check cannot, so it lets no
+    ox rely on the old setting, and still asks for ol or il.
+    """
+    if slot(part) == "ux" and starts_with(part, "al"):
+        return ("doubted", part[1])
+
+    return part
+
+
+def slot(part: Tree | Word) -> str:
+    """The kind of piece: its ending, its opening word or ux."""
+    if not is_tree(part) or is_predicate(part):
+        return ""
+    if part[0] == "phrase":
+        return f"-{role(part[1][0])}"
+
+    return "ux" if part[0] in SETTINGS else part[1][0].text
+
+
+def replaces(piece: Tree | Word, old: Tree | Word) -> bool:
+    """A setting only fills an open question or repeats itself here."""
+    if not slot(piece) or slot(piece) != slot(old):
+        return False
+
+    return slot(piece) != "ux" or asks(old) or piece == old
+
+
+def asks(setting: Tree) -> bool:
+    return any(
+        isinstance(p, Word) and p.kind == "pronoun" and p.text[0] == "x"
+        for _, parts in walk(setting)
+        for p in parts
+    )
+
+
+def unplaced(said: Parts, reply: Parts) -> list[str]:
+    """Pieces that could go in more than one place."""
+    found = []
+    for name in dict.fromkeys(slot(p) for p in reply if slot(p)):
+        old, new = ([p for p in ps if slot(p) == name] for ps in (said, reply))
+        if name != "ux" and old and len(old + new) > 2:
+            found.append(f"{name}: two of these, so say the whole sentence")
+    return found
+
+
+def is_predicate(part: Tree | Word) -> bool:
+    return is_tree(part) and part[0] == "predicate"
+
+
+def is_answer(items: Parts) -> bool:
+    """Is the only -a word ha, which stands for what was asked?"""
+    words = [
+        does[1][-1].text
+        for predicate in filter(is_predicate, items)
+        for does in filter(is_tree, predicate[1])
+    ]
+
+    return words == ["ha"]
 
 
 def clause_problems(parts: list[Tree | Word]) -> list[str]:
@@ -280,7 +416,10 @@ def clause_problems(parts: list[Tree | Word]) -> list[str]:
     every_noun = [n for stretch in stretches(parts) for n in stretch]
     for stretch in stretches(parts):
         ranged = [
-            word for n in stretch if starts_with(n, "al") for word in heads(n)
+            word
+            for n in stretch
+            if starts_with(n, "al") and n[0] != "doubted"
+            for word in heads(n)
         ]
         for noun in stretch:
             for key in keys(noun):
@@ -315,7 +454,7 @@ def stretches(parts: list[Tree | Word]) -> list[list[Tree]]:
 
 def own_nouns(item: Tree) -> list[Tree]:
     """Nouns and settings of this clause, not of clauses inside it."""
-    if item[0] == "setting":
+    if item[0] in SETTINGS:
         return [item]
     if item[0] not in ("phrase", "namely"):
         return []
@@ -340,7 +479,7 @@ def starts_with(noun: Tree, text: str) -> bool:
 def heads(noun: Tree) -> list[str]:
     """The head word, or every linked word of a setting's last quality."""
     words = [w for w in noun[1] if isinstance(w, Word)]
-    if noun[0] == "setting":
+    if noun[0] in SETTINGS:
         quality = [p for p in noun[1] if is_tree(p)][-1]
         words = [w for w in quality[1] if isinstance(w, Word)]
 

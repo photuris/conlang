@@ -18,13 +18,13 @@ Vowels are `a e i o u`. There are no other sounds, no tones and no length contra
 - `w` may be said as *v*. `f` must stay voiceless, or `we ho` and `feho` would sound the same.
 - Any *r* will do. Before `k`, `n` may be said as in *sink*.
 
-**Stress** falls on the last vowel of every content word: *ranKO*, *parnunkarYO*. That vowel carries the word's part in the sentence, which is the costliest thing to mishear. Particles and pronouns are light, so the stresses of two Nulsa words never meet: *wi ranKO yi runKA*. If a sentence has no content word or name, every pronoun in `-a` takes the stress: *or HA*, *or HA ax HA*. A name keeps its own stress, which may land beside another.
+**Stress** falls on the last vowel of every content word: *ranKO*, *parnunkarYO*. That vowel carries the word's part in the sentence, which is the costliest thing to mishear. Particles and pronouns are light, so the stresses of two Nulsa words never meet: *wi ranKO yi runKA*. If a sentence has no content word or name, every pronoun in `-a` takes the stress: *or HA*, *or HA ax HA*. If there is none of those either, the last pronoun does: *os XO*, *os xe XO*. A name keeps its own stress, which may land beside another.
 
 Light vowels are never reduced. `we` and `wo` differ only in the vowel, so say it in full.
 
 **In song and verse** the stress of content words may move to the vowel before the last: *RANko*, *parnunKARyo*. Keep to one pattern within a line. Everything else stays the same. No two words differ by stress, so this is an accent and never changes the meaning. It brings out the respect vowel, as when *RINka* becomes *RUNka*.
 
-**A pause** separates sentences. In writing it is a full stop, question mark or exclamation mark. Without the pause a sentence still splits one way for anyone who hears all the sounds, but a listener who merges *r* with *l*, *m* with *n* or *s* with *sh* needs it.
+**A pause** separates sentences. In writing it is a full stop, question mark or exclamation mark. Without the pause a sentence still splits one way for anyone who hears all the sounds, but a listener who merges *r* with *l*, *m* with *n* or *s* with *sh* needs it. A [short reply](#short-replies) always needs a pause on each side.
 
 ## Word shapes
 
@@ -88,12 +88,14 @@ The link vowel states how the first root relates to the second. The second root 
 Braces repeat, brackets are optional, bars separate choices. `WORD-x` is a root word or compound ending in that vowel.
 
 ```text
-text       = sentence { sentence }
+text       = sentence { sentence } | short
 sentence   = opening clause
+short      = opening { denial } piece { piece }
 opening    = { denial } opener { "ax" opener }
 opener     = particle in -r, -s or -m
 clause     = item { item }                      exactly one is a predicate
-item       = { denial } ( phrase | predicate | setting | subclause )
+item       = { denial } ( piece | predicate )
+piece      = phrase | setting | subclause
 denial     = "ak" | "ek" | "ik" | "uk"
 
 phrase     = noun { "ax" noun } | noun { "ex" noun }
@@ -119,7 +121,8 @@ Further conditions:
 2. The `ux` that closes a clause may be dropped only at the end of a sentence. The `ux` that closes a setting may never be dropped.
 3. If a clause contains `al`, every other noun in that clause needs `al`, `il`, `ol` or `ul`, or must be a pronoun or carry a pronoun quality such as `wi`.
 4. Only an `il` noun may take `ox`. The `ox` word must match, letter for letter, exactly one `al` word in the same clause with no denial between them. Nouns after `ix` count.
-5. Each sentence stands between pauses.
+5. Each sentence stands between pauses. Sentences run together are never read as short replies.
+6. Conditions 3 and 4 apply to a short reply as it reads in full.
 
 ## Meaning rules
 
@@ -134,7 +137,7 @@ Further conditions:
 | `ar ak ol karyo al parne sanya` | No single book is known to every child. |
 | `ar al parne ak ol karyo sanya` | No child knows any book. |
 
-**Denial before the opener** denies the knowing, asking or requiring, and leaves the content open. `ak or mafa` neither claims nor denies rain. `uk or mafa` says I have not yet seen whether it is raining. `ik or mafa` says I only seem to see rain.
+**Denial before the opener** denies the knowing, asking or requiring, and leaves the content open. `ak or mafa` neither claims nor denies rain. `uk or mafa` says I have not yet seen whether it is raining. `ik or mafa` says I only seem to see rain. After a denied opener, `x-` names what isn't known: `ak ir xo pafa` is "I don't remember who fell".
 
 **Phase.** `ek P` says P was so and is not. `uk P` says P is not so and is expected. Both take their background for granted, and denying them leaves the background standing. So `ak ek P` is "still": P was so, and has not stopped. `ak uk P` is "already": P was to be expected, and is so. If P was never so, neither `ek P` nor `ak ek P` is a proper thing to say.
 
@@ -144,12 +147,44 @@ Further conditions:
 
 **Answers.** After a question, `ha` stands for what was asked. `or ha` yes, `or ak ha` no, `ak or ha` I can't tell by looking, `uk or ha` I haven't seen yet.
 
+## Short replies
+
+A reply may leave out its `-a` word. It keeps its opener, has at least one piece (a noun phrase, a setting, or a clause with `an en on un`) and stands alone between pauses.
+
+**Read it in full.** Take the sentence it answers, and work in the main clause only.
+
+1. A noun phrase, with any nouns joined to it, takes the place of the one with the same ending.
+2. A clause takes the place of the one with the same opening word.
+3. A setting fills an `xi` setting. Otherwise a time takes the place of a time, a place of a place and a manner of a manner.
+4. A piece with nothing to replace goes in front.
+5. Everything else stays where it was, denials included.
+
+If two pieces could go in the same place, say the whole sentence.
+
+| After | The reply | Reads in full |
+| --- | --- | --- |
+| `or parne marko parta` | `os xo` what? | `os parne xo parta` |
+| `or parne marko parta` | `or marke parno` no, the bird saw the child | `or marke parno parta` |
+| `or parne ak marko parta` | `os xo` what? | `os parne ak xo parta` what didn't the child see? |
+| `or parne ak salsa` | `or en mafa` because it's raining | `or en mafa ux parne ak salsa` |
+| `or parne marko parta` | `or ak marko` not a bird | `or ak parne marko parta` |
+| `ar al parne ol karyo nara` | `ar ak ol karyo` not one book for all | `ar ak al parne ol karyo nara` |
+
+**A denial** goes straight after the opener and covers the whole sentence. `or ak marko` does not say that the child saw something else. Before the opener, a denial denies the knowing, as always: `ak or marko`, from looking I can't say whether it was a bird.
+
+**Which sentence it answers.** The last one with an `-a` word of its own, whoever said it, with the changes made by replies since. `ha` counts as a reply. What a reply refuses goes back to what stood before, so in `or ak marko. or rakwo.` the flower was seen. `or ak ha`, no, and `ak or ha`, I can't tell, take back all that the last question brought in, because a question nobody has said yes to settles nothing. Two denials make a yes: `or ak uk ha`, already. To reach an older sentence, or a clause inside one, repeat the words you need: `os on xe mana?` that who stays?
+
+**When nothing has been said yet**, only `um` and `om` can start this way: `um fasko`, water, please. `om sanko`, oh, for a bed. Once somebody has spoken, a sentence without an `-a` word is a reply.
+
+**The rest follows from the full sentence.** The opener covers all of it, so `or rafe` claims that you saw the whole event, and not only that you saw the friend. Borrowed pronouns keep the people they meant. A choice that `al` leaves open still has to be settled: the answer to `ar xe karyo nara?`, who learns a book, can't be just "every child". It is `ar al parne ol karyo`, one book for all, or `ar al parne il karyo`, and theirs may differ.
+
 ## Everyday constructions
 
 | To say | Use | Example |
 | --- | --- | --- |
 | can, want to, try to, about one's own act | the word in `-i` before the predicate | `or parne kati pakwa` the child can sleep |
 | begin, continue, do again, do mistakenly | `mali`, `sarmi`, `pansi`, `kalti` before the predicate | `or parne mali pakwa` the child falls asleep |
+| almost, pretend to | `kaski`, `larpi` before the predicate | `or marko kaski pafa` the bird almost fell |
 | can be done | `kati` before the predicate, with nobody named as doing it | `ar kaso kati fanka` the food can be eaten |
 | the opposite | an `-on-` compound with `tarsa` | `lankontarsa` short |
 | put back as it was | `farna` with the earlier state in `-u` | `um ye taha on ul karyo malki masku farna` please return this text to its earlier form |
@@ -159,11 +194,17 @@ Further conditions:
 | more than | the verb `nama` | `or ye wo mawi nama` you are bigger than me |
 | possession | a pronoun quality or `ralya` | `wi karyo`, my book |
 | counting | digits in `-i` | `or rarsi marko pafa` two birds fell |
+| put | `taha` with an `on` clause that ends in the place | `um ye taha on ul karyo narpontaspa` please put this book in the house |
+| only | a second, short sentence | `or parne ul marko parta. or ak paste.` only the child saw this bird |
+| thank you | `samenkapa` for a gift, `kapa` for anything else | `ir we yu kapa` I feel joy toward you |
 | cause to | `taha` with an `on` clause | `or fante taha on panto parya` the wind makes the door open |
 
 ## Known limits
 
 - Names do not split out of unspaced text.
-- A listener who merges *r* with *l*, *m* with *n* and *s* with *sh*, all three at once, can mistake one legal sentence for another. The simulation swapped the last consonants of small words only, and skipped sentences with more than eight of them. There it happened in 42 of 1,903 correct sentences when each sentence was heard separately, and in 98 when they ran together.
+- A listener who merges *r* with *l*, *m* with *n* and *s* with *sh*, all three at once, can mistake one legal sentence for another. The simulation swapped the last consonants of small words only, and skipped sentences with more than eight of them. There it happened in 54 of 1,903 correct sentences when each sentence was heard separately, and in 110 when they ran together. Before short replies the figures were 42 and 98. Of 2,277 random short replies, 78 could be heard as something else.
+- Forgetting the `-a` word used to be an error. Now it makes a short reply, and the checker can only point that out.
+- The checker can't tell a time from a place. Once a reply brings a new setting, it lets no `ox` rely on an earlier setting with `al`, and the speaker has to say the whole sentence.
+- `falsa`, full, and `falta`, lack, are nearly opposites and one consonant apart. Avoid pairs such as `faskonfalsa` and `faskonfalta`.
 - `e` covers both natural origin and official act. Neon objects to this, and the objection stands.
 - `ox` tells dimensions apart by the exact word. Two `al` nouns with the same word and the same ending cannot be distinguished without a compound.

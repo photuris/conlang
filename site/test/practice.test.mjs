@@ -37,7 +37,8 @@ test('every hidden vowel completes correct Nulsa', () => {
     assert.match(meaning, /[.?]$/);
     const whole = fill(text, answer(text));
     if (text.includes(' ')) {
-      assert.deepEqual(check(whole), { parses: 1, problems: [] }, whole);
+      const { parses, problems } = check(whole);
+      assert.deepEqual([parses, problems], [1, []], whole);
     }
     else assert.equal(classify(whole).kind, 'word');
     [...VOWELS].forEach((vowel) => {

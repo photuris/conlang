@@ -37,6 +37,18 @@ export const SENTENCES = [
   ['ur [a]n mafa ux we mana.', 'If it rains, I’ll stay.'],
   ['[a]k ur ha.', 'I can’t work it out.'],
   ['or we parn[u]nlalo taya.', 'I hear a song for a child.'],
+  [
+    'or parne marko parta. os x[o]?',
+    'The child sees a bird. You ask: sees what?',
+  ],
+  [
+    'or parne marko parta. os x[e]?',
+    'The child sees a bird. You ask: who does?',
+  ],
+  [
+    'ar xe karyo nara? ar al parne [i]l karyo.',
+    'Who learns a book? Every child, and their books may differ.',
+  ],
   ['em ak ye [u]l karyo kasta.', 'You must not change this text.'],
   ['[e]m ak ye ul karyo kasta.', 'You must not change this text.'],
   ['ir we mana [e]n mafa.', 'I’m staying because it’s raining.'],

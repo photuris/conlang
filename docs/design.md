@@ -19,7 +19,7 @@ This is also a list of what goes wrong between people and AI systems. "The tests
 | --- | --- | --- |
 | Esperanto | Lego words, the table of correlatives | Any root can be an affix, and compounds state how their parts relate, so a boathouse and a houseboat cannot be confused. The table of small words is a grid of vowels and consonants. |
 | Lojban | Every sentence has one parse, vocabulary built by computer | Kept both. Dropped numbered argument slots, which are hard to memorise, for five endings that never change. |
-| Toki Pona | A small vocabulary that nudges thought | 216 roots, but precise ones. |
+| Toki Pona | A small vocabulary that nudges thought | 230 roots, but precise ones. |
 | Ithkuil | Meaning packed into grammar | Only as much as fits in two vowels. |
 | Quenya | Open syllables, liquids and nasals, the linking *n* | The sound of the whole language. |
 | Arabic and Hebrew | Consonants hold the concept, vowels shift it | Every root is two consonant slots. The first vowel says in what respect, the last says what part. |
@@ -39,6 +39,23 @@ Two ideas we have not seen combined before are the vowel table doing the same wo
 **What may change.** Astra's contribution. "Every night there's a bed for her" can be a promise of one bed or permission to move her. In Nulsa, once a clause says `al`, every, each other noun has to say `ol`, fixed, or `il`, may differ, unless it is already settled by a pronoun, a name or a word like "this".
 
 **Kinds of not.** `ak` not, `ek` no longer, `ik` only seemingly, `uk` not yet. "Still" and "already" fall out as not-no-longer and not-not-yet, an old observation in linguistics (Löbner).
+
+## Short replies
+
+The council that designed Nulsa was later asked for a language with no brief at all. It came up with Tala, which let speakers be vaguer but was better at repairing a conversation. If you only caught "saw", you could ask for the rest in two words. In Nulsa you had to build a whole sentence.
+
+Short replies fix that without a new word, because an ending already says where its piece belongs. A reply is read as a full sentence, so the old rules decide what "not" covers, what the opener vouches for and whether a choice is hidden. "Who learns a book?" "Every child" is refused until you say whether it is one book.
+
+It costs two things:
+
+- A forgotten `-a` word is no longer an error. The checker can only say that it sees a short reply.
+- Pauses matter more. If replies could be run together with other sentences, a listener who blurs *r* with *l*, *m* with *n* and *s* with *sh* could mishear 810 of 1,903 test sentences, up from 98. So a short reply must stand alone between pauses, which brings the figure to 110.
+
+## How many roots
+
+Nulsa's root shape allows 315 roots. Eighteen sound rude somewhere and 230 are used, so 67 are left. The council adds a root only when no clear compound or phrase does the job. For the everyday words that meant 14 roots and 91 compounds.
+
+Two roots in one field may not sound alike, and neither may two words that could fill the same place in the same sentence. That second test turned down several good shapes. `kansa` could not mean "tired", because `kansi maha`, works tiredly, is too close to `pansi maha`, works again. It means "itch".
 
 ## Stress
 
@@ -78,6 +95,8 @@ These are the council's summaries from memory and have not been checked against 
 
 - **The small-word table was wrong.** Newcomers' guesses showed that four of the five "which one" words were in the wrong place. They now score 74% on new models, up from 25%, though some meanings were reworded between the two runs.
 - **The home vowel was cut.** The chair liked it. The data did not.
+- **Newcomers outvoted us on pictures.** We test compounds on models that have never seen the language, and drop or change what they misread. Six of the first sixteen everyday ones went that way.
+- **The primer now shows short replies in full.** Before, four models wrote out 37 of 48 correctly. After, four other models got 48 of 48.
 - **Judging by respect did not produce agreement.** We expected models to agree more about borderline cases when they answered by origin, form, substance and function. They agreed less. The respects bring out information a yes or no hides, and that is all we can say for them.
 
 Details are in the [experiment log](../experiments/README.md).
@@ -85,18 +104,22 @@ Details are in the [experiment log](../experiments/README.md).
 ## Recorded dissent
 
 - **Neon:** natural origin and official status should not share `e`. A tomato is a fruit by growth and a vegetable by court ruling, and Nulsa calls both "origin".
+- **Neon:** the opener of a short reply should vouch only for the pieces in it. A says `er parne marko parta`, I'm told the child saw a bird. B, who saw only a friend walk by, says `or rafe`, and hearsay has become an eyewitness report. The council's answer is that B has claimed too much and should say less. Neon's is that people will do it anyway.
+- **Neon:** the language should stay without words for woman and man. The others wanted to be able to say *mother* and *brother*.
+- **Neon:** itching is too rare for a root.
+- **Astra:** "Shame can accompany guilt, fear can misjudge danger, and a lack of wonder can be contentment. Teach those compounds as conventions." They are `kaltenpanka`, `tarmonnata` and `faxonfalta`.
 - **Neon:** the language should have a short hedge. Doubt now takes ordinary words such as `kalsa`, likely, and that is too long for something people should do often.
 - **Astra:** speakers may hear `il` as "must differ" when it means "may differ". If that happens in practice, the language has created the planning error it was built to prevent.
 - **Astra:** draft 2 should have added three roots and left the fourth place open. `falta`, lack, took it.
-- **Astra:** dignity should not be built from `talya`, worthy, because worth suggests something earned. The council agreed, so the word is still missing.
+- **Astra:** dignity should not be built from `talya`, worthy, because worth suggests something earned. The council agreed, and dignity now has a root of its own, `lalta`.
 - **Opus:** all of this has been tested on language models. The first person to try to hold a conversation will find things we did not.
 
 ## Next
 
 1. Put it in front of a person. An hour with the primer will teach us more than another round of models.
-2. Record a human voice, and check that listeners can tell the light pronouns `we` and `wo` apart. Say `or we yo parta` and `or wo ye parta` in a noisy room and ask who saw whom. The samples in `assets/audio/` are synthetic.
+2. Record a human voice, and check that listeners can tell the light pronouns `we` and `wo` apart. Say `or we yo parta` and `or wo ye parta` in a noisy room and ask who saw whom. Then try the pairs most likely to slip: `rarti` and `ralpi`, right and cold, and `lalti` and `larpi`, with dignity and pretending. The samples in `assets/audio/` are synthetic.
 3. Test whether anyone hears `il` as "must differ".
-4. Give the commonest opposites roots of their own. `lankontarsa`, short, is four syllables, and it begins with the same `lank-` as `lanka`, the word it reverses. Test whether listeners confuse them.
+4. Give the commonest opposites roots of their own. `lankontarsa`, short, is four syllables, and it begins with the same `lank-` as `lanka`, the word it reverses. The council chose to wait, because five shapes is a lot to spend on a guess. Test whether listeners confuse them.
 5. Settle "fixed per child". One learner wrote `ol sanko ox parne`, a fixed bed for each child, which the rules forbid in favour of `il sanko ox parne`. Its reader understood it anyway. The learner may have the better idea.
-6. Grow the vocabulary where the texts ran out: *free*, *dignity*, *read*, kin terms, weather, the body.
+6. Find words for what is still missing: *easy*, *enough*, *half*, *tired*, *salt*, *sit* and a root for *only*. Every compound we tried would mislead.
 7. Decide whether official status deserves its own marking.

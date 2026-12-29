@@ -1,6 +1,6 @@
 """Slow ambiguity checks, spread over half the processor cores.
 
-Usage: python tests/deep_check.py short|merged
+Usage: python tests/deep_check.py short|merged|replies
 """
 
 import itertools
@@ -41,8 +41,15 @@ def short(first: str) -> Counter:
 
 
 def merged(seed: int) -> Counter:
+    return heard_as(Speaker(seed).sentence())
+
+
+def replies(seed: int) -> Counter:
+    return heard_as(Speaker(seed).reply())
+
+
+def heard_as(words: list[str]) -> Counter:
     """Hear r=l, m=n, s=x and count the sentences it could have been."""
-    words = Speaker(seed).sentence()
     spots = [
         i
         for i, w in enumerate(words)
@@ -72,7 +79,12 @@ def merged(seed: int) -> Counter:
 
 
 def main() -> None:
-    jobs = {"short": (short, SYMBOLS), "merged": (merged, range(SPOKEN))}
+    seeds = range(SPOKEN)
+    jobs = {
+        "short": (short, SYMBOLS),
+        "merged": (merged, seeds),
+        "replies": (replies, seeds),
+    }
     check, work = jobs[sys.argv[1]]
     chunk = 1 if check is short else 50
     workers = max(1, (os.cpu_count() or 2) // 2)

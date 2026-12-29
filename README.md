@@ -13,20 +13,21 @@ or marko we parta.        I see a bird. (I perceived it myself.)
 er marko parta.           I'm told a bird was seen.
 or ak mafa.               I see that it isn't raining.
 ak or mafa.               From looking, I can't say whether it's raining.
+os xo? or marko.          Saw what? A bird.
 or ho rikwa.              It's a flower to look at.
 or ho ak rokwa.           It isn't flower stuff.
 ```
 
 Nulsa makes it hard to hide how you know something, in what respect a word applies, what a promise allows to change, and which kind of "not" you mean. Five vowels do most of the work.
 
-**Status:** second draft, December 2026. It adds four roots and a guide to building words. The tests below used the first draft. Given the primer and lexicon, three pairs of language models from different families passed messages and scored 70 out of 72 on what they meant. A small model, GPT 6 Luna, got only 3 of 12 messages past the checker even with a revised primer. No person has tried yet.
+**Status:** second draft, December 2026. It adds short replies, 18 roots, about 120 compounds and a guide to building words. The tests below used the first draft. Given the primer and lexicon, three pairs of language models from different families passed messages and scored 70 out of 72 on what they meant. A small model, GPT 6 Luna, got only 3 of 12 messages past the checker even with a revised primer. For the second draft, models new to the language wrote out short replies in full: 37 of 48 were right with the first explanation, and 48 of 48, from other models, with a clearer one. No person has tried yet.
 
 ## Read
 
 - [Primer](docs/primer.md): start here
 - [Texts](docs/texts.md): a poem, a butterfly dream, a promise, a bug report
 - [Building words](docs/words.md): how any root can work as a prefix or suffix
-- [Lexicon](docs/lexicon.md): 216 roots and a starter set of compounds
+- [Lexicon](docs/lexicon.md): 230 roots and 197 compounds
 - [Grammar](docs/grammar.md): the full rules
 - [Design](docs/design.md): why it is this way, and what we are unsure of
 - [Experiments](experiments/README.md): what was tested, including what failed

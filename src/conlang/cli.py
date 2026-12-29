@@ -23,6 +23,12 @@ def check(sentence: str) -> None:
     found = [p for tree in trees for p in grammar.problems(tree)]
     if len(trees) != 1:
         found.append(f"{len(trees)} parses, expected 1")
+    if any(name == "short" for tree in trees for name, _ in tree[1]):
+        typer.echo(
+            "note: a sentence without a main -a word is a short reply. "
+            "It borrows the word from an earlier sentence.",
+            err=True,
+        )
     for problem in found:
         typer.echo(f"error: {problem}", err=True)
     if found:

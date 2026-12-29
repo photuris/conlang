@@ -9,6 +9,7 @@ export const MEDIALS = [...'ptkmnslrfhwyx', ...CLUSTERS];
 const DENIALS = ['ak', 'ek', 'ik', 'uk'];
 const WHICH = ['al', 'il', 'ol', 'ul'];
 const ROLES = 'eou';
+const SETTINGS = ['setting', 'doubted'];
 
 const medial = [...MEDIALS].sort((a, b) => b.length - a.length).join('|');
 const ROOT = `[${ONSETS}][aeiou](?:${medial})[aeiou]`;
@@ -207,12 +208,18 @@ class Parser {
     return this.node('predicate', i, () => this.linked(does, i));
   }
 
-  item(i) {
+  piece(i) {
     return [
       ...this.phrase(i),
-      ...this.predicate(i),
       ...this.setting(i),
       ...this.inner('subclause', i, 'an', 'en', 'on', 'un'),
+    ];
+  }
+
+  item(i) {
+    return [
+      ...this.piece(i),
+      ...this.predicate(i),
       ...then(this.particle(i, ...DENIALS), (j) => this.item(j)),
     ];
   }
@@ -225,6 +232,15 @@ class Parser {
     ));
   }
 
+  reply(i) {
+    const piece = (j) => this.piece(j);
+
+    return this.node('reply', i, () => many(
+      then(this.denials(i), piece),
+      piece,
+    ));
+  }
+
   opener(i) {
     return this.node('opener', i, () => {
       const one = this.kind(i, 'particle', 'rsm');
@@ -234,10 +250,12 @@ class Parser {
     });
   }
 
-  opening(i) {
-    const start = many([[[], i]], (j) => this.particle(j, ...DENIALS));
+  denials(i) {
+    return many([[[], i]], (j) => this.particle(j, ...DENIALS));
+  }
 
-    return then(start, (j) => this.opener(j));
+  opening(i) {
+    return then(this.denials(i), (j) => this.opener(j));
   }
 
   sourced(i) {
@@ -248,14 +266,19 @@ class Parser {
   }
 
   sentence() {
-    return then(this.opening(0), (j) => this.clause(j))
+    const whole = (name, rule) => then(this.opening(0), rule)
       .filter(([, j]) => j === this.words.length)
-      .map(([parts]) => ({ name: 'sentence', parts }));
+      .map(([parts]) => ({ name, parts }));
+
+    return [
+      ...whole('sentence', (j) => this.clause(j)),
+      ...whole('short', (j) => this.reply(j)),
+    ];
   }
 }
 
 function heads(noun) {
-  const from = noun.name === 'setting'
+  const from = SETTINGS.includes(noun.name)
     ? noun.parts.filter(isTree).at(-1)
     : noun;
 
@@ -282,7 +305,7 @@ function picked(noun) {
 }
 
 function ownNouns(item) {
-  if (item.name === 'setting') return [item];
+  if (SETTINGS.includes(item.name)) return [item];
   if (item.name !== 'phrase' && item.name !== 'namely') return [];
   const nouns = item.parts.filter(isTree);
 
@@ -301,7 +324,9 @@ function clauseProblems(parts) {
     else stretches.push([]);
   });
   const found = stretches.flatMap((stretch) => {
-    const ranged = stretch.filter((n) => startsWith(n, 'al')).flatMap(heads);
+    const ranged = stretch.filter(
+      (n) => startsWith(n, 'al') && n.name !== 'doubted',
+    ).flatMap(heads);
 
     return stretch.flatMap((noun) => keysOf(noun).flatMap((key) => [
       ...(ranged.filter((w) => w === key).length === 1 ? [] : [
@@ -322,23 +347,134 @@ function clauseProblems(parts) {
   return found;
 }
 
-export function problems(tree) {
-  return [
-    ...(tree.name === 'clause' ? clauseProblems(tree.parts) : []),
-    ...tree.parts.filter(isTree).flatMap(problems),
-  ];
+function* clausesIn(tree) {
+  if (tree.name === 'clause') yield tree;
+  for (const part of tree.parts.filter(isTree)) yield* clausesIn(part);
 }
 
-/** Check a text. Gives the number of parses and any broken rules. */
+/** The kind of piece: its ending, its opening word or ux. */
+function slot(part) {
+  if (part.name === 'phrase') return `-${role(part.parts[0])}`;
+  if (SETTINGS.includes(part.name)) return 'ux';
+
+  return part.name === 'subclause' ? part.parts[0].text : '';
+}
+
+const asks = (setting) => setting.parts.flatMap(
+  (p) => (isTree(p) ? p.parts : [p]),
+).some((w) => w.kind === 'pronoun' && w.text[0] === 'x');
+
+const alike = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+/** Doubt an al setting once a new one arrives. People can tell a time from a
+ * place. This check cannot, so it lets no ox rely on the old setting, and
+ * still asks for ol or il. */
+const loosen = (part) => (slot(part) === 'ux' && startsWith(part, 'al')
+  ? { ...part, name: 'doubted' }
+  : part);
+
+/** A setting only fills an open question or repeats itself here. */
+function replaces(piece, old) {
+  if (!slot(piece) || slot(piece) !== slot(old)) return false;
+
+  return slot(piece) !== 'ux' || asks(old) || alike(piece, old);
+}
+
+/** Put each piece in place of its like, or in front if it has none. */
+function complete(said, reply) {
+  const news = reply.some((p) => slot(p) === 'ux' && !asks(p)
+    && !said.some((old) => alike(p, old)));
+  const whole = news ? said.map(loosen) : [...said];
+  const added = reply.filter((piece) => {
+    const places = said.flatMap((p, i) => (replaces(piece, p) ? [i] : []));
+    const rivals = reply.filter((p) => slot(p) === slot(piece));
+    const same = slot(piece) ? said.findIndex((p) => alike(p, piece)) : -1;
+    const lone = places.length === 1 && rivals.length === 1 ? places[0] : -1;
+    const place = same < 0 ? lone : same;
+    if (place >= 0) whole[place] = piece;
+
+    return place < 0;
+  });
+
+  return [...added, ...whole];
+}
+
+/** Pieces that could go in more than one place. */
+function unplaced(said, reply) {
+  const count = (parts, name) => parts.filter((p) => slot(p) === name).length;
+  const found = [...new Set(reply.map(slot))].filter((name) => (
+    name && name !== 'ux' && count(said, name)
+      && count([...said, ...reply], name) > 2
+  )).map((name) => `${name}: two of these, so say the whole sentence`);
+
+  return found;
+}
+
+const isPredicate = (part) => part.name === 'predicate';
+
+/** Is the only -a word ha, which stands for what was asked? */
+function isAnswer(items) {
+  const words = items.filter(isPredicate)
+    .flatMap((p) => p.parts.filter(isTree))
+    .map((does) => does.parts.at(-1).text);
+
+  return words.length === 1 && words[0] === 'ha';
+}
+
+/** Two denials cancel out: ak uk is already, and ak ek is still. */
+const denies = (parts) => parts.filter((p) => !isTree(p)).length % 2 === 1;
+
+/** Drop what a question brought in, or only the pieces refused. */
+function takeBack(said, before, refused) {
+  const slots = refused.map(slot).filter(Boolean);
+  const kept = said.filter((p) => ![...slots, ''].includes(slot(p))
+    && !before.some((old) => alike(p, old)));
+
+  return slots.length ? complete(before, kept) : before;
+}
+
+/** Hidden choices, with each short reply read in full. */
+function problems(sentences) {
+  const found = [];
+  let said = [];
+  let before = [];
+  sentences.forEach(({ name, parts }) => {
+    const opening = parts.slice(0, -1);
+    const items = parts.at(-1).parts;
+    const borrows = name === 'short' || isAnswer(items);
+    const pieces = items.filter((p) => !isPredicate(p));
+    const refused = denies(opening) || denies(pieces);
+    const asked = ending(opening.at(-1).parts[0]) === 's';
+    const whole = borrows ? complete(said, pieces) : items;
+    const old = borrows ? clauseProblems(said) : [];
+    found.push(
+      ...(borrows ? unplaced(said, pieces) : []),
+      ...clauseProblems(whole).filter((p) => !old.includes(p)),
+      ...items.filter(isTree).flatMap((item) => [...clausesIn(item)])
+        .flatMap((clause) => clauseProblems(clause.parts)),
+    );
+    if (borrows && refused) said = takeBack(said, before, pieces);
+    else {
+      before = borrows && asked ? said : whole;
+      said = whole;
+    }
+  });
+
+  return found;
+}
+
+/** Check a text. Counts parses and short replies, and lists broken rules. */
 export function check(text) {
   const segments = text.split(/[.?!]/).filter((s) => s.trim());
   const choices = segments.map((s) => new Parser(read(s)).sentence());
   const parses = segments.length
     ? choices.reduce((n, trees) => n * trees.length, 1)
     : 0;
+  const sentences = parses === 1 ? choices.flat() : [];
 
   return {
     parses,
-    problems: parses === 1 ? choices.flat().flatMap(problems) : [],
+    short: sentences.filter((s) => s.name === 'short').length,
+    problems: problems(sentences),
   };
 }

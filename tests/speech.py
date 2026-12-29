@@ -115,6 +115,21 @@ class Speaker:
 
         return out
 
+    def reply(self) -> list[str]:
+        """A sentence with no -a word outside its inner clauses."""
+        out = self.source()
+        if self.chance(0.2):
+            out.append(self.denial())
+        for _ in range(self.rng.randint(1, 2)):
+            if self.chance(0.7):
+                out += self.phrase(1)
+            elif self.chance(0.5):
+                out += [*self.quality(), "ux"]
+            else:
+                out += [self.pick(CLAUSE_OPENERS), *self.sourced(0), "ux"]
+
+        return out
+
     def closes_clause(self, words: list[str]) -> bool:
         """A final ux may be dropped unless it closes a setting."""
         return words[-2][-1] != "i" and self.chance(0.5)

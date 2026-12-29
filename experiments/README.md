@@ -180,3 +180,28 @@ Run `uv run python experiments/score_short_replies.py`.
 ## 10. Can newcomers read the script?
 
 Two strong models learned [Lunya](../docs/script.md) from its guide and made two mistakes in 288 random words. A middling one got 19 and then 29 of 96, and two small ones could not read it at all. The [log](script/README.md) has the details.
+
+## 11. Does the guide teach "female" and "male" clearly?
+
+**Method.** Four models that had not seen the language read the primer, the new section of the [word guide](../docs/words.md) and the list of roots, then translated and answered in their own words. We wrote the key first, and set the bar at three readers of four for every question. We changed the section where it failed and ran it again with new sentences. Haiku and Luna took both runs in fresh sessions, so we can compare two models across runs, although the questions also changed.
+
+| First guide | Score | Second guide | Score |
+| --- | --- | --- | --- |
+| Claude Sonnet 5.6 | 10/10 | GPT 6.1 Terra | 9/9 |
+| Gemini 4 Hydrogen | 10/10 | GLM 5.3 | 8/9 |
+| GPT 6 Luna | 9/10 | GPT 6 Luna | 8/9 |
+| Claude Haiku 5.5 | 8/10 | Claude Haiku 5.5 | 9/9 |
+
+**What failed.** Haiku and Luna read `nanti marko`, a male bird, as a bird that *looks* male. They took the last `i`, which only makes a quality, for the first `i`, which means "by form". The section now shows `fahi marko` beside `fihi marko` and says which vowel does what. After that all four read `fahi manyo` as a female animal.
+
+**What still fails.** GLM and Luna read `ur ho nanti narya`, I reckon this person is male, as someone who looks or behaves male. All four read the joined word `nantannarye` correctly. The guide now says to prefer the joined word for what someone is. We have not tested that last change.
+
+Haiku also wrote one sentence with two `-a` words. We counted its "looks female" for `fihi narya` as right, though it left out behaviour.
+
+The prompts, keys and replies are in [female-male](female-male/).
+
+## 12. Would longer roots still divide one way?
+
+Yes, if the third slot is a cluster other than `nt`, `nk` or `ns`. This one is a proof and not a test on readers: `longer_roots.py` searches every pair of readings of the same letters. It covers word shapes only, not names, mishearing or rude words.
+
+Run `uv run python experiments/longer_roots.py`.

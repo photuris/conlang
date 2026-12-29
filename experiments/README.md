@@ -139,3 +139,40 @@ Run `PYTHONPATH=tests uv run python experiments/stress.py`.
 **Caution.** The first half is weak evidence. A model with no guide got 9 of 12 from the wording of the options, where blind chance is 3. We made the same mistake in experiment 4, set A. The second half cannot be guessed that way.
 
 Run `uv run python experiments/score_word_building.py`.
+
+## 9. Do newcomers understand short replies and the new words?
+
+**Method.** Models that had never seen the language read the primer and the list of roots. Then they did two things, both with open answers, because multiple choice gave too much away in experiments 4 and 8. They wrote out 12 short replies as full sentences. And they said what a list of new compounds most likely meant. We ran it, changed what failed, and ran it again with new sentences and four other models.
+
+**Short replies written out exactly as the rule says**
+
+| First primer | Score | Second primer | Score |
+| --- | --- | --- | --- |
+| Kimi K3 | 11/12 | GPT 6.1 Terra | 12/12 |
+| GPT 6 Luna | 9/12 | Gemini 4 Hydrogen | 12/12 |
+| DeepSeek V4 Pro | 9/12 | Claude Sonnet 5.6 | 12/12 |
+| Claude Haiku 5.5 | 8/12 | GLM 5.3 | 12/12 |
+
+All four readers of the first primer missed the same item. They read `ar ak ol karyo`, not one book for all, as "no child learns any book". Three misplaced "why?" after "the child isn't going", and one of them lost the "not". Three went into the inner clause when one sentence sat inside another. The second primer shows four replies in full and says that "not" goes to the front and that only the main sentence changes.
+
+**Caution.** The second group had other models in it, some of them stronger. Both the primer and the readers changed, so we can't say how much each one helped.
+
+**What the pictures looked like to newcomers.** Before the second run we set a rule: a compound stays if at least two of four readers get its meaning or something close to it.
+
+| First list | Readers said | Result |
+| --- | --- | --- |
+| `tanunranka` hand for the ground, foot | shovel, shovel, shovel, spade | It now means shovel |
+| `farunmana` stay for a coming, wait | visit, visit, a visit, hotel | Dropped |
+| `rawenmasa` speech from the light, thunder | signal, inspired speech, wisdom, revelation | Dropped |
+| `tarunmansa` amount for a need, enough | budget, demand, a ration, ration | Dropped |
+| `rakwinmafa` rain like flowers, snow | shower of petals, raindrop, a rain of blossoms, snow | Dropped |
+| `fantunpanta` door for wind, window | vent, door wind, window, window | Replaced by a better one |
+| `samenkapa` gratitude | 2 of 4 | Kept |
+| cloud, debt, tooth, boredom, egg, danger, aeroplane | 3 of 4 each | Kept |
+| hair, calculator | 4 of 4 | Kept |
+
+Of the second list, *foot* (`salsunranka`), *window* (`rawunpanta`), *borrow*, *lend*, *smile*, *hug*, *skin*, *milk*, *lightning*, *month*, *swim*, *quarrel* and *thunder* (`nartonnansa`) went through without trouble. `tamanmana`, meant as "wait", was read as "patience" and now means that. "Wait" got a root. `taronfalta`, lack of need, was read as luxury and as poverty, so there is still no word for "enough". `karmunransa` was read as a thermos, a kettle and an oven, so the lexicon now gives its literal meaning first.
+
+57 of the 91 new compounds have not been tried on anyone.
+
+Run `uv run python experiments/score_short_replies.py`.

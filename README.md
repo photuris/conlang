@@ -27,6 +27,7 @@ Nulsa makes it hard to hide how you know something, in what respect a word appli
 - [Primer](docs/primer.md): start here
 - [Texts](docs/texts.md): a poem, a butterfly dream, a promise, a bug report
 - [Building words](docs/words.md): how any root can work as a prefix or suffix
+- [Lunya](docs/script.md): the script, with a font you can install
 - [Lexicon](docs/lexicon.md): 230 roots and 197 compounds
 - [Grammar](docs/grammar.md): the full rules
 - [Design](docs/design.md): why it is this way, and what we are unsure of

@@ -15,11 +15,20 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [dependency-groups]
-dev = ["pytest", "ruff"]
+dev = [
+    "brotli>=1.2.1",
+    "fonttools>=4.69.1",
+    "pytest",
+    "ruff",
+    "skia-pathops>=0.9.2",
+    "uharfbuzz>=0.57.0",
+]
 
 [tool.ruff]
 line-length = 79
 target-version = "py313"
+# The programs in council/ are records.
+extend-exclude = ["council"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "N", "UP", "B", "SIM", "RUF"]

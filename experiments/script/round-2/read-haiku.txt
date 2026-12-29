@@ -1,0 +1,28 @@
+print-20
+1: sekna lomi ona lutka
+2: maxi suyo hexu xoma
+3: nalu pekis ewo mana
+4: lona sox axi loka
+5: xeka rapa mona sinu
+6: rana roxe pamu mapi
+slanted-20
+1: mazi tupe fila lo
+2: nuxa lilu mane sano
+3: lana xeku ma lu
+4: yo lose xi sa
+5: fuwo lulu xeba kipo
+6: yo sumi kela sono
+print-16
+1: sa tunu rele sono
+2: nama luxi tope ka
+3: lo sete mihu xa
+4: rensa kolo mesu xi
+5: pa ximo tuka sele
+6: sa tono kemi lupa
+hurried
+1: kenu sapo fili ro
+2: mexa tolu sina pe
+3: lo nuku xamu ti
+4: ra sumo kexi tu
+5: fe lamu
+6: ye kuta sole mi

@@ -176,3 +176,7 @@ Of the second list, *foot* (`salsunranka`), *window* (`rawunpanta`), *borrow*, *
 57 of the 91 new compounds have not been tried on anyone.
 
 Run `uv run python experiments/score_short_replies.py`.
+
+## 10. Can newcomers read the script?
+
+Two strong models learned [Lunya](../docs/script.md) from its guide and made two mistakes in 288 random words. A middling one got 19 and then 29 of 96, and two small ones could not read it at all. The [log](script/README.md) has the details.

@@ -1,0 +1,28 @@
+print-20
+1: soye loxu ha lonyi
+2: ralki narke sinye xa
+3: kaminfanpa um nahanmase raka
+4: lomse xu ex loste
+5: ax mamsa pansi narse
+6: sotwantayse marpa tasa rapintati
+slanted-20
+1: rafa is tira yo
+2: parsantaxo tasto kosa manyi
+3: koska yu nayo tala
+4: al lofo tixo naxa
+5: fapsi tirna naxa wa
+6: lowa as mowantaso loxha
+print-16
+1: in farsi yu sisa
+2: ninye powanrafa kalonsinyi parsa
+3: farha on narpa ronintate
+4: sinyo loka pasto xo
+5: ix tarna pawe fayunfarka
+6: sarsa xe finme rasa
+hurried
+1: saysa taysa laysi riyyanlwa
+2: tare lari konanpaka taya
+3: fayanmayi fape sarantayi rupo
+4: saryi xare roxi xu
+5: un paspa tayya sara
+6: un yo we tiya

@@ -1,0 +1,28 @@
+print-20
+1: reska tespo parsonrexa fire
+2: liryi serma testo in
+3: we sosto rasa turko
+4: ol sakwe on wu
+5: fuspo tirsonfarto pifo melsu
+6: fulonliryu ralta nistonlelpu hi
+slanted-20
+1: falmi ir lale kayenlise
+2: losko sospo mitanfasku wu
+3: ferko nolsa kiryi payanfume
+4: parye ya talso wu
+5: in riwa mako kolti
+6: kensinleye moni neri ok
+print-16
+1: us sirse wo he
+2: lulpo pokwonluha koli an
+3: riku nine lunse nore
+4: panka nelsa letinsamo sansa
+5: im wu tarankilta talse
+6: tolu kamo tosto kerpenlofa
+hurried
+1: ya tekwo lapu lense
+2: os folta sorsunsaso pilti
+3: minkansine nolsinraska foko nerpa
+4: malpe al xe kolu
+5: lesko sokwa om falki
+6: he puryu kula karinpune

@@ -1,0 +1,28 @@
+print-20
+1: soye toxu ha tonyi
+2: relki nurke sinye xa
+3: kalminferpu um nuhanmase raka
+4: tolme xu ex toste
+5: ax malmu pensi nunse
+6: fokwantilme merpa tusa rarpinrati
+slanted-20
+1: rafa im tarka yo
+2: pursunkixo testo kolmu menyi
+3: koska yu feyo tela
+4: el lofo taxo fixa
+5: talpuntampi karnu nuxu wa
+6: tokwu es rowunnemo loxannahu
+print-16
+1: in farsi yu sisa
+2: ninye powunrefu kolonfiyi pusku
+3: faryu on nerpa rorintete
+4: sinyo loku posto xo
+5: ix terna pewe fayunfuru
+6: sarsu xe firme resu
+hurried
+1: falma nalsa lulmi rilyanlowa
+2: narne lerti konkentana raya
+3: farmenmesti farpu surtannaryi fespo
+4: surmi ir roxi xu
+5: en pempa talya setu
+6: en yo we tilu

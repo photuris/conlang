@@ -7,6 +7,7 @@ from conlang.script import (
     LEAN,
     Piece,
     outline,
+    pieces,
     trace,
 )
 
@@ -153,6 +154,31 @@ def verse(rows: list[str], lean: float, title: str) -> str:
     return sheet(94 * len(rows) + 36, "".join(body), title)
 
 
+def icon(radius: float = 12) -> str:
+    """The first two letters of nulsa. The whole word is too fine at 16 px."""
+    lead, n, u = pieces("nulsa")[:3]
+    x, drawn = 0.0, []
+    for step in (lead, n, u, Piece("", "tail", u.ends)):
+        path, width = outline(step)
+        shown = stroke(path, HUES.get(step.letter, CREAM), 12)
+        drawn.append(f'<g transform="translate({x:g} 0)">{shown}</g>')
+        x += width
+
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
+        f'<rect width="64" height="64" rx="{radius:g}" fill="{NIGHT}"/>'
+        f'<g transform="translate(33.5 32.0) scale(.46) skewX({-LEAN:g}) '
+        f'translate({-x / 2:g} 16)">{"".join(drawn)}</g></svg>\n'
+    )
+
+
+def wordmark() -> str:
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -66 230 132">'
+        f"{line('nulsa', 0, 0, 1, LEAN, hue=True)}</svg>\n"
+    )
+
+
 NIGHT_RIVER = [
     "or rati ux nali palo we parta.",
     "or kawontaspi ux ho pila.",
@@ -167,6 +193,8 @@ NIGHT_RIVER = [
 
 def plates() -> dict[str, str]:
     return {
+        "icon": icon(),
+        "wordmark": wordmark(),
         "consonants": consonants(),
         "vowels": vowels(),
         "foreign": foreign(),

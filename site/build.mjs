@@ -5,7 +5,6 @@ import {
 import { marked } from 'marked';
 
 import { classify } from './src/js/nulsa.mjs';
-import { seal } from './src/js/seal.mjs';
 import { entry, paint } from './src/js/words.mjs';
 
 const here = (path) => new URL(path, import.meta.url);
@@ -45,7 +44,6 @@ function page(name, title, description, body, script = '') {
     .replaceAll('<!--title-->', title)
     .replaceAll('<!--description-->', description)
     .replaceAll('<!--path-->', path)
-    .replace('<!--mark-->', seal('nulsa'))
     .replace('<!--body-->', () => body)
     .replace('<!--script-->', script && (
       `<script type="module" src="/js/${script}.mjs"></script>`
@@ -134,12 +132,13 @@ function entries() {
 
 rmSync(here('dist'), { recursive: true, force: true });
 mkdirSync(here('dist/fonts'), { recursive: true });
-['js', 'audio', 'style.css', 'og.png', 'icon.svg'].forEach(
+['js', 'audio', 'style.css', 'og.png', 'touch-icon.png'].forEach(
   (name) => cpSync(here(`src/${name}`), here(`dist/${name}`), {
     recursive: true,
   }),
 );
 cpSync(here('../assets'), here('dist/assets'), { recursive: true });
+cpSync(here('../assets/script/icon.svg'), here('dist/icon.svg'));
 FONTS.forEach(([family, file]) => cpSync(
   here(`node_modules/@fontsource-variable/${family}/files/${file}.woff2`),
   here(`dist/fonts/${file}.woff2`),

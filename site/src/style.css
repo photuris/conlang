@@ -112,16 +112,9 @@ header {
   padding: 1rem var(--side);
 }
 .mark { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; font: 500 1.75rem/1 Handjet, monospace; }
-.mark .seal { width: 2.5rem; }
 nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.35rem; }
 nav a { text-decoration: none; padding: 0.35rem 0; font-size: 1rem; }
 nav a:hover, nav [aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
-
-.seal { width: 3.5rem; aspect-ratio: 1; fill: none; stroke: var(--soft); stroke-width: 1.5; }
-.seal g { stroke: currentColor; stroke-width: 2.5; }
-.seal .dot { fill: currentColor; stroke: none; }
-.seal .lines-in { stroke: var(--text); stroke-linejoin: round; }
-.seal .hub { fill: var(--night); stroke: none; }
 
 canvas {
   position: absolute; inset: 0;

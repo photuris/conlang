@@ -60,6 +60,17 @@ export function paint(text) {
   return `<span lang="art-x-nulsa" class="nu">${letters}</span>`;
 }
 
+/** A word in the script. CSS draws it, so a search finds the word once. */
+export const lunya = (word) => (
+  `<div class="lunya" data-word="${word}" aria-hidden="true"></div>`
+);
+
+/** One word in a list. */
+export const entry = (word, meaning, note) => (
+  `<li${word.length > 12 ? ' class="long"' : ''}>${lunya(word)}`
+  + `${paint(word)}<span>${meaning}</span><small>${note}</small></li>`
+);
+
 export function dictionary(roots, compounds) {
   const byShape = new Map(roots.map((r) => [skeleton(r.root), r]));
   const whole = new Map(compounds.map((c) => [c.word, c.meaning]));

@@ -5,8 +5,9 @@ import { COMPOUNDS, ROOTS } from './data.mjs';
 import {
   day, merge, NEW_A_DAY, plan, read, replay, write,
 } from './schedule.mjs';
-import { entry } from './seal.mjs';
-import { dictionary, paint, VOWELS } from './words.mjs';
+import {
+  dictionary, entry, lunya, paint, VOWELS,
+} from './words.mjs';
 
 const KEY = 'nulsa.practice';
 const $ = (selector) => document.querySelector(`.practice ${selector}`);
@@ -51,7 +52,9 @@ const button = (name, text, key) => (
   `<button type="button" class="${name}">${text}${
     key ? ` <kbd>${key}</kbd>` : ''}</button>`
 );
-const large = (word) => `<p class="big">${paint(word)}</p>`;
+const large = (word) => (
+  `<p class="big">${paint(word)}</p>${lunya(word)}`
+);
 const hint = ({ language, hook }) => `<p class="soft">${
   language === 'coined'
     ? 'Made up, so there’s no hint'

@@ -122,7 +122,6 @@ nav a:hover, nav [aria-current] { text-decoration: underline; text-decoration-th
 .seal .dot { fill: currentColor; stroke: none; }
 .seal .lines-in { stroke: var(--text); stroke-linejoin: round; }
 .seal .hub { fill: var(--night); stroke: none; }
-.console .hub { fill: var(--deep); }
 
 canvas {
   position: absolute; inset: 0;
@@ -307,14 +306,16 @@ textarea {
 textarea:focus-visible { outline: 0; border-color: var(--a); }
 .words { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1.75rem 1.25rem; margin-top: 1.5rem; }
 .words li { display: flex; flex-direction: column; line-height: 1.35; font-size: 1rem; }
+.words .lunya { min-height: 1.4em; margin: 0; font-size: 2.5rem; line-height: 1.4; }
+.lexicon .words .lunya { font-size: 3rem; }
+.words .long { grid-column: span 2; }
+[data-word]::before { content: attr(data-word); }
 .words .nu { font-size: 1.35rem; }
 .words small { color: var(--soft); font-size: 0.95rem; }
 .words .bad { color: var(--i); }
-.seals { display: flex; min-height: 3.5rem; margin-bottom: 0.4rem; }
-.seals .seal + .seal { margin-left: -0.5rem; }
 .examples { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.75rem; }
 
-#say .lunya { min-height: 1.45em; margin-top: 0.75rem; font-size: clamp(2.25rem, 5vw, 3.5rem); }
+#say .console > .lunya { min-height: 1.45em; margin-top: 0.75rem; font-size: clamp(2.25rem, 5vw, 3.5rem); }
 
 /* Script */
 #script > .lunya { font-size: clamp(2.6rem, 11vw, 9rem); line-height: 1.3; }
@@ -359,15 +360,11 @@ main > section:is(.lexicon, .practice) { padding-top: 2.5rem; }
 .group { margin-top: 3rem; }
 .group h2 { font-size: 2.4rem; }
 
-.lexicon .lunya { font-size: 3rem; line-height: 1.4; white-space: nowrap; }
-.lexicon .long { grid-column: span 2; }
-.lexicon .lunya::before { content: attr(data-word); }
 
 /* Practice */
 .practice h1 { margin-bottom: 1rem; }
 .practice form { margin-bottom: 2.75rem; }
 .card { display: grid; grid-template-rows: auto auto 1fr auto; gap: 1rem; min-height: 25rem; margin: 1.5rem 0 1rem; }
-.card .seals:empty { display: none; }
 .card:focus-visible { outline: 0; }
 .card .means { font-size: clamp(1.35rem, 3vw, 1.9rem); line-height: 1.3; }
 .card .said { margin-top: 0.75rem; }
@@ -406,9 +403,11 @@ footer p { max-width: 46rem; }
   nav a { font-size: 0.95rem; }
   .seams { font-size: 0.95rem; }
   .words { grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); }
-  .words .seals:empty { display: none; }
   main > section.practice { padding-top: 1rem; }
   .card { min-height: 22rem; }
+}
+@media (max-width: 23rem) {
+  .words .long { grid-column: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

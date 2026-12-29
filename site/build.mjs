@@ -6,7 +6,7 @@ import { marked } from 'marked';
 
 import { classify } from './src/js/nulsa.mjs';
 import { seal } from './src/js/seal.mjs';
-import { paint } from './src/js/words.mjs';
+import { entry, paint } from './src/js/words.mjs';
 
 const here = (path) => new URL(path, import.meta.url);
 const text = (path) => readFileSync(here(path), 'utf8');
@@ -111,12 +111,6 @@ marked.use({
 
 const wrapTables = (html) => html.replaceAll('<table>', '<div class="wide"><table>')
   .replaceAll('</table>', '</table></div>');
-
-// The script is drawn by CSS, so that searching finds each word only once.
-const entry = (word, meaning, note) => (
-  `<li${word.length > 12 ? ' class="long"' : ''}><div class="lunya" data-word="${word}" aria-hidden="true"></div>`
-  + `${paint(word)}<span>${meaning}</span><small>${note}</small></li>`
-);
 
 function entries() {
   const group = (title, items) => (

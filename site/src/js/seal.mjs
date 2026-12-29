@@ -1,10 +1,9 @@
-// Draws a word as a seal. This belongs to the site, not to the language.
+// Draws a word as a seal, for the site's logo. Not part of the language.
 //
 // Outer ring: the gap shows the first consonant. Lines: the corners they join
 // spell the middle consonant in binary. Centre: the first vowel's sense. The
 // dot in the gap takes the colour of the last vowel.
 import { MEDIALS, ONSETS, rootsOf } from './nulsa.mjs';
-import { paint } from './words.mjs';
 
 const SIGNS = {
   a: '<circle cx="32" cy="32" r="8"/>',
@@ -39,9 +38,3 @@ function sealRoot(root) {
 }
 
 export const seal = (word) => rootsOf(word).map(sealRoot).join('');
-
-/** One word in a list, with its seal if it is built from roots. */
-export const entry = (word, meaning, note) => (
-  `<li><div class="seals">${/^[ptkmnslrf]/.test(word) ? seal(word) : ''}</div>`
-  + `${paint(word)}<span>${meaning}</span><small>${note}</small></li>`
-);

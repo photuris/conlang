@@ -3,10 +3,9 @@ import { check } from './nulsa.mjs';
 import {
   buildWord, nameHue, RAIN, rainMeaning, rainSentence,
 } from './phrases.mjs';
-import { entry } from './seal.mjs';
 import { Weather } from './weather.mjs';
 import {
-  dictionary, paint, RESPECTS, VOWELS,
+  dictionary, entry, lunya, paint, RESPECTS, VOWELS,
 } from './words.mjs';
 
 const $ = (selector, from = document) => from.querySelector(selector);
@@ -291,7 +290,7 @@ function say() {
   }
   function show() {
     const text = input.value;
-    $('#say .lunya').textContent = text;
+    $('#say .console > .lunya').textContent = text;
     const words = text.match(/[A-Za-z]+/g) ?? [];
     let trouble = '';
     let missing = false;
@@ -306,7 +305,7 @@ function say() {
         trouble ||= `${error.message[0].toUpperCase()}${
           error.message.slice(1)}. Nulsa words look like marko, or, we.`;
 
-        return `<li class="bad"><div class="seals"></div>${word}`
+        return `<li class="bad">${lunya('')}${word}`
           + '<span>not a Nulsa word</span></li>';
       }
     });

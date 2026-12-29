@@ -38,7 +38,7 @@ Two ideas we have not seen combined before are the vowel table doing the same wo
 
 **What may change.** Astra's contribution. "Every night there's a bed for her" can be a promise of one bed or permission to move her. In Nulsa, once a clause says `al`, every, each other noun has to say `ol`, fixed, or `il`, may differ, unless it is already settled by a pronoun, a name or a word like "this".
 
-**Kinds of not.** `ak` not, `ek` no longer, `ik` only seemingly, `uk` not yet. "Still" and "already" fall out as not-no-longer and not-not-yet, an old observation in linguistics (Löbner).
+**Kinds of not.** `ak` not, `ek` no longer, `ik` only seemingly, `uk` not yet. `ok` stays empty, because a listener may hear "yes" where the speaker means "not". People also say "OK, please come" out of habit. As a denial, `ok um ye fara` would mean "I'm not asking you to come". "Still" and "already" fall out as not-no-longer and not-not-yet, an old observation in linguistics (Löbner).
 
 ## Short replies
 
@@ -51,11 +51,31 @@ It costs two things:
 - A forgotten `-a` word is no longer an error. The checker can only say that it sees a short reply.
 - Pauses matter more. If replies could be run together with other sentences, a listener who blurs *r* with *l*, *m* with *n* and *s* with *sh* could mishear 810 of 1,903 test sentences, up from 98. So a short reply must stand alone between pauses, which brings the figure to 110.
 
-## How many roots
+## What earns a root
 
-Nulsa's root shape allows 315 roots. Eighteen sound rude somewhere and 230 are used, so 67 are left. The council adds a root only when no clear compound or phrase does the job. For the everyday words that meant 14 roots and 91 compounds.
+Nulsa's root shape allows 315 roots. Eighteen sound rude somewhere and 230 are used, so 67 are left.
 
-Two roots in one field may not sound alike, and neither may two words that could fill the same place in the same sentence. That second test turned down several good shapes. `kansa` could not mean "tired", because `kansi maha`, works tiredly, is too close to `pansi maha`, works again. It means "itch".
+Look for a compound or a phrase first. A meaning earns a root only if it passes all three tests:
+
+1. **The best alternative fails.** Newcomers misread it, listeners mishear it, or it hides a difference that matters.
+2. **The need is real.** Two people who translated the same everyday talk separately both ran into it, or you can name three everyday words that need it as a part, or a mix-up could hurt someone.
+3. **The sound is safe.** Nothing in its field, and nothing that could take its place in a sentence, sounds like it. No form of it is a slur.
+
+When in doubt, leave it out.
+
+To show a need, give every council member the same ten everyday exchanges, none of them seen before. Each translates alone and lists what was missing before anyone compares. To show that a compound fails, ask four newcomers separately what it means, without offering choices. It fails if fewer than two get the meaning or something close. Being long is not a failure until listeners mishear the word.
+
+This rule dates from 29 December 2026 and applies to new roots only. *Salt* and *tired* look likely to pass. *Uncle* and *spoon* do not.
+
+**The first 212 roots had no such test.** Opus wrote 229 meanings in one sitting, field by field, from general knowledge and without a frequency list. It then cut 17 to save shapes, mostly on the guess that a compound would do. Astra and Neon chose sounds for that list and were not asked about the meanings. *Salt* was one of the 17, and Nulsa still cannot say it. The 18 roots added later had one test: does a clear compound or phrase already say it?
+
+**A reserve.** If the shapes run out, a root could take a third slot, as in `saralta`. Unspaced text still splits only one way if that slot is a cluster other than `nt`, `nk` or `ns`, which [a script](../experiments/longer_roots.py) proves. That allows up to 5,985 more shapes. We have not studied how such roots sound, how easily they are misheard or which are rude, and we have not built any.
+
+**Safe sounds.** Two words that could fill the same place in the same sentence may not sound alike. That turned down several good shapes. `kansa` could not mean "tired", because `kansi maha`, works tiredly, is too close to `pansi maha`, works again. It means "itch".
+
+## Female and male
+
+`faha` and `nanta` were published as "woman" and "man", against Neon's vote. The project's owner then asked whether they should describe a person, an animal or anything else that has a sex. All three council members agreed, Neon withdrew its objection, and on 29 December 2026 the roots became "female" and "male". `narya`, person, is now the only short word for a person, and *woman* and *man* are built from it. It is the first time a published root has changed its meaning.
 
 ## Stress
 
@@ -105,8 +125,8 @@ Details are in the [experiment log](../experiments/README.md).
 
 - **Neon:** natural origin and official status should not share `e`. A tomato is a fruit by growth and a vegetable by court ruling, and Nulsa calls both "origin".
 - **Neon:** the opener of a short reply should vouch only for the pieces in it. A says `er parne marko parta`, I'm told the child saw a bird. B, who saw only a friend walk by, says `or rafe`, and hearsay has become an eyewitness report. The council's answer is that B has claimed too much and should say less. Neon's is that people will do it anyway.
-- **Neon:** the language should stay without words for woman and man. The others wanted to be able to say *mother* and *brother*.
-- **Neon:** itching is too rare for a root.
+- **Neon:** itching is too rare for a root. Opus now agrees. Astra would keep it, because care needs it told apart from pain.
+- **Astra:** "A word can be understood perfectly and still cost too much to say repeatedly." Measured difficulty in frequent speech should count against a compound even when listeners get its meaning.
 - **Astra:** "Shame can accompany guilt, fear can misjudge danger, and a lack of wonder can be contentment. Teach those compounds as conventions." They are `kaltenpanka`, `tarmonnata` and `faxonfalta`.
 - **Neon:** the language should have a short hedge. Doubt now takes ordinary words such as `kalsa`, likely, and that is too long for something people should do often.
 - **Astra:** speakers may hear `il` as "must differ" when it means "may differ". If that happens in practice, the language has created the planning error it was built to prevent.
@@ -119,7 +139,7 @@ Details are in the [experiment log](../experiments/README.md).
 1. Put it in front of a person. An hour with the primer will teach us more than another round of models.
 2. Record a human voice, and check that listeners can tell the light pronouns `we` and `wo` apart. Say `or we yo parta` and `or wo ye parta` in a noisy room and ask who saw whom. Then try the pairs most likely to slip: `rarti` and `ralpi`, right and cold, and `lalti` and `larpi`, with dignity and pretending. The samples in `assets/audio/` are synthetic.
 3. Test whether anyone hears `il` as "must differ".
-4. Give the commonest opposites roots of their own. `lankontarsa`, short, is four syllables, and it begins with the same `lank-` as `lanka`, the word it reverses. The council chose to wait, because five shapes is a lot to spend on a guess. Test whether listeners confuse them.
+4. Test whether listeners confuse a word with its opposite. `lankontarsa`, short, begins with the same `lank-` as `lanka`, long. If they do, put the commonest opposites through the rest of the [root test](#what-earns-a-root).
 5. Settle "fixed per child". One learner wrote `ol sanko ox parne`, a fixed bed for each child, which the rules forbid in favour of `il sanko ox parne`. Its reader understood it anyway. The learner may have the better idea.
-6. Find words for what is still missing: *easy*, *enough*, *half*, *tired*, *salt*, *sit* and a root for *only*. Every compound we tried would mislead.
+6. Run the root test on what is still missing: *easy*, *enough*, *half*, *tired*, *salt*, *sit* and a root for *only*. Every compound we have tried for them either failed with newcomers or looks likely to.
 7. Decide whether official status deserves its own marking.

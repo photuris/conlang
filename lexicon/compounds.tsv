@@ -7,11 +7,15 @@ falanfata	contract, treaty	neon
 falenkata	right, what the law lets you do	opus
 falontana	country, land under one law	opus
 falyantalsa	green, where leaf meets sea	opus
+famontaha	explain	sol, sonnet
 fampentalta	family, the group that comes from parents	opus
 famponfampa	grandparent	astra, opus
 famponrarma	aunt, uncle	opus
 famponrarmonparna	cousin	opus
 fantenmaxa	sailboat	neon
+fantonnarsa	breathe	sonnet
+fantunlalsa	nose	sonnet
+fantunlalsensanya	smell something	sonnet
 farankanya	bring, carry and come	opus
 faranraxa	meet up, come together	opus
 farnenkapa	joy of reunion	astra
@@ -20,6 +24,7 @@ farnontama	hope of returning	astra
 farnunfarma	lend, give to get back	opus
 farnunkalka	borrow, take to return	opus
 farsenkalta	transcription error	astra
+farunnarya	visitor, a person who comes to you	sol, sonnet
 faryontalya	trustworthy, worthy of trust	astra
 faskinrama	glass, crystal	neon
 faskonfalta	drought, lack of water	neon
@@ -31,14 +36,19 @@ fawonmala	birth	opus
 fawunrafa	life partner, friend for life	opus
 faxonfalta	boredom, lack of wonder	opus
 kafonlanya	hair, thread of the head	opus
+kafunfasta	hat, cloth for the head	sol, sonnet
 kaltenmarna	regret, remorse	neon
 kaltenpanka	guilt, shame from a mistake	neon
 kaltonparpa	proofreading, debugging, a search for mistakes	neon
 kaltunraha	forgiveness, peace toward a mistake	neon
+kamponfaskonfalta	dry	sol
+kamponfaskonralya	wet	sol
 kankinmaka	stochastic mimic	neon
 kankunmaka	AI, thinking machine	neon
+kanonmala	morning	sol, sonnet
 kanyunransa	bag, suitcase	neon
 kapinlalsa	smile, a mouth like joy	opus
+karmontampa	hot season, summer	sol, sonnet
 karmunransa	vessel for heat: a pot, a kettle	neon
 karyenraspa	answer drawn from a text	astra
 karyonfama	understanding of a text	opus
@@ -49,6 +59,7 @@ karyunnarpa	library	neon
 kasonfalta	food shortage	opus
 kasonfaska	soup, broth	neon
 kasonmanta	cooking, making food	neon
+kasonmantunnarya	cook, a person who makes food	sol, sonnet
 kasunmata	cooking fire, stove	opus
 kasunpaxa	kitchen, place for food	neon
 kasunransa	food container: lunchbox, flour jar	opus
@@ -57,10 +68,17 @@ kawunrasta	bridge	neon
 lahannarya	someone nearby, a neighbour	opus
 lakonnaspa	coin	astra
 lakwunkarya	letter, a text to send	opus
+lalsensanya	taste something	sonnet
+lalsentayonrarka	voice	sonnet
 lalsonrama	tooth, stone of the mouth	opus
+lalsonranka	tongue	sonnet
 lalunnarya	singer	opus
+lamontarsa	young	sol, sonnet
+lanenkasa	fruit, food from a tree	sonnet
 laninmaska	branching pattern	astra
 lankontarsa	short	opus
+lanontalta	forest	sol, sonnet
+laponfanya	last, final	sonnet
 larmanpara	red, where rose meets ember	opus
 larpinmasa	pretence in words: a lie, a tall tale	opus
 laspunmaka	calculator, computer, machine for counting	opus
@@ -70,6 +88,7 @@ mafanfanta	storm, wind and rain	astra
 mafenfaska	rainwater	astra, neon
 mafunfasta	rainwear	astra
 mahennaspa	wage, salary	neon
+mahenpakwuntara	tired from work	sonnet
 mahenrafa	friend from work	astra
 mahunpaxa	workplace	astra
 makenmasa	machine-generated speech	astra
@@ -79,16 +98,22 @@ makunnalsa	language for machines	opus
 makuntanya	query for a machine	astra
 malkunranta	nostalgia	neon
 malminmaska	model, simulation	neon
+malonfanya	first	sonnet
+malunkata	ready, able to begin	sol, sonnet
 manyenkasa	meat, food from an animal	opus
 manyennarsa	milk, drink from an animal	opus
+manyenparna	young animal	sol, sonnet
+manyonlaponsana	tail	sonnet, astra
 markenparna	chick, young of a bird	opus
 markensaya	egg, seed from a bird	opus
 markinsalsa	fly, go like a bird	opus
 markontalta	flock of birds	opus
+markunnarpa	nest	sol, sonnet
 marnenfaska	tears of grief	opus
 marnenlala	lament	astra
 marnennansa	anger born of grief	astra
 marnunlala	song of consolation	astra
+marontaha	kill	sol, sonnet
 marpenkarma	fever, heat from sickness	opus
 marpontarsa	health, the opposite of sickness	opus
 marpunnarpa	hospital	opus
@@ -100,21 +125,26 @@ masenkaxa	rumor, hearsay	neon
 maskenkalta	overfitting, a mistake made from a pattern	neon
 masonsafa	quarrel, a fight of words	neon
 matenraka	burn, damage by fire	neon
+mawinsansa	important	sonnet
 maxannarpa	houseboat	astra
 maxonsana	part of a boat	opus
 maxunnarpa	boathouse	astra
+nafontaha	to clean, make clean	sol
 nafontarsa	dirty	opus
 nalanlarma	purple, where dusk meets rose	opus
+naltonnama	win	sonnet
 nanontarsa	ugly	opus
 nantanfampa	father, a male parent	astra, opus
 nantannarya	man	opus
 nantanparna	boy	opus
 nantanrarma	brother	opus
 narenkarya	notes, learned weights/record	neon
+narnonmansa	distance	sol, sonnet
 narponfarka	roof, space above a house	opus
 narponmapa	wall, edge of a house	opus
 narponsana	part of a house, often a room	opus
 narpontalta	village, town, group of houses	opus
+narpontana	floor of a house	sol, sonnet
 narpontaspa	inside of a house	opus
 narsunfaska	drinking water	astra
 narsunransa	cup, vessel for drink	opus
@@ -129,13 +159,18 @@ narunnarpa	school	neon
 narunparma	training example	astra
 naruntaska	teach, help someone learn	opus
 naryinmasa	humanlike speech	astra
+naryontalta	a people, a crowd	sol, sonnet
 naryunnalsa	human language	opus
+nasponfalta	poverty, lack of money	sol, sonnet
 pahonmapa	coastline, shore	neon
+pakwontarsa	awake	sol, sonnet
 pakwunfasta	sleepwear	astra
 pakwunpaxa	place to sleep	opus
 pakwuntara	sleepiness, need for sleep	opus
 palkonkampa	skin, the outside of the body	astra
 palkonmaya	belly, the middle of the body	opus
+palkonrama	bone	sol
+palkonrarenmana	sit	sonnet
 palontampa	month, time of the moon	opus
 panonkasa	sandwich, filled bread	opus
 pantuntaka	key	neon
@@ -156,31 +191,42 @@ partontaha	show, make someone see	opus
 partontalya	worth seeing	opus
 paskinsalsa	swim, go like a fish	opus
 rafensama	gift from a friend	astra
+rafinmanya	pet	sonnet
 rafunsama	gift for a friend	astra
 rafuntara	loneliness, need for a friend	opus
 rakwinmarka	butterfly	opus
 ralpanmafa	snow, rain that is also cold	opus
+ralpanmafonsana	snowflake	sol, sonnet
+ralpontampa	cold season, winter	sonnet
 ralsuntaka	cutting tool: knife, scissors	opus
 raminfaska	ice, water like stone	opus
 ramonnarpa	stone house	astra
+rankenlakwa	throw	sol, sonnet
 rankunfasta	glove	astra
+rarsonsana	half, one of two parts	sonnet
 raskontarsa	light in weight	opus
 rastonkasta	change of road, a turning	opus
 rastonlara	map, picture of roads	neon, opus
 rastonmapa	roadside	astra
+ratintarka	black	sol, sonnet
 rawenlara	photograph, picture from light	opus
+rawonlaxa	colour	sonnet
 rawunpanta	window, door for light	opus
 rawunransa	lantern, lamp	neon
 salkenfarma	sell, give in trade	opus
 salkenkalka	buy, take in trade	opus
 salkunnarya	merchant, trader	opus
 salkunpaxa	marketplace	astra, neon
+salsunnarya	traveller	sol, sonnet
 salsunranka	foot, a hand for going	opus
+salsunrankunfasta	sock	sol, sonnet
+saltinrama	sugar	sonnet
 salyontarsa	weak	opus
 samenkapa	gratitude, joy from a gift	opus
 sankunfasta	bedding, blanket	astra
 sansonfarsa	translation	neon
 saryinraspa	confident-sounding answer	astra
+saspankanontalta	week	sol
 talinfama	empathy	neon
 talonfaska	blood, water of the heart	opus
 talonfata	personal vow, promise of the heart	neon
@@ -189,12 +235,20 @@ talontaya	conscience, hearing the heart	opus
 talsannala	blue, where sea meets dusk	opus
 taltonkufa	leader, head of a group by function	neon, opus, astra
 tamanmana	patience, staying in hope	opus
+tamponmansa	length of time, how long	sol, astra, neon
 tampunmaka	clock, machine for time	opus
+tantansalsa	run, go fast	sonnet
 tanunmaxa	car, boat for land	opus
 tanunranka	shovel, spade, a hand for the ground	opus
 tarmanfaxa	awe	neon
 tarminkapa	nervous excitement	astra
 tarmonmampa	nightmare	neon
 tarmonnata	danger, reason for fear	opus
+tarmonnatonfalta	safe	sol, sonnet
+tarmonnatonmasa	warning	sol, sonnet
+tarmontarsa	fearless	sol, sonnet
 taskuntalta	support group	astra
 tawanrarsa	forty-two	opus
+taxinkanka	agree	sonnet
+tayenrarka	sound, noise	sol
+tayunpanta	ear	sonnet

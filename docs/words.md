@@ -83,6 +83,25 @@ Most ordinary words are built this way. A few show the method at its best:
 
 A root is for what no picture settles. We could not build `sarka` pain, `kaska` almost or `lalta` dignity without saying something else. "Wait" failed twice: one attempt was read as "visit", the other as "patience". It is now `sasta`.
 
+## Words two strangers both made
+
+Two language models from different families each translated the same 420 English sentences into Nulsa. Neither saw the other's work. When a word was missing they built one, and again and again they built the same one:
+
+| Word | Literally | Both meant |
+| --- | --- | --- |
+| `kanonmala` | beginning of a day | morning |
+| `markunnarpa` | house for a bird | nest |
+| `lanontalta` | group of trees | forest |
+| `lamontarsa` | opposite of old | young |
+| `tarmontarsa` | opposite of fear | brave |
+| `famontaha` | cause understanding | explain |
+| `kafunfasta` | cloth for the head | hat |
+| `naryontalta` | group of people | a people, a crowd |
+
+Four readers who had never seen these words then met each one in a sentence. At least two of the four understood every word in this table, so the words are in the lexicon. We list `tarmontarsa` as *fearless*, because that is what the parts say. Someone brave may be afraid.
+
+Agreement is not enough. Both translators built `fantunpanta`, door for air, for *nose*, and readers took it for a vent. A nose is now `fantunlalsa`, a mouth for air.
+
 ## Little, slight and dear
 
 Esperanto's *-et* covers all three of these. Nulsa makes you say which you mean.

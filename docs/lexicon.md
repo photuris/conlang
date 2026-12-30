@@ -341,11 +341,15 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `falenkata` | can-from-law | right, what the law lets you do |
 | `falontana` | earth-of-law | country, land under one law |
 | `falyantalsa` | sea-hue-&-leaf | green, where leaf meets sea |
+| `famontaha` | cause to be-of-understand | explain |
 | `fampentalta` | group-from-parent | family, the group that comes from parents |
 | `famponfampa` | parent-of-parent | grandparent |
 | `famponrarma` | sibling-of-parent | aunt, uncle |
 | `famponrarmonparna` | child-of-sibling-of-parent | cousin |
 | `fantenmaxa` | boat-from-wind | sailboat |
+| `fantonnarsa` | drink-of-wind | breathe |
+| `fantunlalsa` | mouth-for-wind | nose |
+| `fantunlalsensanya` | know-from-mouth-for-wind | smell something |
 | `farankanya` | carry-&-come | bring, carry and come |
 | `faranraxa` | join-&-come | meet up, come together |
 | `farnenkapa` | joy-from-return | joy of reunion |
@@ -354,6 +358,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `farnunfarma` | give-for-return | lend, give to get back |
 | `farnunkalka` | take-for-return | borrow, take to return |
 | `farsenkalta` | mistake-from-copy | transcription error |
+| `farunnarya` | person-for-come | visitor, a person who comes to you |
 | `faryontalya` | worthy-of-believe | trustworthy, worthy of trust |
 | `faskinrama` | stone-like-water | glass, crystal |
 | `faskonfalta` | lack-of-water | drought, lack of water |
@@ -365,14 +370,19 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `fawunrafa` | friend-for-live | life partner, friend for life |
 | `faxonfalta` | lack-of-wonder | boredom, lack of wonder |
 | `kafonlanya` | thread-of-head | hair, thread of the head |
+| `kafunfasta` | cloth-for-head | hat, cloth for the head |
 | `kaltenmarna` | grief-from-mistake | regret, remorse |
 | `kaltenpanka` | shame-from-mistake | guilt, shame from a mistake |
 | `kaltonparpa` | test-of-mistake | proofreading, debugging, a search for mistakes |
 | `kaltunraha` | peace-for-mistake | forgiveness, peace toward a mistake |
+| `kamponfaskonfalta` | lack-of-water-of-outside | dry |
+| `kamponfaskonralya` | belong-of-water-of-outside | wet |
 | `kankinmaka` | machine-like-think | stochastic mimic |
 | `kankunmaka` | machine-for-think | AI, thinking machine |
+| `kanonmala` | begin-of-day | morning |
 | `kanyunransa` | vessel-for-carry | bag, suitcase |
 | `kapinlalsa` | mouth-like-joy | smile, a mouth like joy |
+| `karmontampa` | time-of-hot | hot season, summer |
 | `karmunransa` | vessel-for-hot | vessel for heat: a pot, a kettle |
 | `karyenraspa` | answer-from-book | answer drawn from a text |
 | `karyonfama` | understand-of-book | understanding of a text |
@@ -383,6 +393,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `kasonfalta` | lack-of-food | food shortage |
 | `kasonfaska` | water-of-food | soup, broth |
 | `kasonmanta` | make-of-food | cooking, making food |
+| `kasonmantunnarya` | person-for-make-of-food | cook, a person who makes food |
 | `kasunmata` | fire-for-food | cooking fire, stove |
 | `kasunpaxa` | place-for-food | kitchen, place for food |
 | `kasunransa` | vessel-for-food | food container: lunchbox, flour jar |
@@ -391,10 +402,17 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `lahannarya` | person-&-near | someone nearby, a neighbour |
 | `lakonnaspa` | money-of-metal | coin |
 | `lakwunkarya` | book-for-send | letter, a text to send |
+| `lalsensanya` | know-from-mouth | taste something |
+| `lalsentayonrarka` | thing-of-hear-from-mouth | voice |
 | `lalsonrama` | stone-of-mouth | tooth, stone of the mouth |
+| `lalsonranka` | hand-of-mouth | tongue |
 | `lalunnarya` | person-for-song | singer |
+| `lamontarsa` | opposite-of-old | young |
+| `lanenkasa` | food-from-tree | fruit, food from a tree |
 | `laninmaska` | pattern-like-tree | branching pattern |
 | `lankontarsa` | opposite-of-long | short |
+| `lanontalta` | group-of-tree | forest |
+| `laponfanya` | one-of-end | last, final |
 | `larmanpara` | ember-&-rose | red, where rose meets ember |
 | `larpinmasa` | say-like-pretend | pretence in words: a lie, a tall tale |
 | `laspunmaka` | machine-for-count | calculator, computer, machine for counting |
@@ -404,6 +422,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `mafenfaska` | water-from-rain | rainwater |
 | `mafunfasta` | cloth-for-rain | rainwear |
 | `mahennaspa` | money-from-work | wage, salary |
+| `mahenpakwuntara` | need-for-sleep-from-work | tired from work |
 | `mahenrafa` | friend-from-work | friend from work |
 | `mahunpaxa` | place-for-work | workplace |
 | `makenmasa` | say-from-machine | machine-generated speech |
@@ -413,16 +432,22 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `makuntanya` | ask-for-machine | query for a machine |
 | `malkunranta` | longing-for-before | nostalgia |
 | `malminmaska` | pattern-like-world | model, simulation |
+| `malonfanya` | one-of-begin | first |
+| `malunkata` | can-for-begin | ready, able to begin |
 | `manyenkasa` | food-from-animal | meat, food from an animal |
 | `manyennarsa` | drink-from-animal | milk, drink from an animal |
+| `manyenparna` | child-from-animal | young animal |
+| `manyonlaponsana` | part-of-end-of-animal | tail |
 | `markenparna` | child-from-bird | chick, young of a bird |
 | `markensaya` | seed-from-bird | egg, seed from a bird |
 | `markinsalsa` | go-like-bird | fly, go like a bird |
 | `markontalta` | group-of-bird | flock of birds |
+| `markunnarpa` | house-for-bird | nest |
 | `marnenfaska` | water-from-grief | tears of grief |
 | `marnenlala` | song-from-grief | lament |
 | `marnennansa` | anger-from-grief | anger born of grief |
 | `marnunlala` | song-for-grief | song of consolation |
+| `marontaha` | cause to be-of-die | kill |
 | `marpenkarma` | hot-from-sick | fever, heat from sickness |
 | `marpontarsa` | opposite-of-sick | health, the opposite of sickness |
 | `marpunnarpa` | house-for-sick | hospital |
@@ -434,21 +459,26 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `maskenkalta` | mistake-from-pattern | overfitting, a mistake made from a pattern |
 | `masonsafa` | fight-of-say | quarrel, a fight of words |
 | `matenraka` | break-from-fire | burn, damage by fire |
+| `mawinsansa` | meaning-like-big | important |
 | `maxannarpa` | house-&-boat | houseboat |
 | `maxonsana` | part-of-boat | part of a boat |
 | `maxunnarpa` | house-for-boat | boathouse |
+| `nafontaha` | cause to be-of-clean | to clean, make clean |
 | `nafontarsa` | opposite-of-clean | dirty |
 | `nalanlarma` | rose-&-dusk | purple, where dusk meets rose |
+| `naltonnama` | surpass-of-play | win |
 | `nanontarsa` | opposite-of-beautiful | ugly |
 | `nantanfampa` | parent-&-male | father, a male parent |
 | `nantannarya` | person-&-male | man |
 | `nantanparna` | child-&-male | boy |
 | `nantanrarma` | sibling-&-male | brother |
 | `narenkarya` | book-from-learn | notes, learned weights/record |
+| `narnonmansa` | measure-of-far | distance |
 | `narponfarka` | above-of-house | roof, space above a house |
 | `narponmapa` | edge-of-house | wall, edge of a house |
 | `narponsana` | part-of-house | part of a house, often a room |
 | `narpontalta` | group-of-house | village, town, group of houses |
+| `narpontana` | earth-of-house | floor of a house |
 | `narpontaspa` | inside-of-house | inside of a house |
 | `narsunfaska` | water-for-drink | drinking water |
 | `narsunransa` | vessel-for-drink | cup, vessel for drink |
@@ -463,13 +493,18 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `narunparma` | example-for-learn | training example |
 | `naruntaska` | help-for-learn | teach, help someone learn |
 | `naryinmasa` | say-like-person | humanlike speech |
+| `naryontalta` | group-of-person | a people, a crowd |
 | `naryunnalsa` | language-for-person | human language |
+| `nasponfalta` | lack-of-money | poverty, lack of money |
 | `pahonmapa` | edge-of-sea | coastline, shore |
+| `pakwontarsa` | opposite-of-sleep | awake |
 | `pakwunfasta` | cloth-for-sleep | sleepwear |
 | `pakwunpaxa` | place-for-sleep | place to sleep |
 | `pakwuntara` | need-for-sleep | sleepiness, need for sleep |
 | `palkonkampa` | outside-of-body | skin, the outside of the body |
 | `palkonmaya` | middle-of-body | belly, the middle of the body |
+| `palkonrama` | stone-of-body | bone |
+| `palkonrarenmana` | stay-from-below-of-body | sit |
 | `palontampa` | time-of-moon | month, time of the moon |
 | `panonkasa` | food-of-bread | sandwich, filled bread |
 | `pantuntaka` | tool-for-door | key |
@@ -490,31 +525,42 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `partontalya` | worthy-of-see | worth seeing |
 | `paskinsalsa` | go-like-fish | swim, go like a fish |
 | `rafensama` | gift-from-friend | gift from a friend |
+| `rafinmanya` | animal-like-friend | pet |
 | `rafunsama` | gift-for-friend | gift for a friend |
 | `rafuntara` | need-for-friend | loneliness, need for a friend |
 | `rakwinmarka` | bird-like-flower | butterfly |
 | `ralpanmafa` | rain-&-cold | snow, rain that is also cold |
+| `ralpanmafonsana` | part-of-rain-&-cold | snowflake |
+| `ralpontampa` | time-of-cold | cold season, winter |
 | `ralsuntaka` | tool-for-cut | cutting tool: knife, scissors |
 | `raminfaska` | water-like-stone | ice, water like stone |
 | `ramonnarpa` | house-of-stone | stone house |
+| `rankenlakwa` | send-from-hand | throw |
 | `rankunfasta` | cloth-for-hand | glove |
+| `rarsonsana` | part-of-two | half, one of two parts |
 | `raskontarsa` | opposite-of-heavy | light in weight |
 | `rastonkasta` | change-of-road | change of road, a turning |
 | `rastonlara` | picture-of-road | map, picture of roads |
 | `rastonmapa` | edge-of-road | roadside |
+| `ratintarka` | dark-like-night | black |
 | `rawenlara` | picture-from-bright | photograph, picture from light |
+| `rawonlaxa` | kind-of-bright | colour |
 | `rawunpanta` | door-for-bright | window, door for light |
 | `rawunransa` | vessel-for-bright | lantern, lamp |
 | `salkenfarma` | give-from-trade | sell, give in trade |
 | `salkenkalka` | take-from-trade | buy, take in trade |
 | `salkunnarya` | person-for-trade | merchant, trader |
 | `salkunpaxa` | place-for-trade | marketplace |
+| `salsunnarya` | person-for-go | traveller |
 | `salsunranka` | hand-for-go | foot, a hand for going |
+| `salsunrankunfasta` | cloth-for-hand-for-go | sock |
+| `saltinrama` | stone-like-sweet | sugar |
 | `salyontarsa` | opposite-of-strong | weak |
 | `samenkapa` | joy-from-gift | gratitude, joy from a gift |
 | `sankunfasta` | cloth-for-bed | bedding, blanket |
 | `sansonfarsa` | copy-of-meaning | translation |
 | `saryinraspa` | answer-like-certain | confident-sounding answer |
+| `saspankanontalta` | group-of-day-&-seven | week |
 | `talinfama` | understand-like-heart | empathy |
 | `talonfaska` | water-of-heart | blood, water of the heart |
 | `talonfata` | promise-of-heart | personal vow, promise of the heart |
@@ -523,12 +569,20 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `talsannala` | dusk-&-sea-hue | blue, where sea meets dusk |
 | `taltonkufa` | head(by-function)-of-group | leader, head of a group by function |
 | `tamanmana` | stay-&-hope | patience, staying in hope |
+| `tamponmansa` | measure-of-time | length of time, how long |
 | `tampunmaka` | machine-for-time | clock, machine for time |
+| `tantansalsa` | go-&-fast | run, go fast |
 | `tanunmaxa` | boat-for-earth | car, boat for land |
 | `tanunranka` | hand-for-earth | shovel, spade, a hand for the ground |
 | `tarmanfaxa` | wonder-&-fear | awe |
 | `tarminkapa` | joy-like-fear | nervous excitement |
 | `tarmonmampa` | dream-of-fear | nightmare |
 | `tarmonnata` | reason-of-fear | danger, reason for fear |
+| `tarmonnatonfalta` | lack-of-reason-of-fear | safe |
+| `tarmonnatonmasa` | say-of-reason-of-fear | warning |
+| `tarmontarsa` | opposite-of-fear | fearless |
 | `taskuntalta` | group-for-help | support group |
 | `tawanrarsa` | two-&-four | forty-two |
+| `taxinkanka` | think-like-same | agree |
+| `tayenrarka` | thing-from-hear | sound, noise |
+| `tayunpanta` | door-for-hear | ear |

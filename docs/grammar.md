@@ -198,6 +198,12 @@ If two pieces could go in the same place, say the whole sentence.
 | put | `taha` with an `on` clause that ends in the place | `um ye taha on ul karyo narpontaspa` please put this book in the house |
 | only | a second, short sentence | `or parne ul marko parta. or ak paste.` only the child saw this bird |
 | thank you | `samenkapa` for a gift, `kapa` for anything else | `ir we yu kapa` I feel joy toward you |
+| like, enjoy | `lati lawa`, love slightly | `ir we ul karyo lati lawa` I like this book |
+| with somebody | join the two people with `ax` and add `raxi`, jointly | `um ye ax yi nantanfampe raxi fara` please come with your father |
+| how long | `xi tamponmansi ux`, for what length of time | `as ye xi tamponmansi ux mana` how long did you stay? |
+| how many, how much | `xi mansi`, what amount, before the noun | `as ye xi mansi marko parta` how many birds did you see? |
+| when one thing happened, another did | two sentences, and `ul tampi ux`, at that time, in the second | `or parne fara. or ul tampi ux we mana` the child came, and at that time I stayed |
+| wash | `faski`, with water, before `nafontaha`, make clean | `um ye yi ranko faski nafontaha` please wash your hands |
 | cause to | `taha` with an `on` clause | `or fante taha on panto parya` the wind makes the door open |
 
 ## Known limits
@@ -207,5 +213,6 @@ If two pieces could go in the same place, say the whole sentence.
 - Forgetting the `-a` word used to be an error. Now it makes a short reply, and the checker can only point that out.
 - The checker can't tell a time from a place. Once a reply brings a new setting, it lets no `ox` rely on an earlier setting with `al`, and the speaker has to say the whole sentence.
 - `falsa`, full, and `falta`, lack, are nearly opposites and one consonant apart. Avoid pairs such as `faskonfalsa` and `faskonfalta`.
+- Nulsa can't yet say *should*, *only* inside a clause, *enough* or *too much*, or compare amounts, as in "more time than Tom". For *should* and for amounts we tried a recipe on four readers, and none of them understood it. See [which roots earn their place](roots.md#what-nulsa-cannot-say).
 - `e` covers both natural origin and official act. Neon objects to this, and the objection stands.
 - `ox` tells dimensions apart by the exact word. Two `al` nouns with the same word and the same ending cannot be distinguished without a compound.

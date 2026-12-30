@@ -268,8 +268,37 @@ Run `uv run python experiments/completeness.py score`.
 
 ## 15. Does the translator tell the truth?
 
-There are no subjects here, only checks. [The test](../site/test/translate.test.mjs) builds 4,000 English sentences from its word list. The translator accepts 2,887. Every result has to pass the checker, and a separate reader turns it back into English without seeing the original. 1,664 of those readings can go through the translator again, and all of them read the same the second time. Readings with "the" or a possessive are left out, because Nulsa can't carry "the".
+There are no subjects here, only checks. [The test](../site/test/translate.test.mjs) builds 4,000 English sentences from its word list. The translator accepts 2,668. Every result has to pass the checker, and a separate reader turns it back into English without seeing the original. 1,540 of those readings can go through the translator again, and all of them read the same the second time. Readings with "the" or a possessive are left out, because Nulsa can't carry "the".
 
 That does not prove that a translation is right. Two council members tried to break it four times, and each time found false translations that had passed everything above. Most came from *he* and *she*. The first time we fixed the cases. The second time we wrote [a check](../site/src/js/references.mjs) that works out whom each `h-` means. After the third we added [a test](../site/test/lost.test.mjs) that takes out one word at a time: if the Nulsa stays the same, that word was being lost in silence. It makes over 3,000 comparisons and finds none. The fourth time the English word itself had two meanings, as in "is this book free?", and the reading repeated it. The reader now prints a word with only one. All of the council's sentences are in the tests too.
 
 Of the 100 fresh sentences it translates 32. Of the first 182 everyday sentences it translates 73, but ten of those are stored phrases that we took from that same set.
+
+## 16. Would more roots help?
+
+There are no subjects here, only counts. In [972 translations](completeness/) by two models, 872 of 3,401 content words are compounds, 478 different ones. We asked how many syllables would go if the costliest compounds became roots.
+
+| New roots | Two syllables each | Three syllables each |
+| --- | --- | --- |
+| 9 | 1.7% | 1.0% |
+| 66, all the short shapes still free | 6.2% | 3.8% |
+| 200 | 11.0% | 7.1% |
+| 478, one for every compound | 16.9% | 10.1% |
+
+Only 66 short shapes are free, so the lower rows of the second column can't happen. Two roots count as sound-alikes when they differ in one consonant slot, and only by sounds that are easily confused, such as *r* and *l*. A root has 2.1 of them now, would have 2.2 with nine more in the freest shapes, and 3.3 with every shape in use.
+
+The 1,460 meanings of the World Loanword Database are a questionnaire and not a list of core concepts. On average one of its 41 languages has a word for 1,289 of them and a plain one for 911.
+
+**Cautions.** These are the compounds that two language models chose. Sentences they could not translate are missing, and those are the ones that need new words most.
+
+Run `uv run python experiments/root_size.py`.
+
+## 17. Is *only* understood?
+
+**Method.** The root `larna` and its rule went into the lexicon and the grammar. GPT 6 Luna, Claude Haiku 5.5, Gemini 4 Hydrogen and DeepSeek V4 Pro then read [14 sentences](only/sentences.tsv) that the grammar does not contain. Twelve use the root in different places. We wrote down what each means before anyone read it. Opus marked the readings, so check [the marks](only/marks.tsv).
+
+**Result.** 44 of 48 readings got *only* right: Hydrogen and DeepSeek 12 of 12, Haiku 11 and Luna 9. The best compound for *only* had failed in all six guesses in experiment 13.
+
+Two of the four misses are the same sentence, `or parne larni lala`, "the child only sang". Luna and Haiku read "is only a song", because `lala` can be either.
+
+**Caution.** These readers had the rule in front of them, in a slightly earlier wording. The newcomers in experiment 13 did not, so the two results can't be compared directly.

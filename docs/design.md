@@ -19,7 +19,7 @@ This is also a list of what goes wrong between people and AI systems. "The tests
 | --- | --- | --- |
 | Esperanto | Lego words, the table of correlatives | Any root can be an affix, and compounds state how their parts relate, so a boathouse and a houseboat cannot be confused. The table of small words is a grid of vowels and consonants. |
 | Lojban | Every sentence has one parse, vocabulary built by computer | Kept both. Dropped numbered argument slots, which are hard to memorise, for five endings that never change. |
-| Toki Pona | A small vocabulary that nudges thought | 230 roots, but precise ones. |
+| Toki Pona | A small vocabulary that nudges thought | 231 roots, but precise ones. |
 | Ithkuil | Meaning packed into grammar | Only as much as fits in two vowels. |
 | Quenya | Open syllables, liquids and nasals, the linking *n* | The sound of the whole language. |
 | Arabic and Hebrew | Consonants hold the concept, vowels shift it | Every root is two consonant slots. The first vowel says in what respect, the last says what part. |
@@ -53,7 +53,7 @@ It costs two things:
 
 ## What earns a root
 
-Nulsa's root shape allows 315 roots. Eighteen sound rude somewhere and 230 are used, so 67 are left.
+Nulsa's root shape allows 315 roots. Eighteen sound rude somewhere and 231 are used, so 66 are left.
 
 Look for a compound or a phrase first. A meaning earns a root only if it passes all three tests:
 
@@ -65,7 +65,9 @@ When in doubt, leave it out.
 
 To show a need, give every council member the same ten everyday exchanges, none of them seen before. Each translates alone and lists what was missing before anyone compares. To show that a compound fails, ask four newcomers separately what it means, without offering choices. It fails if fewer than two get the meaning or something close. Being long is not a failure until listeners mishear the word.
 
-This rule dates from 29 December 2026 and applies to new roots only. A day later we [ranked all 230 roots by evidence](roots.md) and tried the rule on the 60 strongest gaps. A good compound or phrase existed for 56 of them. No root was added and none was removed.
+This rule dates from 29 December 2026 and applies to new roots only. A day later we [ranked all 230 roots by evidence](roots.md) and tried the rule on the 60 strongest gaps. A good compound or phrase existed for 56 of them. One of the other four, *only*, became the root `larna`, with the owner's approval.
+
+**Words may still change.** On 30 December 2026 the owner decided that published words can be taken back, because nobody has learned them yet. That ends on the day somebody does. Until then a change still needs the owner's yes.
 
 **The first 212 roots had no such test.** Opus wrote 229 meanings in one sitting, field by field, from general knowledge and without a frequency list. It then cut 17 to save shapes, mostly on the guess that a compound would do. Astra and Neon chose sounds for that list and were not asked about the meanings. *Salt* was one of the 17, and Nulsa still cannot say it. The owner doubted that every root was a core concept, and the ranking supports them: newcomers recognised a stand-in for most of the lowest 60. The 18 roots added later had one test: does a clear compound or phrase already say it?
 
@@ -143,7 +145,7 @@ Details are in the [experiment log](../experiments/README.md).
 3. Test whether anyone hears `il` as "must differ".
 4. Test whether listeners confuse a word with its opposite. `lankontarsa`, short, begins with the same `lank-` as `lanka`, long. If they do, put the commonest opposites through the rest of the [root test](#what-earns-a-root).
 5. Settle "fixed per child". One learner wrote `ol sanko ox parne`, a fixed bed for each child, which the rules forbid in favour of `il sanko ox parne`. Its reader understood it anyway. The learner may have the better idea.
-6. Decide on a root for *only*. Every compound failed and the council wants one, but a published word can't be taken back, so the owner chooses. Astra proposes the sound `lalya`, and Neon `larna`, `nalpa` or `rampa`. It would stand in `-i` right before the word it picks out.
+6. Decide how far to grow. The council advises [about 240 short roots and a trial of 40 longer ones](roots.md#would-more-roots-help) for things that no compound describes. The owner chooses.
 7. Find a way to say *should* and to compare amounts. Our first tries [were misread](roots.md#what-nulsa-cannot-say).
 8. Find words for *laugh*, *salt*, *enough*, *cat*, *white*, *push*, *pull* and *allow*. The best compounds we could make for them failed.
 9. Decide whether official status deserves its own marking.

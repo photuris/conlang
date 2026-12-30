@@ -22,6 +22,26 @@ The [practice cards](https://nulsa.vercel.app/practice) follow the teaching orde
 
 `salsa` go, `fanka` eat, `naha` want, `kanka` think, `masa` say, `nanka` now, `pakwa` sleep, `paya` name, `fampa` parent, `fansa` good, `farya` believe, `marsa` true, `fata` promise, `fawa` live, `faxa` wonder, `parta` see, `kapa` joy, `falta` lack, `kata` can, `nalsa` language, `paska` fish, `fara` come, `kana` day, `karya` book, `sarma` continue, `lala` song, `lansa` try, `lapa` end, `lawa` love, `faha` female, `narya` person, `malka` before, `marpa` sick, `masta` remember, `mawa` big, `nama` surpass, `nanya` search, `narna` far, `narpa` house, `narsa` drink, `ralya` belong, `rarka` thing, `farpa` word, `maha` work, `paxa` place, `mana` stay, `sanya` know, `faska` water, `manta` make, `kalta` mistake.
 
+## Would more roots help?
+
+A language in the database has a plain word for 911 of the 1,460 meanings on average. So people do manage far more than Nulsa's 231. But they learn them over a lifetime. We measured what a bigger set would buy.
+
+| Change | Syllables saved in our translations | Similar-sounding neighbours for each root |
+| --- | --- | --- |
+| None | | 2.1 |
+| Nine more short roots | 1.7% | 2.2 |
+| All 297 usable short shapes | 6.2% | 3.3 |
+| A longer root for every compound our translators built, 478 of them | 10.1% | not measured |
+
+The savings are estimates from 972 translations, if each new root replaced one of the costliest compounds. The count leaves out the sentences that Nulsa could not say, so it misses the best reason for more roots. Most of those failed for want of a thing, such as *cat* or *oak*, and no compound tells you which animal is meant.
+
+All three council members therefore gave the same answer on 30 December 2026: keep the short roots few and build with them, and add a second, open set of three-syllable roots for things that compounds can't pin down. Nobody has to learn those until they need one. Astra would start with 40, and Neon would allow 50 to 150 at most. They differ on two points:
+
+- **Should weak roots make way?** Neon would replace ten now. Astra would replace none, because 66 short shapes are still free. Opus had planned seven swaps and now sides with Astra.
+- **May longer roots build other words?** Astra says yes, so that a kitten can be a young cat. Neon says no, so that nobody has to know them.
+
+The owner has not decided yet. [The full answers](../council/37-rulings.md) are on record.
+
 ## The ranking
 
 Four kinds of evidence count equally. Each is turned into a place from 0 to 100 among the 230 roots, and the score is their average.
@@ -85,7 +105,7 @@ The [whole table](../experiments/root-worth/ranking.tsv) also shows how far each
 
 **86 roots could go at the same time.** For each of them at least two of three newcomers understood the stand-in, and no stand-in needs another root that has gone. Nulsa could run on about 144 roots, with longer words. We have not tried it on sentences.
 
-We keep all 230. *Return* could be "going again", but short words for common things are worth having, and a published word is a promise to whoever has learned it. The ranking now decides something else: a new root has to do better than these.
+We keep all 230. *Return* could be "going again", but short words for common things are worth having. The ranking now decides something else: a new root has to do better than these.
 
 ## What was missing
 
@@ -93,7 +113,9 @@ We took the 60 strongest gaps, asked two writers for the best compound or phrase
 
 So most of what we lacked were entries and not roots. The lexicon gained 54 compounds, among them `tayunpanta` ear, a door for hearing, `lalsonranka` tongue, a hand of the mouth, `naltonnama` win, surpassing in play, and `rankenlakwa` throw, sending from the hand.
 
-These still have no good compound: *only*, *laugh*, *salt*, *enough*, *cat*, *white*, *push*, *pull* and *allow*. *Only* is the strongest case for a new root. Both writers proposed the same compound, three newcomers guessed at each version, and none understood either. The word also changes who did what. The council voted to leave that choice to the owner.
+These still have no good compound: *laugh*, *salt*, *enough*, *cat*, *white*, *push*, *pull* and *allow*.
+
+*Only* was the strongest case for a new root. Both writers proposed the same compound, three newcomers guessed at each version, and none understood either. The word also changes who did what. The owner chose `larna`, root 231. Four newcomers who had just read [its rule](grammar.md#meaning-rules) got it right in 44 of 48 readings.
 
 ## What Nulsa can and cannot say
 
@@ -114,7 +136,7 @@ Then we added the new words and tested 100 fresh everyday sentences on the same 
 - **Things.** Most failures lack a word for an animal, plant or object: *kitten*, *bicycle*, *oak*, *ribbon*. That will always be so. 230 roots cannot name everything, and neither do the first 230 words of any language.
 - ***Should*.** All three council members voted for `ir fansa on ye pakwa`, "it's good that you sleep". Four readers took it for "I'm glad you're sleeping".
 - **Comparing amounts.** "I have more time than Tom" was read as "I am older than Tom".
-- ***Only* inside a clause, *enough* and *too much*.**
+- ***Enough*, *too much* and *no more than*.** *Only* was on this list until `larna`.
 
 Four other gaps in the grammar turned out to have an answer already. *With*, *how long*, *how many* and *when* are now [in the grammar](grammar.md#everyday-constructions).
 

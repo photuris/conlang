@@ -1,0 +1,15 @@
+id	meant	luna	haiku	hydrogen	deepseek
+o01	Only the doctor saw a bird; nobody else did.	yes	yes	yes	yes
+o02	The doctor saw only a bird, nothing else.	yes	yes	yes	yes
+o03	Only I know this book; nobody else does.	no	yes	yes	yes
+o04	The child drank not only water (water and something else).	yes	yes	yes	yes
+o05	Not only Tom stayed; others stayed too.	yes	yes	yes	yes
+o06	Please give me only this book, nothing else.	yes	yes	yes	yes
+o07	The child only sang and did nothing else.	no	no	yes	yes
+o08	I work only by day.	yes	yes	yes	yes
+o09	My child is the only one.	no	yes	yes	yes
+o10	Only the big bird fell; nothing else did.	yes	yes	yes	yes
+o11	Did only your parent come, and nobody else?	yes	yes	yes	yes
+o12	Only the child and the friend slept; nobody else did.	yes	yes	yes	yes
+o13	The doctor saw a bird. (control: no "only")				
+o14	If you don't work, I don't work. (I work only if you do.)				

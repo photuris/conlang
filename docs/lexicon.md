@@ -146,6 +146,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `tarsa` | opposite | Turkish *ters* |
 | `nafa` | clean | Arabic *naẓīf* |
 | `kaska` | almost | Basque *kasik* |
+| `larna` | only | coined |
 
 ## Sight
 

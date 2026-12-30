@@ -3,7 +3,7 @@
 // that would come out as something else.
 import { forms } from './englishForms.mjs';
 import { English, tokens, unknownWords } from './englishParser.mjs';
-import { owners, refusal, Writer } from './nulsaWriter.mjs';
+import { owners, refusal, SHIFTED, Writer } from './nulsaWriter.mjs';
 
 // Known words that mean something else together.
 const IDIOMS = [
@@ -42,12 +42,15 @@ function isPlain(clause, isShared) {
       (k) => clause[k],
     ) && ![subject, ...(subject?.items ?? [])].some((noun) => (
     ['al', 'no', 'any', 'el'].includes(noun?.which) || noun?.count
+      || noun?.only
   ));
 }
 
 /** Writes every reading of some clauses, or says why there is none. */
 function write(clauses, options) {
   const refused = clauses.map(refusal);
+  // Without this, "only Tom eats every day" would eat the days.
+  if (refused.includes(SHIFTED)) return { refused: SHIFTED };
   const versions = clauses.filter((_, i) => !refused[i]).flatMap(
     (clause) => owners(clause).flatMap((isOthers) => (
       // "I don't know if" has to say how you tried to find out.
@@ -170,6 +173,16 @@ export function translateSentence(sentence, { index, phrases }, options = {}) {
   const { pair, refused } = joint > 0 && !isQuestion
     ? joined(words, joint, index, options) : {};
   if (refused) return { refused };
+  // Is "only" all that stands in the way?
+  const rest = words.filter((w) => w.toLowerCase() !== 'only');
+  if (!pair && rest.length < words.length
+    && new English(rest, index).sentence(isQuestion).length) {
+    return {
+      refused: 'I only know “only” right before a person or thing, as in '
+        + '“only the child” or “I saw only the bird”. Before a number it '
+        + 'means “no more than”, and Nulsa can’t say that yet.',
+    };
+  }
   if (!pair) {
     return { stuck: words.slice(english.reached).join(' ') || words.at(-1) };
   }

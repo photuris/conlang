@@ -142,6 +142,20 @@ Further conditions:
 
 **Phase.** `ek P` says P was so and is not. `uk P` says P is not so and is expected. Both take their background for granted, and denying them leaves the background standing. So `ak ek P` is "still": P was so, and has not stopped. `ak uk P` is "already": P was to be expected, and is so. If P was never so, neither `ek P` nor `ak ek P` is a proper thing to say.
 
+**Only.** `larni` says that nothing else fits. It covers whatever follows it in its phrase, so its place decides the meaning. It comes before any other quality and after a word like `ul`.
+
+| Sentence | Meaning |
+| --- | --- |
+| `or larni parne marko parta` | The child saw a bird, and nobody else did. |
+| `or parne larni marko parta` | The child saw a bird, and nothing else. |
+| `or parne marko larni parta` | The child saw the bird, and did nothing else to it. |
+| `or larni parno ax marko pafa` | The child and the bird fell, and nobody else did. |
+| `ar larni rati ux we maha` | I work at night, and at no other time. |
+| `or parne ak larni marko parta` | The child saw the bird and something else too. |
+| `or larni parne ak marko parta` | The child didn't see a bird, and everybody else did. |
+
+Like *no longer*, it takes something for granted: that the rest of the sentence is true of what `larni` picks out. A denial leaves that standing, so `or ak larni parne marko parta` is "not only the child saw a bird". Use `larni` once in a clause. Before a noun it never means "the only child". For that, make the root the main word: `ar ul karyo larna`, this book is the only one. It shuts out other things and not larger amounts: `ar we larni rarsi karyo ralya` says that I have two books and nothing else, and not "no more than two".
+
 **Topic.** `h-` stands for the first noun or name already spoken in the sentence. Pronouns do not set the topic. If there is none, it keeps the topic of the sentence before. Inside a relative clause it stands for the noun described, and the outer topic is out of reach there. Word order therefore steers reference as well as emphasis.
 
 **Sources.** The opening source covers the whole sentence except inside clauses that name their own. Joining sources with `ax` claims both. `ar` declines to give one, and everyone can hear that it does.
@@ -196,7 +210,8 @@ If two pieces could go in the same place, say the whole sentence.
 | possession | a pronoun quality or `ralya` | `wi karyo`, my book |
 | counting | digits in `-i` | `or rarsi marko pafa` two birds fell |
 | put | `taha` with an `on` clause that ends in the place | `um ye taha on ul karyo narpontaspa` please put this book in the house |
-| only | a second, short sentence | `or parne ul marko parta. or ak paste.` only the child saw this bird |
+| only | `larni` before what it picks out | `or larni parne ul marko parta` only the child saw this bird |
+| only if | two denials | `ar an ye ak fara ux we ak fara` if you don't come, I don't come |
 | thank you | `samenkapa` for a gift, `kapa` for anything else | `ir we yu kapa` I feel joy toward you |
 | like, enjoy | `lati lawa`, love slightly | `ir we ul karyo lati lawa` I like this book |
 | with somebody | join the two people with `ax` and add `raxi`, jointly | `um ye ax yi nantanfampe raxi fara` please come with your father |
@@ -213,6 +228,6 @@ If two pieces could go in the same place, say the whole sentence.
 - Forgetting the `-a` word used to be an error. Now it makes a short reply, and the checker can only point that out.
 - The checker can't tell a time from a place. Once a reply brings a new setting, it lets no `ox` rely on an earlier setting with `al`, and the speaker has to say the whole sentence.
 - `falsa`, full, and `falta`, lack, are nearly opposites and one consonant apart. Avoid pairs such as `faskonfalsa` and `faskonfalta`.
-- Nulsa can't yet say *should*, *only* inside a clause, *enough* or *too much*, or compare amounts, as in "more time than Tom". For *should* and for amounts we tried a recipe on four readers, and none of them understood it. See [which roots earn their place](roots.md#what-nulsa-cannot-say).
+- Nulsa can't yet say *should*, *enough*, *too much* or *no more than*, or compare amounts, as in "more time than Tom". For *should* and for amounts we tried a recipe on four readers, and none of them understood it. See [which roots earn their place](roots.md#what-nulsa-cannot-say).
 - `e` covers both natural origin and official act. Neon objects to this, and the objection stands.
 - `ox` tells dimensions apart by the exact word. Two `al` nouns with the same word and the same ending cannot be distinguished without a compound.

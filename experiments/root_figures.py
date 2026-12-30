@@ -159,8 +159,13 @@ def teaching(needs: dict) -> list[str]:
 
 
 def orders(needs: dict) -> dict[str, list[str]]:
-    lexicon = [skeleton(r["root"]) for r in table(LEXICON / "roots.tsv")]
     ranked = [skeleton(r["root"]) for r in table(HERE / "ranking.tsv")]
+    # Without the roots that came after the test.
+    lexicon = [
+        bones
+        for r in table(LEXICON / "roots.tsv")
+        if (bones := skeleton(r["root"])) in ranked
+    ]
 
     return {
         "quickest": teaching(needs),
@@ -224,6 +229,11 @@ def growth(needs: dict) -> str:
         skeleton(r["root"]): r["root"] for r in table(LEXICON / "roots.tsv")
     }
     order = [names[bones] for bones in found["quickest"]]
+    # No sentence in the test could use a newer root, but each was added
+    # because everyday speech needs it. So they follow the everyday ones.
+    used = {bones for ways in daily.values() for way in ways for bones in way}
+    everyday = sum(bones in used for bones in found["quickest"])
+    order[everyday:everyday] = [r for r in names.values() if r not in order]
     (LEXICON / "learning-order.txt").write_text("\n".join(order) + "\n")
     counts = lines["quickest"]
     print("everyday:", {n: f"{counts[n - 1]} of 182" for n in (25, 50, 100)})

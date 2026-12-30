@@ -70,6 +70,11 @@ const PAIRS = {
   'My name is Tom.': 'ar wi payo ha Tom.',
   'The bird is in the house.': 'ar marko narpontaspa.',
   'Thank you!': 'ir we yu kapa.',
+  'Only the child saw the bird.': 'ar larni parne marko parta.',
+  'The child saw only the bird.': 'ar parne larni marko parta.',
+  'Only Tom knows this book.': 'ar larni he Tom ul karyo sanya.',
+  'Only the child did not sleep.': 'ar larni parne ak pakwa.',
+  'Please give only this book to me.': 'um ye ul larni karyo wu farma.',
 };
 
 test('sentences come out as the grammar says', () => {
@@ -137,6 +142,17 @@ const ATTACKS = [
   'He must be here.', 'She may be sick.', 'It may rain.', 'It must rain.',
   'He must be sick.', 'You must always eat.', 'You must never eat.',
   'You must not eat any more.', 'Every child must not eat.',
+  'The child did not see only the bird.', 'I want to eat only fish.',
+  'Only the child must sleep.', 'Only the child sleeps every night.',
+  'Only the child came with Tom.', 'Only the child ate and slept.',
+  'Only the child slept because it rained.', 'Only I love only you.',
+  'Only the child and the bird slept.', 'I only saw a bird.',
+  'Only Tom eats every day.', 'Only Tom reads every night.',
+  'Only Tom works in every room.', 'Only it rains.', 'Only it is cold.',
+  'No child reads only this book.', 'Nobody saw only the bird.',
+  'I have only two books.', 'Every child reads only one book.',
+  'Only two birds fell.', 'I have only a few books.',
+  'The child only slept.', 'I am the only child.', 'This is only a book.',
 ];
 
 test('it refuses every sentence that the council broke it with', () => {
@@ -268,7 +284,8 @@ function* sentences(count) {
   );
   const places = of('place');
   const noun = () => `${pick(['the', 'a', 'my', 'your', 'every', 'this', 'no',
-    'the big', 'a small', 'their', 'some'])} ${pick(nouns)}`;
+    'the big', 'a small', 'their', 'some', 'only the', 'only my',
+    'only this'])} ${pick(nouns)}`;
   const thing = () => pick([noun(), noun(), 'me', 'you', 'him', 'them']);
   const who = () => pick([noun(), noun(), 'I', 'you', 'she', 'they', 'Tom']);
   const deed = () => pick([

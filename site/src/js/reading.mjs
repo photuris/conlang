@@ -178,6 +178,18 @@ export function reader(rows) {
 
     noun(tree) {
       const { parts } = tree;
+      const others = parts.filter(
+        (p) => p.name !== 'quality' || p.parts[0].text !== 'larni',
+      );
+      if (others.length < parts.length) {
+        const found = this.noun({ ...tree, parts: others });
+
+        return {
+          ...found,
+          text: `only ${found.text}`,
+          subject: `only ${found.subject}`,
+        };
+      }
       const which = texts(parts).filter((t) => /^[aeiou]l$/.test(t));
       const qualities = parts.filter((p) => p.name === 'quality');
       this.asksHowMany = /\bxi mansi\b/.test(

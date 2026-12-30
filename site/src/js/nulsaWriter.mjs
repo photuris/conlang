@@ -20,10 +20,32 @@ export function owners(clause) {
 const MODAL = '“Must”, “may” and “have to” only work in a sentence of their '
   + 'own here.';
 
+/** Would "only" shut out something else in Nulsa than it does in English? */
+function shiftsOnly({ subject, o, u, e, tail = [], ...clause }) {
+  const others = [o, u, e].filter((n) => n?.only);
+  if (!subject?.only && !others.length) return false;
+  const isEvery = clause.setting?.startsWith('al ') || tail.some((t) => (
+    t.setting?.startsWith('al ') || t.place?.noun.which === 'al'
+  ));
+  const denies = clause.no || [subject, o, u, e].some((n) => n?.which === 'no');
+
+  return Boolean((subject?.only && others.length) || others.length > 1
+    || clause.with || clause.force || clause.back || clause.never
+    || clause.frame === 'W'
+    // "Only Tom sleeps every night" is about the habit, not about each night.
+    || (subject?.only && isEvery)
+    || (others.length
+      && (denies || clause.helper || clause.helpers?.length)));
+}
+
+export const SHIFTED = 'With the rest of this sentence, “only” could shut out '
+  + 'different things. Say it in two sentences.';
+
 /** Reasons to refuse a clause that would come out as something else. */
 export function refusal(clause) {
   const { subject, no } = clause;
   if (clause.refuse) return clause.refuse;
+  if (shiftsOnly(clause)) return SHIFTED;
   const nouns = [subject, clause.o, clause.u, clause.e].filter(Boolean);
   if (no && ['al', 'no'].includes(subject?.which)) {
     return '“Every … not” can mean two things. Say “no child …” or “some '
@@ -115,6 +137,9 @@ export class Writer {
 
   noun(noun, vowel, scope = {}) {
     const { inAl, denied, isSubject } = scope;
+    if (noun.only && noun.type !== 'noun') {
+      return `larni ${this.noun({ ...noun, only: false }, vowel, scope)}`;
+    }
     if (noun.type === 'pronoun') {
       return this.pronoun(noun, vowel, { isSubject });
     }
@@ -155,6 +180,7 @@ export class Writer {
     const parts = [
       which,
       some,
+      noun.only && 'larni',
       noun.owner && this.pronoun(noun.owner, 'i', { isOwner: true }),
       noun.count,
       ...noun.qualities,

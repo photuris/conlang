@@ -28,3 +28,4 @@ deed: pretend
 society: free, at liberty; dignity
 space: left, the left side; right, the right side
 motion: wait
+quality: only

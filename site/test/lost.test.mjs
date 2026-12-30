@@ -18,8 +18,9 @@ test('no word is dropped in silence', () => {
     'because I sleep', 'if it rains', 'with my friend', 'at night',
   ];
   const deeds = ['eat', 'see the bird', 'want to sleep', 'love my big dog',
-    'give the small book to Tom', 'think that Mary sleeps'];
-  const who = ['I', 'my friends', 'two birds'];
+    'give the small book to Tom', 'think that Mary sleeps',
+    'see only the bird'];
+  const who = ['I', 'my friends', 'two birds', 'only my friends'];
   const key = (text) => said(text, { picks: Array(9).fill('il') })
     ?.toSorted().join();
   let compared = 0;

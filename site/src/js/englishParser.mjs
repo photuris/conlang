@@ -377,12 +377,26 @@ export class English {
     });
   }
 
-  subject(i) { return this.joined(i, PRONOUNS); }
+  /** "Only the child". Next to a verb, "only" can point at anything. */
+  only(i, pronouns) {
+    if (!this.at(i, 'only')) return [];
+
+    return this.one(i + 1, pronouns)
+      // "Only two" is no more than two. Larni says two and nothing else.
+      .filter(([n]) => !n.count
+        && !['al', 'no', 'any', 'el'].includes(n.which))
+      .map(([noun, j]) => [{ ...noun, only: true }, j]);
+  }
+
+  subject(i) {
+    return [...this.joined(i, PRONOUNS), ...this.only(i, PRONOUNS)];
+  }
 
   /** An object, or the gap a question or "that I saw" leaves behind. */
   object(i, gap) {
     return [
       ...this.joined(i, OBJECTS),
+      ...this.only(i, OBJECTS),
       ...(gap ? [[{ ...gap, gap: true }, i]] : []),
     ];
   }

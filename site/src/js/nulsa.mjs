@@ -463,6 +463,14 @@ function problems(sentences) {
   return found;
 }
 
+/** The one tree of each sentence, or nothing if a sentence has none. */
+export function trees(text) {
+  const segments = text.split(/[.?!]/).filter((s) => s.trim());
+  const choices = segments.map((s) => new Parser(read(s)).sentence());
+
+  return choices.every((found) => found.length === 1) ? choices.flat() : [];
+}
+
 /** Check a text. Counts parses and short replies, and lists broken rules. */
 export function check(text) {
   const segments = text.split(/[.?!]/).filter((s) => s.trim());

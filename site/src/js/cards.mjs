@@ -1,8 +1,6 @@
 // The practice cards. An id holds what the card teaches, so a word that
 // changes comes back as a new card.
-import {
-  check, classify, rootsOf, skeleton,
-} from './nulsa.mjs';
+import { check } from './nulsa.mjs';
 import {
   buildWord, FIRST, RAIN, rainMeaning, rainSentence, SECOND,
 } from './phrases.mjs';
@@ -138,23 +136,9 @@ function compounds() {
   ));
 }
 
-// Words from the sentences come first, then one from each field in turn.
-function inOrder(roots) {
-  const byShape = new Map(roots.map((r) => [skeleton(r.root), r]));
-  const used = SENTENCES.flatMap(([text]) => fill(text, answer(text))
-    .match(/\w+/g)
-    .filter((word) => classify(word).kind === 'word')
-    .flatMap(rootsOf)
-    .map((root) => byShape.get(skeleton(root))));
-  const fields = [...new Set(roots.map((r) => r.field))].map(
-    (field) => roots.filter((r) => r.field === field),
-  );
-
-  return [...new Set([...used, ...interleave(...fields)])];
-}
-
 export function deck(roots) {
-  const words = inOrder(roots).map((r) => (
+  // An order in which each new word helps to finish another sentence.
+  const words = roots.toSorted((a, b) => a.taught - b.taught).map((r) => (
     { ...r, kind: 'read', id: `read:${r.root}=${r.meaning}` }
   ));
   const gaps = interleave(SENTENCES, rain(), compounds()).map(

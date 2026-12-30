@@ -12,7 +12,7 @@ const text = (path) => readFileSync(here(path), 'utf8');
 const REPO = 'https://github.com/photuris/conlang';
 const DOCS = {
   primer: 'Primer', words: 'Building words', script: 'Lunya',
-  grammar: 'Grammar', texts: 'Texts', design: 'Design',
+  grammar: 'Grammar', texts: 'Texts', design: 'Design', roots: 'Roots',
 };
 const FONTS = [
   ['handjet', 'handjet-latin-full-normal'],
@@ -28,11 +28,14 @@ const table = (path) => {
   );
 
   return rows.map((row) => Object.fromEntries(
-    head.map((name, i) => [name, row[i]]),
+    head.map((name, i) => [name, row[i] ?? '']),
   ));
 };
 const roots = table('../lexicon/roots.tsv');
 const compounds = table('../lexicon/compounds.tsv');
+const taught = text('../lexicon/learning-order.txt').trim().split('\n');
+const english = table('../lexicon/english.tsv');
+const phrases = table('../lexicon/phrases.tsv');
 
 const fill = (html) => html.replace(/\{\{(.+?)\}\}/g, (_, nulsa) => (
   paint(nulsa)
@@ -148,12 +151,14 @@ writeFileSync(here('dist/js/data.mjs'), [
     roots.map(({
       root, meaning, field, hook, language,
     }) => ({
-      root, meaning, field, hook, language,
+      root, meaning, field, hook, language, taught: taught.indexOf(root),
     })),
   )};`,
   `export const COMPOUNDS = ${JSON.stringify(
     compounds.map(({ word, meaning }) => ({ word, meaning })),
   )};`,
+  `export const ENGLISH = ${JSON.stringify(english)};`,
+  `export const PHRASES = ${JSON.stringify(phrases)};`,
 ].join('\n'));
 
 const ABOUT = 'A constructed language for people and machines, where one '
@@ -171,6 +176,16 @@ page(
   `${roots.length} root words of Nulsa and the compounds built from them.`,
   text('src/lexicon.html').replace('<!--entries-->', entries),
   'lexicon',
+);
+page(
+  'translate',
+  'Translate · Nulsa',
+  'Turn simple English into Nulsa. It asks when English leaves something out.',
+  text('src/translate.html').replace(
+    '<!--english-->',
+    new Set(english.map((w) => w.english)).size,
+  ),
+  'translate',
 );
 page(
   'practice',
@@ -200,4 +215,4 @@ page(
     + 'say whether it exists. It isn’t at this address.</p>'
     + '<p><a href="/">Go to the front page</a></p></article>',
 );
-console.log(`built ${Object.keys(DOCS).length + 4} pages`);
+console.log(`built ${Object.keys(DOCS).length + 5} pages`);

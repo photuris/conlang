@@ -1,0 +1,33 @@
+<section class="translate">
+  <h1>Translate</h1>
+  <p class="lead">A small part of English, and it asks when English leaves something out.</p>
+  <div class="console">
+    <label class="soft" for="english">English</label>
+    <textarea id="english" rows="2" maxlength="300" autocomplete="off" spellcheck="true">Every child reads a book.</textarea>
+    <ol class="results" aria-live="polite"></ol>
+    <noscript>The translator needs JavaScript, which is turned off here.</noscript>
+  </div>
+  <form>
+    <fieldset class="chips">
+      <legend>How do you know?</legend>
+      <label><input type="radio" name="source" value="a" checked><span>{{ar}} I’m not saying</span></label>
+      <label><input type="radio" name="source" value="o"><span>{{or}} I perceived it</span></label>
+      <label><input type="radio" name="source" value="e"><span>{{er}} I was told</span></label>
+      <label><input type="radio" name="source" value="i"><span>{{ir}} I feel or remember it</span></label>
+      <label><input type="radio" name="source" value="u"><span>{{ur}} I worked it out</span></label>
+    </fieldset>
+  </form>
+  <p class="examples">
+    <button type="button">The wind opened the door.</button>
+    <button type="button">I don’t know if it is raining.</button>
+    <button type="button">The light is light.</button>
+    <button type="button">My friend told me that the bridge is broken.</button>
+    <button type="button">The child is hungry. She wants to eat.</button>
+    <button type="button">If it snows, I will stay at home.</button>
+  </p>
+  <div class="pair">
+    <p class="claim"><span class="src">{{or}}</span>It knows <!--english--> English words and simple sentences: who does what, where and when, questions, requests, <i>can</i>, <i>want to</i>, <i>because</i>, <i>if</i> and <i>that</i>. When it meets a word or a kind of sentence it doesn’t know, it says so.</p>
+    <p class="claim"><span class="src">{{or}}</span>The line marked “read back” is made from the Nulsa, by a part of the page that never sees your English. If the two disagree, believe the reading. Two of the models that designed Nulsa tried hard to make this page say something false, and did. We fixed what they found, and there may be more.</p>
+  </div>
+  <p class="claim"><span class="src">{{or}}</span>It runs on your own device, with no language model behind it. Nothing you type is sent anywhere. To go the other way, <a href="/#say">type a sentence in Nulsa</a>.</p>
+</section>

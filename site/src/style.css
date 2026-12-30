@@ -282,12 +282,12 @@ main > section > h2 { margin-bottom: 2rem; }
 .line.now .nu { background: var(--text); color: var(--deep); box-shadow: 0 0 0 0.35rem var(--text); }
 .line.now b { color: inherit; }
 .play { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0 0.75rem; }
-.play button, .examples button, .answers button {
+.play button, .examples button, .answers button, .results button {
   font: inherit; font-size: 1rem; color: var(--text); cursor: pointer;
   padding: 0.55rem 1rem; background: var(--raised); border: 1px solid var(--rim); border-radius: 3px;
 }
-.play button:hover, .examples button:hover, .answers button:hover { border-color: var(--soft); }
-.play [aria-pressed="true"] { background: var(--a); color: var(--deep); font-weight: 600; }
+.play button:hover, .examples button:hover, .answers button:hover, .results button:hover { border-color: var(--soft); }
+:is(.play, .results) [aria-pressed="true"] { background: var(--a); color: var(--deep); font-weight: 600; }
 
 /* Say something */
 .console { margin: 2.25rem 0 1rem; padding: clamp(1rem, 3vw, 2rem); background: var(--deep); }
@@ -347,7 +347,7 @@ thead:not(:has(th:not(:empty))) { display: none; }
 .row > :only-child { grid-column: 1 / -1; }
 .row > span:not(.nu) { color: var(--soft); }
 .lexicon h1 { margin-bottom: 1.75rem; }
-main > section:is(.lexicon, .practice) { padding-top: 2.5rem; }
+main > section:is(.lexicon, .practice, .translate) { padding-top: 2.5rem; }
 .lexicon form { margin: 2.25rem 0 0; }
 .lexicon input { display: block; width: 100%; max-width: 32rem; margin: 0.4rem 0 0.6rem; padding: 0.7rem 1rem; font: inherit; color: var(--text); background: var(--deep); border: 1px solid var(--soft); border-radius: 3px; }
 .group { margin-top: 3rem; }
@@ -374,6 +374,29 @@ kbd { margin-left: 0.4rem; font: 0.85em "Atkinson Mono", monospace; opacity: 0.7
 .tally { min-height: 1.6em; margin-bottom: 1rem; }
 .note { min-height: 1.6em; margin-bottom: 1.5rem; }
 @media (hover: none), (pointer: coarse) { kbd { display: none; } }
+
+/* Translate */
+.translate h1 { margin-bottom: 1rem; }
+.translate .lead { max-width: 34ch; }
+.translate label.soft { display: block; margin-bottom: 0.5rem; font-size: 1rem; }
+.results { display: grid; gap: 2.25rem; min-height: 14rem; margin-top: 1.75rem; }
+.results li > * + * { margin-top: 0.75rem; }
+.results .lunya { font-size: clamp(2rem, 5vw, 3.25rem); }
+.results .play { margin: 0.6rem 0 0; }
+.results .verdict { margin-top: 0.35rem; }
+.scenes { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; margin-top: 1.1rem; }
+.scenes figure > div { display: grid; grid-template-columns: repeat(3, 2.5rem); grid-template-rows: auto auto; grid-auto-flow: column; justify-items: center; gap: 0.35rem 0.5rem; }
+.scenes .who { width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--soft); }
+.scenes .thing { width: 1.9rem; height: 1.35rem; border-radius: 3px; background: var(--o); }
+.scenes .t2 { background: var(--i); }
+.scenes .t3 { background: var(--e); }
+.scenes figcaption { margin-top: 0.5rem; font-size: 1rem; color: var(--soft); }
+.scenes b { color: var(--e); }
+.scenes .refused > div { opacity: 0.35; }
+.scenes .refused b { color: var(--i); }
+.translate form { margin-top: 1.75rem; }
+.translate .examples { margin-top: 1.25rem; }
+.translate .pair + .claim { margin-top: 1.5rem; }
 
 footer { margin-top: clamp(5rem, 11vw, 9rem); padding: 3.5rem var(--side) 4rem; background: var(--deep); display: grid; gap: 0.9rem; }
 footer p { max-width: 46rem; }

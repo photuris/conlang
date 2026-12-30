@@ -15,9 +15,13 @@ const [head, ...rows] = readFileSync(
   new URL('../../lexicon/roots.tsv', import.meta.url),
   'utf8',
 ).trim().split('\n').map((line) => line.split('\t'));
+const taught = readFileSync(
+  new URL('../../lexicon/learning-order.txt', import.meta.url),
+  'utf8',
+).trim().split('\n');
 const roots = rows.map((row) => Object.fromEntries(
   head.map((name, i) => [name, row[i]]),
-));
+)).map((r) => ({ ...r, taught: taught.indexOf(r.root) }));
 const cards = deck(roots);
 const gaps = cards.filter((card) => card.kind === 'gap');
 
@@ -27,6 +31,13 @@ test('every root has a card each way, and no two cards share an id', () => {
     cards.filter((card) => card.kind === kind).map((card) => card.root).sort(),
     roots.map((r) => r.root).sort(),
   ));
+});
+
+test('words come in the teaching order', () => {
+  assert.deepEqual(
+    cards.filter((card) => card.kind === 'read').map((card) => card.root),
+    taught,
+  );
 });
 
 test('every hidden vowel completes correct Nulsa', () => {

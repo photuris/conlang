@@ -1,0 +1,601 @@
+english	kind	nulsa	frame	forms	note	shown
+person	noun	narya		people		
+human	noun	narya				
+human being	noun	narya				
+child	noun	parna		children		
+kid	noun	parna				
+parent	noun	fampa				
+friend	noun	rafa				
+group	noun	talta				
+team	noun	talta				
+body	noun	palka				
+head	noun	kafa				
+hand	noun	ranka				
+eye	noun	salma				
+mouth	noun	lalsa				
+heart	noun	tala				
+animal	noun	manya				
+bird	noun	marka				
+fish	noun	paska		fish		
+tree	noun	lana				
+flower	noun	rakwa				
+seed	noun	saya				
+sun	noun	sakwa				
+moon	noun	pala				
+star	noun	kalya				
+sky	noun	narta				
+earth	mass	tana				
+ground	mass	tana				
+soil	mass	tana				
+land	mass	tana				
+water	mass	faska				
+fire	noun	mata				
+wind	noun	fanta				
+air	mass	fanta				
+stone	noun	rama				
+rock	noun	rama			Said as “stone”.	
+sea	noun	paha				
+ocean	noun	paha			Said as “sea”.	
+river	noun	kawa				
+mountain	noun	ranya				
+hill	noun	ranya			Said as “mountain”.	
+rain	mass	mafa				
+metal	mass	laka				
+house	noun	narpa				
+home	noun	narpa			Said as “house”.	
+building	noun	narpa			Said as “house”.	
+door	noun	panta				
+gate	noun	panta				
+road	noun	rasta				
+path	noun	rasta				
+street	noun	rasta				
+tool	noun	taka				
+boat	noun	maxa				
+ship	noun	maxa			Said as “boat”.	
+food	mass	kasa				
+meal	noun	kasa				
+bread	mass	pana				
+cloth	mass	fasta				
+clothes	mass	fasta				
+clothing	mass	fasta				
+book	noun	karya				
+picture	noun	lara				
+bed	noun	sanka				
+vessel	noun	ransa				
+container	noun	ransa				
+box	noun	ransa			Any container.	
+machine	noun	maka				
+thread	noun	lanya				
+string	noun	lanya			Said as “thread”.	
+rope	noun	lanya			Said as “thread”.	
+line	noun	lanya				
+money	mass	naspa				
+gift	noun	sama				
+present	noun	sama				
+place	noun	paxa				
+edge	noun	mapa				
+border	noun	mapa				
+middle	noun	maya				
+time	mass	tampa				
+day	noun	kana				
+night	noun	rata				
+year	noun	fasa				
+moment	noun	larya				
+light	mass	rawa				
+work	mass	maha				
+job	noun	maha			Said as “work”.	
+game	noun	nalta				
+dance	noun	tansa				
+life	noun	fawa		lives		
+death	noun	mara				
+sleep	mass	pakwa				
+beginning	noun	mala				
+end	noun	lapa				
+change	noun	kasta			A difference, not coins.	alteration
+dream	noun	mampa				
+question	noun	tanya				
+answer	noun	raspa				
+name	noun	paya				
+word	noun	farpa				
+language	noun	nalsa				
+story	noun	kaxa				
+song	noun	lala				
+promise	noun	fata				
+meaning	noun	sansa				
+mistake	noun	kalta				
+error	noun	kalta				
+love	mass	lawa				
+fear	noun	tarma				
+joy	mass	kapa				
+happiness	mass	kapa				
+grief	mass	marna				
+sadness	mass	marna				
+anger	mass	nansa				
+hope	noun	tama				
+wonder	mass	faxa				
+shame	mass	panka				
+longing	mass	ranta				
+law	noun	fala				
+rule	noun	fala				
+duty	noun	karta				
+trade	mass	salka				
+peace	mass	raha				
+thing	noun	rarka				
+event	noun	takwa				
+part	noun	sana				
+piece	noun	sana				
+kind	noun	laxa				
+type	noun	laxa				
+pattern	noun	maska				
+amount	noun	mansa				
+problem	noun	tasa				
+goal	noun	lampa				
+world	noun	malma				
+reason	noun	nata				
+example	noun	parma				
+test	noun	parpa				
+copy	noun	farsa		copies		
+number	noun	laspa			Said as “count”.	
+pain	mass	sarka				
+sibling	noun	rarma				
+female	noun	faha				
+male	noun	nanta				
+dignity	mass	lalta				
+thought	noun	kanka				
+idea	noun	kanka				
+need	noun	tara				
+fight	noun	safa				
+help	mass	taska				
+mother	noun	fahanfampa				
+mom	noun	fahanfampa				
+mum	noun	fahanfampa				
+father	noun	nantanfampa				
+dad	noun	nantanfampa				
+woman	noun	fahannarya		women		
+man	noun	nantannarya		men		
+girl	noun	fahanparna				
+boy	noun	nantanparna				
+daughter	noun	fahanparna			Said as “girl”.	
+son	noun	nantanparna			Said as “boy”.	
+sister	noun	fahanrarma				
+brother	noun	nantanrarma				
+grandparent	noun	famponfampa				
+grandchild	noun	parnonparna		grandchildren		
+aunt	noun	famponrarma				
+uncle	noun	famponrarma				
+cousin	noun	famponrarmonparna				
+family	noun	fampentalta		families		
+contract	noun	falanfata				
+treaty	noun	falanfata		treaties		
+country	noun	falontana		countries	A land under one law, not the countryside.	nation
+sailboat	noun	fantenmaxa				
+debt	noun	farnonkarta				
+glass	mass	faskinrama				glass, the material
+drought	noun	faskonfalta				
+drop	noun	faskonsana				
+tap	noun	faskunpanta				
+faucet	noun	faskunpanta				
+canal	noun	faskunrasta				
+birth	noun	fawonmala				
+partner	noun	fawunrafa			A partner for life, not in business.	life partner
+boredom	mass	faxonfalta				
+hair	mass	kafonlanya				
+regret	mass	kaltenmarna				
+guilt	mass	kaltenpanka				
+forgiveness	mass	kaltunraha				
+bag	noun	kanyunransa				
+suitcase	noun	kanyunransa				
+smile	noun	kapinlalsa				
+pot	noun	karmunransa				
+kettle	noun	karmunransa				
+library	noun	karyunnarpa		libraries		
+soup	mass	kasonfaska				
+stove	noun	kasunmata				
+kitchen	noun	kasunpaxa				
+lunchbox	noun	kasunransa		lunchboxes		
+hunger	mass	kasuntara				
+bridge	noun	kawunrasta				
+neighbour	noun	lahannarya				
+neighbor	noun	lahannarya				
+coin	noun	lakonnaspa				
+letter	noun	lakwunkarya				letter to send
+tooth	noun	lalsonrama		teeth		
+singer	noun	lalunnarya				
+lie	noun	larpinmasa				
+computer	noun	laspunmaka				
+calculator	noun	laspunmaka				
+hug	noun	lawinpalma				
+storm	noun	mafanfanta				
+rainwater	mass	mafenfaska				
+raincoat	noun	mafunfasta			Any rainwear.	
+wage	noun	mahennaspa				
+salary	noun	mahennaspa		salaries		
+colleague	noun	mahenrafa			A friend from work.	
+office	noun	mahunpaxa			Said as “workplace”.	
+workplace	noun	mahunpaxa				
+bug	noun	makonkalta			A fault in software, not an insect.	software bug
+prompt	noun	makunfarpa				
+nostalgia	mass	malkunranta				
+meat	mass	manyenkasa				
+milk	mass	manyennarsa				
+chick	noun	markenparna				
+egg	noun	markensaya				
+flock	noun	markontalta				
+tear	noun	marnenfaska				teardrop
+lament	noun	marnenlala				
+fever	noun	marpenkarma				
+health	mass	marpontarsa				
+hospital	noun	marpunnarpa				
+doctor	noun	marpunnarya				
+nurse	noun	marpunnarya			Any medical person.	
+medicine	mass	marpuntaka				
+rumour	noun	masenkaxa				
+rumor	noun	masenkaxa				
+quarrel	noun	masonsafa				
+houseboat	noun	maxannarpa				
+boathouse	noun	maxunnarpa				
+roof	noun	narponfarka				
+wall	noun	narponmapa				
+room	noun	narponsana				
+village	noun	narpontalta				
+town	noun	narpontalta			Any group of houses.	
+cup	noun	narsunransa				
+thirst	mass	narsuntara				
+lightning	mass	nartenmata				
+weather	mass	nartonfafa				
+cloud	noun	nartonfasta				
+thunder	mass	nartonnansa				
+aeroplane	noun	nartunmaxa				
+airplane	noun	nartunmaxa				
+plane	noun	nartunmaxa				
+textbook	noun	narunkarya				
+school	noun	narunnarpa				
+coast	noun	pahonmapa				
+shore	noun	pahonmapa				
+skin	mass	palkonkampa				
+belly	noun	palkonmaya		bellies		
+stomach	noun	palkonmaya			Said as “belly”.	
+month	noun	palontampa				
+sandwich	noun	panonkasa		sandwiches		
+key	noun	pantuntaka				
+pyjamas	mass	pakwunfasta				
+butterfly	noun	rakwinmarka		butterflies		
+snow	mass	ralpanmafa				
+knife	noun	ralsuntaka		knives	Any cutting tool.	
+ice	mass	raminfaska				
+glove	noun	rankunfasta				
+map	noun	rastonlara				
+photo	noun	rawenlara				
+photograph	noun	rawenlara				
+window	noun	rawunpanta				
+lamp	noun	rawunransa				
+lantern	noun	rawunransa				
+loneliness	mass	rafuntara				
+merchant	noun	salkunnarya				
+market	noun	salkunpaxa				
+foot	noun	salsunranka		feet		
+blanket	noun	sankunfasta				
+translation	noun	sansonfarsa				
+empathy	mass	talinfama				
+blood	mass	talonfaska				
+conscience	noun	talontaya				
+leader	noun	taltonkufa				
+patience	mass	tamanmana				
+clock	noun	tampunmaka				
+car	noun	tanunmaxa				
+shovel	noun	tanunranka				
+spade	noun	tanunranka				
+awe	mass	tarmanfaxa				
+nightmare	noun	tarmonmampa				
+danger	noun	tarmonnata				
+visitor	noun	farunnarya				
+guest	noun	farunnarya			Said as “visitor”.	
+hat	noun	kafunfasta				
+cap	noun	kafunfasta			Said as “hat”.	
+morning	noun	kanonmala				
+summer	noun	karmontampa				
+winter	noun	ralpontampa				
+cook	noun	kasonmantunnarya				
+forest	noun	lanontalta				
+young animal	noun	manyenparna				
+nest	noun	markunnarpa				
+distance	noun	narnonmansa				
+floor	noun	narpontana				
+crowd	noun	naryontalta				
+poverty	mass	nasponfalta				
+snowflake	noun	ralpanmafonsana				
+traveller	noun	salsunnarya				
+traveler	noun	salsunnarya				
+sock	noun	salsunrankunfasta				
+warning	noun	tarmonnatonmasa				
+pet	noun	rafinmanya				
+nose	noun	fantunlalsa				
+ear	noun	tayunpanta				
+tongue	noun	lalsonranka				
+bone	noun	palkonrama				
+tail	noun	manyonlaponsana				
+half	noun	rarsonsana		halves		
+sound	noun	tayenrarka				
+noise	noun	tayenrarka				
+fruit	noun	lanenkasa		fruit		
+sugar	mass	saltinrama				
+voice	noun	lalsentayonrarka				
+colour	noun	rawonlaxa				
+color	noun	rawonlaxa				
+week	noun	saspankanontalta				
+sure	quality	sarya	e			
+big	quality	mawa	o			
+large	quality	mawa	o			
+great	quality	mawa	o			
+small	quality	lata	o			
+little	quality	lata	o			
+long	quality	lanka	o			
+short	quality	lankontarsa	o			
+hot	quality	karma	o			
+cold	quality	ralpa	o			
+new	quality	naya	o			
+old	quality	lama	o			
+good	quality	fansa	o			
+well	quality	fansa	o			
+fine	quality	fansa	o			
+bad	quality	kara	o			
+beautiful	quality	nana	o			
+pretty	quality	nana	o			
+ugly	quality	nanontarsa	o			
+true	quality	marsa	o			
+false	quality	marsontarsa	o			
+strong	quality	salya	o			
+weak	quality	salyontarsa	o			
+heavy	quality	raska	o			
+lightweight	quality	raskontarsa	o			
+light	quality	raskontarsa	o			
+bright	quality	rawa	o		“Bright” here means giving light, not clever.	shining
+light	quality	rawa	o			
+dark	quality	tarka	o			
+soft	quality	narma	o			
+hard	quality	ralma	o		“Hard” here means not soft. For a hard task, say that it needs much work.	firm
+fast	quality	tanta	o			
+quick	quality	tanta	o			
+slow	quality	lasa	o			
+full	quality	falsa	o			filled
+empty	quality	tapa	o			
+sweet	quality	salta	o			
+sharp	quality	marya	o			sharp-edged
+clear	quality	sala	o			
+same	quality	taxa	o			
+different	quality	pasta	o			
+whole	quality	palya	o			
+clean	quality	nafa	o			
+dirty	quality	nafontarsa	o			
+free	quality	malya	o		“Free” here means at liberty, not without cost.	at liberty
+sick	quality	marpa	o			
+ill	quality	marpa	o			
+itchy	quality	kansa	o			
+female	quality	faha	o			
+male	quality	nanta	o			
+likely	quality	kalsa	o			
+trustworthy	quality	faryontalya	o			
+open	quality	parya	o			
+closed	quality	fana	o			
+broken	quality	raka	o			
+dead	quality	mara	o			
+alive	quality	fawa	o			
+near	quality	laha	o			
+far	quality	narna	o			
+opposite	quality	tarsa	o			
+calm	quality	sarsa	o			
+red	quality	larmanpara	o			
+yellow	quality	paranfalya	o			
+green	quality	falyantalsa	o			
+blue	quality	talsannala	o			
+purple	quality	nalanlarma	o			
+happy	quality	kapa	e			
+glad	quality	kapa	e			
+sad	quality	marna	e			
+angry	quality	nansa	e			
+afraid	quality	tarma	e			
+scared	quality	tarma	e			
+ashamed	quality	panka	e			
+hungry	quality	kasuntara	e			
+thirsty	quality	narsuntara	e			
+sleepy	quality	pakwuntara	e			
+lonely	quality	rafuntara	e			
+young	quality	lamontarsa	o			
+awake	quality	pakwontarsa	o			
+fearless	quality	tarmontarsa	o			
+brave	quality	tarmontarsa	o		Said as “fearless”.	
+tired	quality	mahenpakwuntara	e		Said as “tired from work”.	
+ready	quality	malunkata	e			
+dry	quality	kamponfaskonfalta	o			
+wet	quality	kamponfaskonralya	o			
+black	quality	ratintarka	o			
+first	quality	malonfanya	o			
+last	quality	laponfanya	o			
+important	quality	mawinsansa	o			
+safe	quality	tarmonnatonfalta	o			
+tell a lie	verb	larpinmasa	e	told told		
+go	verb	salsa	eu	went gone		
+come	verb	fara	eu	came come		
+stay	verb	mana	e			
+remain	verb	mana	e			
+return	verb	farna	eu			
+fall	verb	pafa	o	fell fallen		
+rise	verb	napa	o	rose risen		
+flow	verb	raya	o			
+carry	verb	kanya	eou			
+bring	verb	farankanya	eou	brought brought		
+send	verb	lakwa	eou	sent sent		
+give	verb	farma	eou	gave given		
+take	verb	kalka	eo	took taken		
+hold	verb	palma	eo	held held		
+make	verb	manta	eo	made made		
+break	verb	raka	eo+o	broke broken		
+open	verb	parya	eo+o			
+close	verb	fana	eo+o			
+shut	verb	fana	eo+o	shut shut		
+eat	verb	fanka	eo+e	ate eaten		
+drink	verb	narsa	eo+e	drank drunk		
+cut	verb	ralsa	eo	cut cut		
+join	verb	raxa	eo			
+divide	verb	kama	eo			
+build	verb	pawa	eo	built built		
+hide	verb	salpa	eo	hid hidden		
+search for	verb	nanya	eo			
+look for	verb	nanya	eo			
+find	verb	laya	eo	found found		
+lose	verb	lasta	eo	lost lost		
+use	verb	sata	eo			
+work	verb	maha	e			
+play	verb	nalta	eo+e			
+help	verb	taska	eo+e			
+fight	verb	safa	eo+e	fought fought		
+dance	verb	tansa	e			
+live	verb	fawa	e			
+die	verb	mara	o			
+sleep	verb	pakwa	e	slept slept		
+grow	verb	karsa	o	grew grown		
+begin	verb	mala	e	began begun		
+start	verb	mala	e			
+end	verb	lapa	e			
+finish	verb	lapa	e		Said as “end”.	
+change	verb	kasta	eo+o			
+continue	verb	sarma	e			
+see	verb	parta	eo+that	saw seen		
+watch	verb	parta	eo		Said as “see”.	
+hear	verb	taya	eo+that	heard heard		
+listen to	verb	taya	eo		Said as “hear”.	
+touch	verb	sawa	eo			
+know	verb	sanya	eo+that	knew known		
+think	verb	kanka	e+that	thought thought		
+think about	verb	kanka	eo	thought thought		
+remember	verb	masta	eo+that			
+forget	verb	rarna	eo+that	forgot forgotten		
+understand	verb	fama	eo+that	understood understood		
+doubt	verb	santa	eo+that			
+believe	verb	farya	eo+that			
+trust	verb	farya	eo			
+choose	verb	rana	eo	chose chosen		
+want	verb	naha	eo+that			
+need	verb	tara	eo			
+try	verb	lansa	e			
+learn	verb	nara	eo+e+that			
+study	verb	nara	eo+e		Said as “learn”.	
+count	verb	laspa	eo			
+dream	verb	mampa	e+that			
+say	verb	masa	eou+that	said said		
+tell	verb	masa	euo+that	told told		
+speak	verb	masa	e	spoke spoken		
+talk	verb	masa	e			
+ask	verb	tanya	eo			
+answer	verb	raspa	eo			
+name	verb	paya	eo			
+promise	verb	fata	euo+that			
+love	verb	lawa	eo			
+fear	verb	tarma	eo+that			
+hope	verb	tama	e+that			
+long for	verb	ranta	eo			
+trade	verb	salka	eo			
+have	verb	ralya	eo	had had		
+belong to	verb	ralya	oe			
+own	verb	ralya	eo			
+exist	verb	kaya	o			
+test	verb	parpa	eo			
+check	verb	parpa	eo			
+copy	verb	farsa	eo			
+hurt	verb	sarka	o	hurt hurt		
+itch	verb	kansa	o			
+wait	verb	sasta	e			
+wait for	verb	sasta	eo			
+meet	verb	faranraxa	eo+e	met met		
+lend	verb	farnunfarma	eou	lent lent		
+borrow	verb	farnunkalka	eo			
+write	verb	karyonmanta	eo+e	wrote written		
+read	verb	karyonparta	eo+e	read read		
+cook	verb	kasonmanta	eo+e			
+hug	verb	lawinpalma	eo			
+fly	verb	markinsalsa	eu	flew flown		
+swim	verb	paskinsalsa	eu	swam swum		
+sing	verb	lala	eo+e	sang sung		
+teach	verb	naruntaska	eo	taught taught		
+show	verb	partontaha	eou	showed shown		
+sell	verb	salkenfarma	eou	sold sold		
+buy	verb	salkenkalka	eo	bought bought		
+smile	verb	kapinlalsa	e			
+translate	verb	sansonfarsa	eo			
+forgive	verb	kaltunraha	eo	forgave forgiven		
+rain	verb	mafa	W			
+snow	verb	ralpanmafa	W			
+leave	verb	salsa	e	left left	Said as “go”.	
+explain	verb	famontaha	eo+e			
+kill	verb	marontaha	eo			
+sit	verb	palkonrarenmana	e	sat sat		
+run	verb	tantansalsa	eu	ran run		run fast
+throw	verb	rankenlakwa	eou	threw thrown		
+clean	verb	nafontaha	eo			
+wash	verb	faski nafontaha	eo			
+smell	verb	fantunlalsensanya	eo			
+taste	verb	lalsensanya	eo			
+breathe	verb	fantonnarsa	e			
+agree	verb	taxinkanka	e			
+win	verb	naltonnama	eo+e	won won		
+like	verb	lati lawa	eo		Said as “love slightly”.	
+fast	manner	tanta				
+quickly	manner	tanta				
+slowly	manner	lasa				
+well	manner	fansa				
+badly	manner	kara				
+again	manner	pansa				
+almost	manner	kaska				
+nearly	manner	kaska				
+beautifully	manner	nana				
+clearly	manner	sala				
+happily	manner	kapa				
+sadly	manner	marna				
+angrily	manner	nansa				
+calmly	manner	sarsa				
+together	manner	talta				
+by mistake	manner	kalta				
+probably	manner	kalsa				
+certainly	manner	sarya				
+now	setting	nanki ux				
+today	setting	ul kani ux				
+tonight	setting	ul rati ux				
+tomorrow	setting	sari kani ux				
+yesterday	setting	malki kani ux				
+at night	setting	rati ux				
+by day	setting	rawi kani ux				
+in the night	setting	rati ux				
+always	setting	al tampi ux				
+often	setting	panyi tampi ux				
+later	setting	sari ux				
+soon	setting	sari ux				
+before	setting	malki ux				
+earlier	setting	malki ux				
+once	setting	fanyi tampi ux			“Once” here means one time, not long ago.	one time
+here	setting	ul paxi ux			Said as “in this or that place”.	
+there	setting	ul paxi ux			Said as “in this or that place”.	
+outside	setting	kampi ux				
+inside	setting	taspi ux				
+nearby	setting	lahi ux				
+far away	setting	narni ux				
+at home	setting	narpontaspi ux				
+at work	setting	mahunpaxi ux				
+at school	setting	narunnarpi ux				
+in the morning	setting	kanonmali ux				
+in summer	setting	karmontampi ux				
+in the summer	setting	karmontampi ux				
+in winter	setting	ralpontampi ux				
+in the winter	setting	ralpontampi ux				
+this morning	setting	ul kanonmali ux				
+in	place	taspa				
+inside	place	taspa				
+on	place	farka				
+above	place	farka				
+over	place	farka				
+under	place	rara				
+below	place	rara				
+beneath	place	rara				
+near	place	laha				
+by	place	laha				
+beside	place	laha				
+outside	place	kampa				

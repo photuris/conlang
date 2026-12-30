@@ -1,0 +1,231 @@
+place	root	meaning	score	low	high	world	lists	use	building	listed	missed	standin	literal	loses
+1	paxa	place	85	1	19	38	7	48	17	4	3	rarkonmana	staying of thing	vague
+2	faska	water	84	1	14	40	153	15	12	11	2	narsunraya	flow for drinking	includes other drinks
+3	fanta	wind, air	83	2	17	40	104	17	11	2	2	nartonraya	flow of sky	includes rain
+4	fasta	cloth, clothing	80	6	15	39	25	28	12	5	1	raxanlanya	joined threads	a net fits
+5	tampa	time	79	2	20	38	3	56	22	2	1	malkansara	the before and the after	a life story fits
+6	narpa	house	78	1	24	38	93	67	29	12	0	fawunpaxa	a place for living	a nest fits
+7	takwa	event	77	3	54			14	6	0	3	tamponkasta	change of time	includes passing time
+8	narya	person	77	2	30	35	113	82	24	8	0	kankinmanya	thinking animal	excludes some people
+9	taha	cause to be	77	4	31			42	5	1	1	kayunmanta	make for existence	includes fabrication
+10	rakwa	flower	77	5	31	38	98	14	7	1	2	lanonlarminfalya	rose-like leaf of tree	many are not rose colored
+11	rafa	friend	76	7	48	34	24	21	6	5	3	lawinnarya	person like love	includes lovers
+12	lana	tree	76	3	34	37	159	29	20	1	0	mawinfalyenrarka	big thing with leaves	includes bushes
+13	lata	small	76	4	32	37	138	62	11	1	0	mawontarsa	opposite of big	
+14	tana	earth, ground	75	5	38	39	118	28	16	3	0	pahontarsa	opposite of the sea	soil and planet lost
+15	salsa	go	75	6	36	37	56	108	16	3	0	manontarsa	opposite of staying	includes leaving
+16	masa	say	73	7	38	37	101	51	8	5	0	lalsenfarpa	words out of the mouth	singing fits too
+17	lanka	long	73	5	60	34	127	15	3	1	3	latintampa	little in time	duration not spatial extent
+18	kana	day	73	8	42	37	82	31	13	0	0	sakwontampa	time of sun	also a year
+19	parna	child	73	9	45	35	63	74	11	11	0	fampennarya	a person out of a parent	grown offspring fit
+20	maha	work	73	15	50	33	18	24	6	3	2	kartonmanta	doing of duty	includes obligations outside work
+21	falya	leaf, the hue between yellow and green	72	6	77			11	5	2	3	lanonsana	part of tree	includes bark
+22	tarma	fear	72	10	67	25	60	20	6	4	3	narnunnaha	a want to be far	disgust fits; the tremble lost
+23	mana	stay	72	16	44	35	13	49	5	1	1	salsontarsa	opposite of going	includes stopping
+24	ranka	hand	72	10	60	40	147	18	9	3	0	palkonpalmunsana	part of the body for holding	a whole arm fits
+25	manya	animal	72	11	52	34	64	36	18	2	0	fawinsalsinrarka	living moving thing	includes people
+26	marka	bird	72	13	62	39	158	21	7	6	0	nartunsalsinmanya	animal moving for sky	includes bats
+27	sakwa	sun	71	14	47	35	160	31	7	0	0	kanonnartenmata	fire of sky of day	not literally fire
+28	karya	book, text	71	15	43	38	15	28	4	10	1	farponfasta	cloth of words	includes signs
+29	kafa	head	71	16	65	39	154	18	8	2	0	palkonfarkansana	upper part of body	also shoulders
+30	mansa	measure, amount	71	3	74	26	4	19	15	1	3	lasponraspa	answer of counting	counts only
+31	ranya	mountain	71	9	64	41	128	10	3	0	2	napanrama	a stone that rises	a cliff face fits
+32	mawa	big	70	12	66	39	143	62	3	0	0	latontarsa	opposite of small	
+33	nanta	male	70	7	75	32	9	50	2	4	3	parnunfampa	parent for child	includes all parents
+34	fasa	year	70	8	62	39	79	8	5	0	2	sakwunfarnontampa	time for sun's return	also day
+35	fara	come	69	21	53	34	134	46	6	2	0	lahunsalsa	going for near	direction depends on speaker
+36	faha	female	69	8	78	31	3	46	3	4	3	parnunfampa	parent for child	includes all parents
+37	kata	can, be able	68	9	82		7	45	3	1	3	lansunfansa	good for trying	feasibility differs
+38	fanya	one	67	16	87	39	148	10	12	0	0	rarsontarsa	opposite of two	no unique opposite
+39	mata	fire	67	24	95	40	156	12	7	3	0	karmanrawa	hot and bright	includes the sun
+40	parta	see	66	25	74	35	136	47	3	4	0	salmonkata	eye's ability	includes visual capacity
+41	paska	fish	66	19	96	40	154	10	8	1	0	faskunsalsinmanya	animal moving for water	includes whales
+42	narna	far	66	27	67	36	88	23	6	0	0	lahontarsa	opposite of near	
+43	mafa	rain	66	28	80	38	91	25	4	4	0	nartenfaska	water from sky	includes snow
+44	taya	hear	65	29	68	34	120	17	8	1	0	fantenfarpunkalka	taking words out of the air	a radio voice fits
+45	laha	near	65	30	64	32	84	27	7	1	0	narnontarsa	opposite of far	
+46	lala	song	65	24	90	31	12	13	5	7	3	kapinmasa	joy-like saying	many are sad
+47	talta	group	65	4	88		0	35	20	5	1	panyanraxa	many joined	joining not needed for a crowd
+48	tarsa	opposite	65	5	85		0	25	12	8	2	mapanpastanmapa	the other edge	any far rim fits; the flip lost
+49	palka	body	64	33	77	38	32	15	9	2	0	naryonsana	part of person	includes intangible parts
+50	taspa	inside	64	31	100	26	23	32	20	1	0	kampontarsa	opposite of outside	
+51	rasta	road, path	64	35	85	38	68	16	6	5	0	salsunpaxa	place for going	includes open ground
+52	sanya	know	64	13	97	33	63	15	1	0	3	famonmana	staying of understanding	understanding differs
+53	fansa	good	64	31	93	37	137	34	2	0	0	karontarsa	opposite of bad	
+54	lanya	thread, line	63	37	96	37	23	14	13	1	0	lankinlatanrarka	long small thing	includes sticks
+55	larma	rose, the hue between purple and red	63	21	115			9	2	2	3	rakwonlara	picture of flower	flowers vary in color
+56	maxa	boat	63	38	77	34	25	19	8	6	0	faskunsalsunransa	container for moving on water	includes floating tubs
+57	panta	door	63	39	75	35	41	21	6	3	0	narponlalsa	the mouth of the house	windows and gates fit
+58	sara	after, future	62	26	110	27	10	70	11	0	0	malkontarsa	opposite of before	
+59	tara	need	62	12	106	19	2	21	5	4	3	nahonmawa	big wanting	need differs from desire
+60	lapa	end	62	42	85	33	16	25	7	0	0	malontarsa	opposite of begin	
+61	pakwa	sleep	62	44	92	30	127	30	4	3	0	ratonmana	staying at night	includes being awake
+62	rama	stone	61	41	101	37	143	11	6	4	0	ralmantanonsana	hard part of earth	includes metal
+63	fawa	live	61	46	95	28	64	31	6	2	0	marontarsa	opposite of dying	life and death differ in aspect
+64	rawa	bright, light	61	46	98	31	14	32	7	3	0	tarkontarsa	opposite of dark	
+65	falta	lack, absence	61	20	109		2	14	10	3	2	lastansana	a lost part	says it was once there; never-filled gaps lost
+66	rarsa	two	61	46	117	39	148	16	2	1	0	fanyanfanya	one and one	
+67	ransa	vessel, container	61	32	141			13	12	5	0	taspanpalma	a holding with an inside	fists and rooms fit
+68	farka	above	60	51	116	28	30	19	11	1	0	rarontarsa	opposite of below	
+69	tala	heart, feeling centre	60	13	122	39	144	3	2	5	2	palkonfaskunkanyunmaka	a machine for carrying the body's water	the feeling-seat lost
+70	ralpa	cold	60	52	88	32	122	15	6	1	0	karmontarsa	opposite of hot	
+71	sana	part	60	35	125	29	2	30	19	3	0	palyonlata	small of whole	parts need not be small
+72	talya	worthy, deserve	59	22	130			6	2	2	3	fansunralya	having for good	vague
+73	saya	seed	59	49	107	34	111	10	7	1	0	karsunlatansana	small part for growing	includes buds
+74	rarka	thing	59	56	89	33	15	16	2	0	1	kayensana	a part out of what exists	nearly everything fits
+75	mapa	edge, border	59	56	119	37	6	15	9	3	0	paxonlapa	end of place	includes a destination
+76	kalka	take	59	57	100	33	28	23	4	2	0	farmontarsa	opposite of giving	
+77	karta	duty	59	11	132			4	3	1	3	falanmanta	doing and law	includes voluntary compliance
+78	malka	before, past	58	40	145	25	10	188	6	1	0	sarontarsa	opposite of after	
+79	taska	help	58	39	120	28	15	6	4	2	3	katuntaha	cause for ability	includes training
+80	taka	tool	58	30	128	21	3	14	10	3	1	mahunsata	use for work	too abstract
+81	karsa	grow	58	61	123	29	24	16	8	0	0	mawunfaya	becoming toward big	includes inflation
+82	fanka	eat	58	44	121	35	147	25	1	0	0	kasunkalka	take for food	includes shopping
+83	kawa	river	57	62	112	37	85	10	5	1	0	tanonsalsinfaska	water moving on earth	includes streams
+84	lawa	love	57	45	119	29	21	25	1	1	1	talonpalma	the holding of the heart	a grief it also holds
+85	kaxa	story	57	39	114		3	12	6	2	2	takwonmasa	saying of event	includes reports
+86	salta	sweet	57	28	125	32	40	3	3	0	3	kasunkapa	joy for food	other pleasant tastes
+87	kanka	think	57	65	141	23	52	33	4	2	0	kafonmaha	work of head	includes other mental activity
+88	panya	many	56	48	123	36	114	24	1	1	0	latontarsanmansa	opposite of small amount	includes large amounts
+89	ralya	belong, have	56	23	146	27	8	44	0	0	3	naryontaspankaya	person and existence of inside	possession differs
+90	kapa	joy	56	43	144	23	7	38	7	4	0	marnontarsa	opposite of grief	includes relief
+91	manta	make	56	69	122	35	13	23	3	2	0	kayuntaha	causing to exist	giving birth fits
+92	fala	law, rule	56	45	120	28	2	13	6	3	1	taltonkarta	duty of group	includes informal duties
+93	kasa	food	56	52	138	21	16	21	10	10	0	fankunrarka	thing for eating	includes medicine
+94	naspa	money	56	71	112	39	15	11	5	2	0	salkuntaka	a tool for trade	a shop fits
+95	nalta	play	55	73	111	29	62	18	4	0	0	kapunmanta	doing for joy	includes hobbies
+96	nata	reason	54	42	133	24	1	11	3	1	3	takwenmala	the beginning of the event	first minutes fit; proof lost
+97	mala	begin	54	53	146	26	3	22	9	1	0	lapontarsa	opposite of end	
+98	maka	machine	54	49	136	28	0	5	6	9	3	mahunrarka	thing for work	includes tools
+99	faxa	wonder	54	44	137	21	3	14	2	2	3	pastonpartenkanka	thought from seeing difference	includes noticing
+100	nanka	now	54	79	142	33	23	22	2	0	0	ul tampa	this time	may be a longer period
+101	nama	surpass, be more than	54	41	159		1	43	1	0	2	farkannapa	rising above	a balloon rises; the comparison lost
+102	falsa	full	54	70	133	32	95	7	6	0	0	tapontarsa	opposite of empty	
+103	pafa	fall	53	81	115	30	75	15	3	0	0	rarunsalsa	going toward below	includes descent
+104	kanya	carry	53	83	120	35	23	13	3	2	0	palmansalsa	hold and go	includes walking while holding
+105	pampa	five	53	84	140	38	94	9	2	0	0	tawanfanya	four and one	
+106	salpa	hide	52	60	147	33	18	5	1	0	3	partonfalta	absence of seeing	includes darkness
+107	rara	below	52	86	131	27	32	15	5	0	0	farkontarsa	opposite of above	
+108	kaya	exist	52	19	150			15	0	0	2	faltontarsa	opposite of absence	presence differs
+109	marpa	sick, ill	52	41	148	30	25	12	0	5	3	palkonfalta	absence of body	weak picture
+110	karma	hot	52	87	130	31	72	16	2	2	0	ralpontarsa	opposite of cold	
+111	maya	middle	50	88	152	33	8	10	6	1	0	mapontaspa	inside of edge	broad
+112	sasta	wait	50	53	147		22	16	0	0	1	sarunmana	staying for later	includes patience
+113	talsa	sea-hue, the hue between green and blue	50	48	180			4	1	2	3	pahonlara	picture of ocean	water varies in color
+114	sata	use	49	84	154		5	18	1	0	1	takonmaha	work of tool	tools only
+115	makwa	eight	49	91	142	37	52	8	2	0	0	saspanfanya	seven and one	
+116	kampa	outside	49	92	163	23	18	13	6	1	0	taspontarsa	opposite of inside	
+117	farma	give	49	90	154	34	130	11	1	2	0	kalkontarsa	opposite of taking	
+118	lama	old	49	91	150	36	71	12	1	0	0	nayontarsa	opposite of new	
+119	laka	metal	48	65	160		5	3	3	1	3	ralmanrawa	hard and bright	includes glass
+120	paya	name	47	100	181	38	137	6	1	0	0	naryunfarpa	word for person	people only
+121	lalsa	mouth	47	94	187	39	151	5	1	2	0	fankunpanta	door for eating	also other openings
+122	kalma	three	47	102	182	39	110	6	1	0	0	rarsanfanya	two and one	
+123	narsa	drink	47	103	161	34	128	9	1	4	0	faskunkalka	take for water	includes collecting
+124	rata	night	47	96	188	39	138	5	1	0	0	sakwontarkantampa	dark time of sun	odd astronomical picture
+125	safa	fight	47	79	147	24	59	3	3	1	1	nansanmanta	doing and anger	anger not required
+126	naya	new	46	107	165	34	128	8	1	0	0	lamontarsa	opposite of old	
+127	para	ember, the hue between red and yellow	46	51	176			9	0	2	2	matinrawa	a light like fire	a lamp glow fits
+128	raya	flow	46	108	176	26	51	7	5	0	0	faskinsalsa	going like water	includes swimming
+129	larpa	pretend	46	84	171		1	4	3	1	3	marsontarsanmasa	saying and opposite of true	words only
+130	raxa	join	46	98	177	24	4	20	3	1	0	kamontarsa	opposite of divide	
+131	napa	rise	46	110	163	29	6	14	3	0	0	farkunsalsa	going toward above	includes climbing
+132	narta	sky	45	111	171	35	93	7	1	5	0	tanonfarkonpaxa	place of above of earth	includes space
+133	maska	pattern	45	91	184		1	3	3	3	3	pansonfafa	way of repetition	patterns need not repeat
+134	salya	strong	44	113	169	30	13	13	2	1	0	safunkata	ability for fighting	physical only
+135	lasta	lose	44	82	188	21	6	12	0	0	3	ralyontarsa	opposite of having	includes giving
+136	nara	learn	44	114	180	25	19	8	4	5	0	sanyunmanta	doing for knowledge	includes research
+137	saspa	seven	43	99	185	38	51	3	2	0	0	saxanfanya	six and one	
+138	tansa	dance	43	86	166	28	32	6	0	0	2	lalunsalsa	going for the song	marching fits
+139	sapa	self, identity	43	89	171		5	13	0	0	2	taxannarya	same and person	identity is broader
+140	farpa	word	43	117	178	34	14	5	3	1	0	nalsonsana	part of language	includes grammar
+141	raka	break	43	113	190	22	9	4	1	1	3	palyontaha	cause of whole	wrong direction
+142	raska	heavy	43	93	176	33	93	2	0	1	2	pafunsalya	strength for falling	vague
+143	sanka	bed	43	118	172	35	30	7	1	1	0	pakwunpaxa	place for sleeping	includes floor
+144	naha	want	43	98	200	31	19	23	0	0	0	latantara	a small need	salt fits; wish against need lost
+145	laspa	count	42	108	159	28	61	3	1	1	1	panyonmansa	measure of many	includes estimates
+146	pala	moon	42	97	206	38	152	2	1	1	0	ratonrawinrarka	bright thing of night	includes stars
+147	tanta	fast	42	106	203	31	15	23	0	0	0	lasontarsa	opposite of slow	
+148	nala	dusk, the hue between blue and purple	42	75	202			2	1	2	2	ratonmalonlara	picture of start of night	varies by conditions
+149	tanya	ask	42	123	170	30	19	7	2	1	0	raspuntara	need for answer	need differs from asking
+150	fampa	parent	40	109	206	10	2	19	0	6	1	parnunmantunnarya	a person for making a child	birth-parents only
+151	tawa	four	40	112	207	38	99	2	1	1	0	rarsanrarsa	two and two	
+152	malma	world	40	114	204	26	4	2	1	1	3	al paxa	every place	omits things and time
+153	marya	sharp	40	116	189	30	66	2	0	0	2	ralsunkata	ability for cutting	also scissors
+154	parma	example	40	76	212			1	1	2	2	laxensana	a part out of the kind	any member fits
+155	paha	sea	39	131	186	32	59	3	2	1	0	mawinfaskontalta	big group of water	includes lakes
+156	lara	picture	39	133	186		4	3	2	2	1	partenfarsa	a copy out of seeing	a retelling fits
+157	fana	close	39	134	188	28	13	7	2	0	0	paryontarsa	opposite of open	
+158	mara	die	39	124	208	35	127	2	1	0	0	fawontarsa	opposite of living	death and life differ in aspect
+159	nana	beautiful	39	126	182	28	12	7	0	1	1	kapunparta	seeing for joy	includes enjoyable sights
+160	fafa	way, manner	38	127	207	29	0	5	0	1	3	mantonmaska	pattern of doing	includes habits
+161	sawa	touch	38	129	196	29	14	4	0	0	2	rankonparta	seeing of hand	visual rather than tactile
+162	taxa	same	38	135	209	17	13	16	1	0	0	pastontarsa	opposite of different	
+163	marna	grief	38	126	197	22	1	5	1	5	2	salmenfaskentala	a heart from water out of the eye	joy's tears fit
+164	sala	clear	38	125	211	21	1	3	1	0	3	partunkata	ability for seeing	also visibility
+165	saxa	six	38	127	209	38	52	2	1	0	0	pampanfanya	five and one	
+166	pasta	different	38	130	214		13	18	0	0	0	taxontarsa	opposite of same	
+167	nalya	zero	37	136	210	27	1	6	4	0	0	fanyonfalta	absence of one	includes fractions
+168	nanya	search	37	143	183	31	22	6	1	0	0	layunlansa	try for finding	
+169	malya	free, at liberty	37	138	206		3	7	3	0	0	kartonfalta	absence of duty	liberty can coexist with duty
+170	larta	nine	37	140	210	37	49	2	1	0	0	makwanfanya	eight and one	
+171	pana	bread	37	149	189	33	16	5	1	1	0	sayanmatankasa	a food of seed and fire	cake and porridge fit
+172	lampa	goal	37	144	203			5	2	0	0	nahunlapa	an end that is wanted	any wished ending fits
+173	tarka	dark	36	151	197	27	25	4	2	0	0	rawontarsa	opposite of bright	
+174	palma	hold	36	142	193	31	44	9	0	1	0	rankanmana	stay and hand	vague
+175	pansa	again, repeat	36	143	195	32	7	4	0	0	1	taxanmanta	same and doing	repetition not explicit
+176	kara	bad	36	144	201	32	88	6	0	0	0	fansontarsa	opposite of good	
+177	sarma	continue	35	131	212		0	13	0	0	1	mananmanta	stay and do	ongoing action only
+178	raspa	answer	35	154	201	22	14	10	1	3	0	farnonfarpa	words of returning	an echo fits
+179	salka	trade	35	143	204	23	3	8	2	4	0	farmankalka	give and take	includes noncommercial exchange
+180	lakwa	send	35	151	201	24	14	5	0	1	1	salsuntaha	causing to go	an eviction fits; the parcel lost
+181	palya	whole	35	156	207		7	5	2	0	0	sanonfalta	absence of parts	backwards picture
+182	tasa	problem	34	137	220		0	1	1	0	3	fansontarsantakwa	event opposite to good	includes disasters
+183	nafa	clean	34	158	213	27	13	2	0	1	2	faskenfansa	good from water	includes refreshment
+184	kalya	star	33	148	224	37	158	0	0	0	0	ratonlatanrawa	small brightness of night	includes lamps
+185	narma	soft	33	158	202	32	25	6	0	0	0	ralmontarsa	opposite of hard	
+186	salma	eye	33	150	225	36	164	0	0	0	0	palkonpartunsana	part of the body for seeing	
+187	panka	shame	33	165	214	27	8	2	0	1	2	salpunnaha	a want for hiding	shyness fits
+188	fama	understand	32	162	212	22	7	5	2	2	0	sansonsanya	knowing of meaning	includes memorizing
+189	marsa	true	32	163	210	31	13	8	0	2	0	kayonmasa	saying of what exists	also truthful claims only
+190	laya	find	32	164	204	31	15	7	0	0	0	nanyunlapa	end for searching	may end unsuccessfully
+191	lansa	try	32	164	208	23	5	5	0	0	1	lampunmaha	work for a goal	any job fits; the gamble lost
+192	nalsa	language	32	165	203	32	16	6	0	2	0	masunfafa	way for saying	includes gesture
+193	laxa	kind, type	32	153	216		1	1	1	0	2	taxantalta	a group of sames	a clone set fits
+194	tapa	empty	31	168	212	33	19	1	1	0	0	falsontarsa	opposite of full	
+195	kalta	mistake	30	159	219	19	1	10	1	8	0	karanmanta	a making that is bad	sabotage fits; the accident lost
+196	masta	remember	30	176	223	16	11	2	0	0	2	malkonsanya	knowledge of before	includes history
+197	fata	promise	30	155	219	13	1	6	2	3	0	sarunmasa	saying for future	includes prediction
+198	lasa	slow	30	174	208	30	15	6	0	0	0	tantontarsa	opposite of fast	
+199	rarma	sibling	30	162	227	11	3	16	0	4	0	fampontaxanparna	child with same parent	includes oneself
+200	raha	peace	30	169	220	21	2	5	2	2	0	safonfalta	absence of fighting	includes hostile ceasefire
+201	ralsa	cut	30	178	218	33	68	2	0	1	0	maryentaha	cause by sharpness	includes piercing
+202	lalta	dignity	30	181	211			4	1	0	0	sapantalya	a self that is worthy	vanity claims it too
+203	kasta	change	29	175	222	25	1	4	2	1	0	pastunfaya	become toward different	
+204	parya	open	29	185	211	28	25	5	0	0	0	fanontarsa	opposite of closing	
+205	sansa	meaning	29	160	226		0	4	3	1	0	farpontaspa	the inside of words	moods between lines fit
+206	farya	believe, trust	29	187	217	30	4	7	0	2	0	saryinkanka	thinking like certainty	omits interpersonal trust
+207	nansa	anger	28	188	217	28	2	2	0	2	1	safunnaha	wanting to fight	anger need not prompt fighting
+208	faya	become	28	189	219	25	4	2	0	0	1	pastanmala	beginning to be different	the arrival unsaid
+209	ranta	longing	28	170	221		0	1	1	1	1	narnontara	need of far	vague
+210	nasta	left, the left side	27	181	226	33	67	0	0	0	0	rartontarsa	opposite of right side	
+211	farsa	copy	27	164	228			0	0	2	1	taxunmanta	make for sameness	includes standardization
+212	sarka	pain, hurt	27	192	214	32	8	4	0	0	0	palkenmarna	grief from body	also emotional grief
+213	ralma	hard	27	187	221	33	31	1	0	0	0	narmontarsa	opposite of soft	
+214	kansa	itch	27	184	226	21	4	0	0	0	2	latanralsunnaha	a want for a little cut	scratch wishes of any kind fit
+215	tama	hope	27	184	221	18	1	6	1	2	0	sarunkapunkanka	thought for joy in future	includes expectations
+216	sarsa	calm	26	194	225			6	0	0	0	nansonfalta	absence of anger	also indifference
+217	rarta	right, the right side	26	186	227	31	69	0	0	0	0	nastontarsa	opposite of left side	
+218	farna	return	25	203	216	26	15	4	0	5	0	pansinsalsa	going again	does not specify destination
+219	kama	divide	24	199	223	27	7	1	1	0	0	raxontarsa	opposite of join	
+220	larya	moment	23	195	227		0	4	1	0	0	latantampa	a small time	any short span fits
+221	rarna	forget	23	210	218	21	22	3	0	0	0	mastonfalta	absence of remembering	includes never learning
+222	parpa	test, check	22	197	229		0	1	0	4	1	kaltunnanya	a search for mistakes	nit-picking fits; ratings lost
+223	rana	choose	22	206	230	29	16	2	0	0				
+224	kalsa	likely	20	217	226			3	0	0	0	saryanlaha	near certain	nearly sure fits; the odds lost
+225	pawa	build	20	215	222	27	7	2	0	0	0	narponmanta	making of house	houses only
+226	mampa	dream	18	220	228	20	21	0	0	1	0	pakwenlara	picture from sleep	includes nonvisual experience
+227	sama	gift	18	222	225		5	1	0	4	0	lawenfarma	giving from love	includes other acts
+228	sarya	certain, sure	15	220	229	22	0	2	0	1	0	santonfalta	absence of doubt	includes indifference
+229	kaska	almost	14	223	229		1	1	0	0	0	lapunlaha	near to the end	nearly done only; nearly true lost
+230	santa	doubt	12	229	230	18	0	0	0	0	0	faryontarsa	opposite of belief	includes disbelief

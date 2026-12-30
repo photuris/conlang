@@ -205,3 +205,71 @@ The prompts, keys and replies are in [female-male](female-male/).
 Yes, if the third slot is a cluster other than `nt`, `nk` or `ns`. This one is a proof and not a test on readers: `longer_roots.py` searches every pair of readings of the same letters. It covers word shapes only, not names, mishearing or rude words.
 
 Run `uv run python experiments/longer_roots.py`.
+
+## 13. How much evidence is there for each root?
+
+**Method.** Four kinds of evidence, fixed in [the rulings](../council/27-rulings.md) before we looked: outside word lists, use in translation, new words built on the root, and how hard the root is to replace. [Which roots earn their place](../docs/roots.md) explains each and shows the result.
+
+**Stand-ins.** GPT 6.1 Terra and Kimi K3 each wrote the best compound or phrase for all 230 roots without using the root. GPT 6 Luna, Claude Haiku 5.5 and Gemini 4 Hydrogen read only its literal English and guessed the word. Exact matches counted at once. GLM 5.3 and Terra judged the other 477 pairs, and both had to say yes. They agreed on 452.
+
+| | Right guesses |
+| --- | --- |
+| Terra's stand-ins | 432 of 690 |
+| Kimi's stand-ins | 386 of 690 |
+| 30 published compounds, mixed in | 48 of 90 |
+
+Our own published compounds did no better than the stand-ins. The newcomers did not know that a lexicon existed, and most compounds need one.
+
+**Cautions.**
+
+- 25 stand-ins had English that promised more than the Nulsa says, so we struck them out. They are in [void.tsv](root-worth/void.tsv). Astra found the first one after the results were in.
+- Terra judged some guesses about its own stand-ins, without knowing which.
+- Use and building come from the same two translators. They are two measures and not two witnesses.
+- The map from our roots to the published meanings is one member's judgment. It is in [concepts.tsv](root-worth/concepts.tsv).
+- The outside score barely changes if each language family counts once: the correlation is 0.98.
+
+**Gaps.** For the 60 strongest gaps, GPT 6.2 Sol and Claude Sonnet 5.6 each wrote a compound or phrase. For 56, at least two of three newcomers got one of the attempts. Then 55 words went into Nulsa sentences, with four readers who had the lexicon as it was before. 52 passed. One reader, Luna, misread most of the roots and got 7 of 55. [sentence-marks.tsv](root-worth/sentence-marks.tsv) holds the marks, which Opus gave by hand.
+
+Run `uv run python experiments/root_worth.py score` and `uv run python experiments/root_worth.py gaps`.
+
+## 14. What can't Nulsa say?
+
+**Method.** 218 sentences that conlangers use to test grammar, 182 everyday sentences drawn at random from those that Tatoeba's volunteers have translated into the most languages, and 20 sentences in pairs that differ in one respect. GPT 6.2 Sol and Claude Sonnet 5.6 each translated all 420 and could use the lexicon and the checker. Kimi K3 read Sol's Nulsa and Gemini 4 Hydrogen read Sonnet's, and neither saw the English. GLM 5.3 and DeepSeek V4 Pro compared the two English sentences, not knowing whose they were.
+
+The stricter judge decides. A workaround that a reader happened to understand is counted apart.
+
+| Set | Translator | Arrives | Only tense, number or "the" lost | Loses a detail | Wrong | Lucky workaround | Not tried |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Everyday, 182 | Sol | 88 | 7 | 29 | 17 | 40 | 1 |
+| | Sonnet | 116 | 4 | 27 | 8 | 17 | 10 |
+| Structure, 218 | Sol | 44 | 22 | 110 | 17 | 24 | 1 |
+| | Sonnet | 62 | 32 | 84 | 7 | 18 | 15 |
+| Pairs, 20 | Sol | 12 | 2 | 4 | 1 | 1 | 0 |
+| | Sonnet | 18 | 2 | 0 | 0 | 0 | 0 |
+
+At least one of the two translations arrives for 127 everyday sentences, 105 structure sentences and all 20 sentences of the ten pairs. 168 fail this test: 115 lose something with both translators, and 53 more got through only as lucky workarounds.
+
+**The judges.** We hid 20 wrong pairs among the 813. Each judge let two of them pass. They gave the same verdict on 531 real pairs and agreed on pass or fail for 620. DeepSeek was the milder one, so "the stricter judge decides" mostly means GLM.
+
+**After the new words.** We added 54 compounds and tried 100 everyday sentences that nobody had used, with the same translators, readers and judges.
+
+| Translator | Arrives | Only tense, number or "the" lost | Loses a detail | Wrong | Lucky workaround | Not tried |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sol | 59 | 5 | 8 | 10 | 17 | 1 |
+| Sonnet | 66 | 4 | 13 | 4 | 13 | 0 |
+
+At least one arrives for 75 of 100, against 127 of 182 before. The difference could be chance. Each judge let one of the 20 planted errors pass, and they agreed on pass or fail for 188 of 199.
+
+**A repair round that failed.** We had agreed to let a third translator retry the 115 sentences that lost something with both. GPT 6.1 Terra marked 98 of them impossible, among them "I laughed" and "Sit here by yourself", without trying a phrase. That tells us about Terra and not about Nulsa, so we took it no further. Its file is [repair-terra.tsv](completeness/repair-terra.tsv).
+
+**Cautions.** The structure sentences come from old schoolbooks, full of kittens, ribbons and hemlocks. A percentage says as much about them as about Nulsa.
+
+Run `uv run python experiments/completeness.py score`.
+
+## 15. Does the translator tell the truth?
+
+There are no subjects here, only checks. [The test](../site/test/translate.test.mjs) builds 4,000 English sentences from its word list. The translator accepts 2,887. Every result has to pass the checker, and a separate reader turns it back into English without seeing the original. 1,664 of those readings can go through the translator again, and all of them read the same the second time. Readings with "the" or a possessive are left out, because Nulsa can't carry "the".
+
+That does not prove that a translation is right. Two council members tried to break it four times, and each time found false translations that had passed everything above. Most came from *he* and *she*. The first time we fixed the cases. The second time we wrote [a check](../site/src/js/references.mjs) that works out whom each `h-` means. After the third we added [a test](../site/test/lost.test.mjs) that takes out one word at a time: if the Nulsa stays the same, that word was being lost in silence. It makes over 3,000 comparisons and finds none. The fourth time the English word itself had two meanings, as in "is this book free?", and the reading repeated it. The reader now prints a word with only one. All of the council's sentences are in the tests too.
+
+Of the 100 fresh sentences it translates 32. Of the first 182 everyday sentences it translates 73, but ten of those are stored phrases that we took from that same set.

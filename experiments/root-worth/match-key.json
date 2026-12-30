@@ -1,0 +1,1910 @@
+{
+"m001": [
+"earth, ground",
+"basement"
+],
+"m002": [
+"clear",
+"sight"
+],
+"m003": [
+"female",
+"guardian"
+],
+"m004": [
+"example",
+"lesson"
+],
+"m005": [
+"prompt, command",
+"code"
+],
+"m006": [
+"law, rule",
+"responsibility"
+],
+"m007": [
+"sharp",
+"slice"
+],
+"m008": [
+"choose",
+"acquisition"
+],
+"m009": [
+"surpass, be more than",
+"climb"
+],
+"m010": [
+"true",
+"fact"
+],
+"m011": [
+"confident-sounding answer",
+"yes"
+],
+"m012": [
+"longing",
+"closeness"
+],
+"m013": [
+"machine",
+"prosthesis"
+],
+"m014": [
+"sea-hue, the hue between green and blue",
+"lighthouse"
+],
+"m015": [
+"place",
+"object"
+],
+"m016": [
+"year",
+"morning"
+],
+"m017": [
+"water",
+"stream"
+],
+"m018": [
+"now",
+"present"
+],
+"m019": [
+"shame",
+"regret"
+],
+"m020": [
+"reason",
+"cause"
+],
+"m021": [
+"anger",
+"passion"
+],
+"m022": [
+"stay",
+"stop"
+],
+"m023": [
+"eye",
+"glasses"
+],
+"m024": [
+"remember",
+"memory"
+],
+"m025": [
+"try",
+"purpose"
+],
+"m026": [
+"become",
+"changing"
+],
+"m027": [
+"goal",
+"wish"
+],
+"m028": [
+"sharp",
+"skill"
+],
+"m029": [
+"measure, amount",
+"number"
+],
+"m030": [
+"longing",
+"travel"
+],
+"m031": [
+"itch",
+"scratch"
+],
+"m032": [
+"go",
+"move"
+],
+"m033": [
+"test, check",
+"debugging"
+],
+"m034": [
+"fight",
+"harming"
+],
+"m035": [
+"join",
+"integration"
+],
+"m036": [
+"long",
+"start"
+],
+"m037": [
+"parent",
+"mother"
+],
+"m038": [
+"see",
+"vision"
+],
+"m039": [
+"dusk, the hue between blue and purple",
+"moon"
+],
+"m040": [
+"worthy, deserve",
+"retirement"
+],
+"m041": [
+"bread",
+"roast"
+],
+"m042": [
+"worthy, deserve",
+"blessing"
+],
+"m043": [
+"send",
+"receive"
+],
+"m044": [
+"itch",
+"cut"
+],
+"m045": [
+"likely",
+"fact"
+],
+"m046": [
+"law, rule",
+"mission"
+],
+"m047": [
+"give",
+"get"
+],
+"m048": [
+"try",
+"aim"
+],
+"m049": [
+"animal",
+"active"
+],
+"m050": [
+"fear",
+"escape"
+],
+"m051": [
+"notes, learned weights/record",
+"textbook"
+],
+"m052": [
+"name",
+"singular"
+],
+"m053": [
+"clean",
+"hatch"
+],
+"m054": [
+"reason",
+"past"
+],
+"m055": [
+"two",
+"repeat"
+],
+"m056": [
+"food",
+"satiation"
+],
+"m057": [
+"build",
+"construction"
+],
+"m058": [
+"dusk, the hue between blue and purple",
+"sunset"
+],
+"m059": [
+"copy",
+"equal"
+],
+"m060": [
+"fear",
+"dread"
+],
+"m061": [
+"example",
+"species"
+],
+"m062": [
+"doubt",
+"doubtful"
+],
+"m063": [
+"play",
+"pleasing"
+],
+"m064": [
+"need",
+"desire"
+],
+"m065": [
+"time",
+"timeline"
+],
+"m066": [
+"fight",
+"harm"
+],
+"m067": [
+"cut",
+"knife"
+],
+"m068": [
+"name",
+"single"
+],
+"m069": [
+"pattern",
+"duplicate"
+],
+"m070": [
+"dance",
+"concert"
+],
+"m071": [
+"world",
+"everywhere"
+],
+"m072": [
+"grief",
+"tear"
+],
+"m073": [
+"hide",
+"blind"
+],
+"m074": [
+"door",
+"window"
+],
+"m075": [
+"promise",
+"obligation"
+],
+"m076": [
+"humanlike speech",
+"voice"
+],
+"m077": [
+"fight",
+"anger"
+],
+"m078": [
+"send",
+"bring"
+],
+"m079": [
+"eat",
+"food"
+],
+"m080": [
+"test, check",
+"seek"
+],
+"m081": [
+"time",
+"sequence"
+],
+"m082": [
+"touch",
+"grasp"
+],
+"m083": [
+"heart, feeling centre",
+"body"
+],
+"m084": [
+"believe, trust",
+"faith"
+],
+"m085": [
+"calm",
+"patience"
+],
+"m086": [
+"wonder",
+"question"
+],
+"m087": [
+"problem",
+"disaster"
+],
+"m088": [
+"use",
+"craft"
+],
+"m089": [
+"male",
+"sow"
+],
+"m090": [
+"pretend",
+"lying"
+],
+"m091": [
+"calm",
+"loyalty"
+],
+"m092": [
+"story",
+"report"
+],
+"m093": [
+"trade",
+"exchange"
+],
+"m094": [
+"love",
+"friend"
+],
+"m095": [
+"thing",
+"part"
+],
+"m096": [
+"thread, line",
+"garment"
+],
+"m097": [
+"food",
+"full"
+],
+"m098": [
+"nervous excitement",
+"thrill"
+],
+"m099": [
+"find",
+"discovery"
+],
+"m100": [
+"sick, ill",
+"spirit"
+],
+"m101": [
+"continue",
+"delay"
+],
+"m102": [
+"two",
+"again"
+],
+"m103": [
+"edge, border",
+"ending"
+],
+"m104": [
+"fight",
+"injury"
+],
+"m105": [
+"pattern",
+"copy"
+],
+"m106": [
+"hear",
+"smile"
+],
+"m107": [
+"song of consolation",
+"lament"
+],
+"m108": [
+"world",
+"universe"
+],
+"m109": [
+"thing",
+"piece"
+],
+"m110": [
+"long",
+"moment"
+],
+"m111": [
+"rainwater",
+"raindrop"
+],
+"m112": [
+"hear",
+"taste"
+],
+"m113": [
+"language",
+"poem"
+],
+"m114": [
+"belong, have",
+"fist"
+],
+"m115": [
+"doubt",
+"uncertain"
+],
+"m116": [
+"itch",
+"arm"
+],
+"m117": [
+"play",
+"delight"
+],
+"m118": [
+"place",
+"region"
+],
+"m119": [
+"likely",
+"probable"
+],
+"m120": [
+"wonder",
+"inquiry"
+],
+"m121": [
+"sweet",
+"feast"
+],
+"m122": [
+"heart, feeling centre",
+"home"
+],
+"m123": [
+"can, be able",
+"power"
+],
+"m124": [
+"law, rule",
+"task"
+],
+"m125": [
+"rose, the hue between purple and red",
+"firelight"
+],
+"m126": [
+"come",
+"approaching"
+],
+"m127": [
+"female",
+"mother"
+],
+"m128": [
+"search",
+"seek"
+],
+"m129": [
+"clean",
+"tea"
+],
+"m130": [
+"hear",
+"listening"
+],
+"m131": [
+"moment",
+"second"
+],
+"m132": [
+"tool",
+"glove"
+],
+"m133": [
+"river",
+"stream"
+],
+"m134": [
+"test, check",
+"investigate"
+],
+"m135": [
+"place",
+"continent"
+],
+"m136": [
+"break",
+"sum"
+],
+"m137": [
+"lack, absence",
+"missing"
+],
+"m138": [
+"forget",
+"forgetting"
+],
+"m139": [
+"year",
+"dawn"
+],
+"m140": [
+"lose",
+"lacking"
+],
+"m141": [
+"promise",
+"must"
+],
+"m142": [
+"kind, type",
+"rule"
+],
+"m143": [
+"rose, the hue between purple and red",
+"photo"
+],
+"m144": [
+"heavy",
+"gravity"
+],
+"m145": [
+"free, at liberty",
+"travel"
+],
+"m146": [
+"dance",
+"singing"
+],
+"m147": [
+"rose, the hue between purple and red",
+"flower"
+],
+"m148": [
+"help",
+"lift"
+],
+"m149": [
+"flower",
+"blossom"
+],
+"m150": [
+"touch",
+"gesture"
+],
+"m151": [
+"clean",
+"island"
+],
+"m152": [
+"belong, have",
+"soul"
+],
+"m153": [
+"calm",
+"loyal"
+],
+"m154": [
+"carry",
+"walking"
+],
+"m155": [
+"true",
+"visible"
+],
+"m156": [
+"joy of reunion",
+"reunion"
+],
+"m157": [
+"way, manner",
+"design"
+],
+"m158": [
+"make",
+"cause"
+],
+"m159": [
+"children's food",
+"milk"
+],
+"m160": [
+"clear",
+"visible"
+],
+"m161": [
+"again, repeat",
+"match"
+],
+"m162": [
+"test case",
+"sample"
+],
+"m163": [
+"cause to be",
+"create"
+],
+"m164": [
+"dusk, the hue between blue and purple",
+"moonlight"
+],
+"m165": [
+"wind, air",
+"branch"
+],
+"m166": [
+"ask",
+"curiosity"
+],
+"m167": [
+"wonder",
+"demand"
+],
+"m168": [
+"long",
+"unfinished"
+],
+"m169": [
+"joy of reunion",
+"welcome"
+],
+"m170": [
+"sharp",
+"knife"
+],
+"m171": [
+"song",
+"joke"
+],
+"m172": [
+"workplace",
+"workshop"
+],
+"m173": [
+"search",
+"curiosity"
+],
+"m174": [
+"almost",
+"arrival"
+],
+"m175": [
+"door",
+"doorway"
+],
+"m176": [
+"hide",
+"covering"
+],
+"m177": [
+"machine",
+"robot"
+],
+"m178": [
+"remember",
+"history"
+],
+"m179": [
+"join",
+"uniting"
+],
+"m180": [
+"part",
+"individual"
+],
+"m181": [
+"water",
+"river"
+],
+"m182": [
+"edge, border",
+"destination"
+],
+"m183": [
+"make",
+"creation"
+],
+"m184": [
+"drink",
+"cup"
+],
+"m185": [
+"water",
+"bank"
+],
+"m186": [
+"vessel, container",
+"heart"
+],
+"m187": [
+"wait",
+"anticipation"
+],
+"m188": [
+"problem",
+"tragedy"
+],
+"m189": [
+"continue",
+"persist"
+],
+"m190": [
+"hot",
+"warm"
+],
+"m191": [
+"send",
+"move"
+],
+"m192": [
+"worthy, deserve",
+"virtue"
+],
+"m193": [
+"want",
+"worry"
+],
+"m194": [
+"self, identity",
+"twin"
+],
+"m195": [
+"try",
+"project"
+],
+"m196": [
+"model, simulation",
+"nature"
+],
+"m197": [
+"touch",
+"contact"
+],
+"m198": [
+"nervous excitement",
+"excitement"
+],
+"m199": [
+"clean",
+"wash"
+],
+"m200": [
+"wait",
+"keep"
+],
+"m201": [
+"humanlike speech",
+"mimic"
+],
+"m202": [
+"exist",
+"one"
+],
+"m203": [
+"stone",
+"foothill"
+],
+"m204": [
+"opposite",
+"far"
+],
+"m205": [
+"time",
+"between"
+],
+"m206": [
+"hear",
+"face"
+],
+"m207": [
+"pretend",
+"lie"
+],
+"m208": [
+"hold",
+"rest"
+],
+"m209": [
+"measure, amount",
+"total"
+],
+"m210": [
+"flower",
+"bonsai"
+],
+"m211": [
+"lack, absence",
+"loss"
+],
+"m212": [
+"surpass, be more than",
+"small"
+],
+"m213": [
+"almost",
+"close"
+],
+"m214": [
+"lose",
+"lack"
+],
+"m215": [
+"problem",
+"demand"
+],
+"m216": [
+"picture",
+"photograph"
+],
+"m217": [
+"worthy, deserve",
+"break"
+],
+"m218": [
+"leaf, the hue between yellow and green",
+"branch"
+],
+"m219": [
+"test, check",
+"science"
+],
+"m220": [
+"glove",
+"towel"
+],
+"m221": [
+"group",
+"crowd"
+],
+"m222": [
+"cause to be",
+"creating"
+],
+"m223": [
+"want",
+"wish"
+],
+"m224": [
+"become",
+"change"
+],
+"m225": [
+"event",
+"hour"
+],
+"m226": [
+"model, simulation",
+"map"
+],
+"m227": [
+"leaf, the hue between yellow and green",
+"torch"
+],
+"m228": [
+"break",
+"unity"
+],
+"m229": [
+"animal",
+"alive"
+],
+"m230": [
+"divide",
+"separation"
+],
+"m231": [
+"worthy, deserve",
+"wealth"
+],
+"m232": [
+"likely",
+"truth"
+],
+"m233": [
+"say",
+"speech"
+],
+"m234": [
+"way, manner",
+"habit"
+],
+"m235": [
+"song",
+"speech"
+],
+"m236": [
+"sweet",
+"treat"
+],
+"m237": [
+"know",
+"thought"
+],
+"m238": [
+"two",
+"another"
+],
+"m239": [
+"stay",
+"coming"
+],
+"m240": [
+"beautiful",
+"tear"
+],
+"m241": [
+"house",
+"town"
+],
+"m242": [
+"heart, feeling centre",
+"animal"
+],
+"m243": [
+"hide",
+"cover"
+],
+"m244": [
+"choose",
+"gain"
+],
+"m245": [
+"left, the left side",
+"chest"
+],
+"m246": [
+"see",
+"looking"
+],
+"m247": [
+"friend",
+"partner"
+],
+"m248": [
+"hide",
+"blindness"
+],
+"m249": [
+"sick, ill",
+"ghost"
+],
+"m250": [
+"rise",
+"ascent"
+],
+"m251": [
+"roadside",
+"shoulder"
+],
+"m252": [
+"cloth, clothing",
+"skin"
+],
+"m253": [
+"right, the right side",
+"right side"
+],
+"m254": [
+"money",
+"currency"
+],
+"m255": [
+"play",
+"celebration"
+],
+"m256": [
+"language for machines",
+"code"
+],
+"m257": [
+"kind, type",
+"routine"
+],
+"m258": [
+"sea-hue, the hue between green and blue",
+"blue"
+],
+"m259": [
+"grow",
+"growth"
+],
+"m260": [
+"many",
+"much"
+],
+"m261": [
+"grief",
+"sorrow"
+],
+"m262": [
+"male",
+"parent"
+],
+"m263": [
+"ember, the hue between red and yellow",
+"orange"
+],
+"m264": [
+"mistake",
+"harm"
+],
+"m265": [
+"many",
+"excess"
+],
+"m266": [
+"sweet",
+"smile"
+],
+"m267": [
+"rise",
+"climbing"
+],
+"m268": [
+"clean",
+"fresh"
+],
+"m269": [
+"surpass, be more than",
+"rise"
+],
+"m270": [
+"know",
+"comprehension"
+],
+"m271": [
+"event",
+"change"
+],
+"m272": [
+"many",
+"infinity"
+],
+"m273": [
+"earth, ground",
+"downstairs"
+],
+"m274": [
+"help",
+"power"
+],
+"m275": [
+"open",
+"far"
+],
+"m276": [
+"break",
+"destroying"
+],
+"m277": [
+"anger",
+"aggression"
+],
+"m278": [
+"machine",
+"tool"
+],
+"m279": [
+"left, the left side",
+"left side"
+],
+"m280": [
+"dignity",
+"virtue"
+],
+"m281": [
+"dark",
+"dull"
+],
+"m282": [
+"heavy",
+"handle"
+],
+"m283": [
+"picture",
+"mirror"
+],
+"m284": [
+"cause to be",
+"birth"
+],
+"m285": [
+"cooking fire, stove",
+"cook"
+],
+"m286": [
+"stay",
+"come"
+],
+"m287": [
+"cooking fire, stove",
+"cooking"
+],
+"m288": [
+"cause to be",
+"develop"
+],
+"m289": [
+"again, repeat",
+"recurrence"
+],
+"m290": [
+"sleep",
+"night"
+],
+"m291": [
+"duty",
+"repayment"
+],
+"m292": [
+"wind, air",
+"rain"
+],
+"m293": [
+"female",
+"father"
+],
+"m294": [
+"vessel, container",
+"room"
+],
+"m295": [
+"sea-hue, the hue between green and blue",
+"painting"
+],
+"m296": [
+"go",
+"travel"
+],
+"m297": [
+"forget",
+"forgetfulness"
+],
+"m298": [
+"picture",
+"image"
+],
+"m299": [
+"place",
+"rest"
+],
+"m300": [
+"become",
+"remain"
+],
+"m301": [
+"problem",
+"challenge"
+],
+"m302": [
+"love",
+"courage"
+],
+"m303": [
+"again, repeat",
+"coincidence"
+],
+"m304": [
+"mistake",
+"evil"
+],
+"m305": [
+"example",
+"member"
+],
+"m306": [
+"answer",
+"reply"
+],
+"m307": [
+"clean",
+"health"
+],
+"m308": [
+"wonder",
+"insight"
+],
+"m309": [
+"sea-hue, the hue between green and blue",
+"seascape"
+],
+"m310": [
+"sea-hue, the hue between green and blue",
+"sea"
+],
+"m311": [
+"need",
+"responsibility"
+],
+"m312": [
+"believe, trust",
+"confidence"
+],
+"m313": [
+"can, be able",
+"chance"
+],
+"m314": [
+"certain, sure",
+"certainty"
+],
+"m315": [
+"eat",
+"spoon"
+],
+"m316": [
+"wonder",
+"comparison"
+],
+"m317": [
+"love",
+"happiness"
+],
+"m318": [
+"duty",
+"debt"
+],
+"m319": [
+"exist",
+"existence"
+],
+"m320": [
+"grief",
+"relief"
+],
+"m321": [
+"self, identity",
+"person"
+],
+"m322": [
+"beautiful",
+"view"
+],
+"m323": [
+"male",
+"care"
+],
+"m324": [
+"rainwater",
+"puddle"
+],
+"m325": [
+"goal",
+"will"
+],
+"m326": [
+"year",
+"weather"
+],
+"m327": [
+"beautiful",
+"beauty"
+],
+"m328": [
+"story",
+"news"
+],
+"m329": [
+"free, at liberty",
+"freedom"
+],
+"m330": [
+"heavy",
+"trouble"
+],
+"m331": [
+"join",
+"complete"
+],
+"m332": [
+"long",
+"early"
+],
+"m333": [
+"become",
+"vary"
+],
+"m334": [
+"heart, feeling centre",
+"pump"
+],
+"m335": [
+"meaning",
+"idea"
+],
+"m336": [
+"count",
+"many"
+],
+"m337": [
+"make",
+"creating"
+],
+"m338": [
+"hear",
+"listen"
+],
+"m339": [
+"flower",
+"petal"
+],
+"m340": [
+"work",
+"service"
+],
+"m341": [
+"itch",
+"fist"
+],
+"m342": [
+"fall",
+"descend"
+],
+"m343": [
+"need",
+"possession"
+],
+"m344": [
+"find",
+"answer"
+],
+"m345": [
+"say",
+"voice"
+],
+"m346": [
+"metal",
+"flint"
+],
+"m347": [
+"group",
+"people"
+],
+"m348": [
+"calm",
+"peace"
+],
+"m349": [
+"AI, thinking machine",
+"computer"
+],
+"m350": [
+"left, the left side",
+"soul"
+],
+"m351": [
+"song",
+"greeting"
+],
+"m352": [
+"strong",
+"strength"
+],
+"m353": [
+"come",
+"approach"
+],
+"m354": [
+"mountain",
+"sky"
+],
+"m355": [
+"continue",
+"live"
+],
+"m356": [
+"divide",
+"separate"
+],
+"m357": [
+"heart, feeling centre",
+"kidney"
+],
+"m358": [
+"cloth, clothing",
+"fabric"
+],
+"m359": [
+"can, be able",
+"practice"
+],
+"m360": [
+"leaf, the hue between yellow and green",
+"green"
+],
+"m361": [
+"try",
+"effort"
+],
+"m362": [
+"friend",
+"lover"
+],
+"m363": [
+"event",
+"season"
+],
+"m364": [
+"believe, trust",
+"belief"
+],
+"m365": [
+"sweet",
+"laughter"
+],
+"m366": [
+"year",
+"season"
+],
+"m367": [
+"kind, type",
+"category"
+],
+"m368": [
+"work",
+"business"
+],
+"m369": [
+"three",
+"second"
+],
+"m370": [
+"language",
+"grammar"
+],
+"m371": [
+"shame",
+"privacy"
+],
+"m372": [
+"mountain",
+"pillar"
+],
+"m373": [
+"break",
+"source"
+],
+"m374": [
+"eye",
+"lens"
+],
+"m375": [
+"free, at liberty",
+"destination"
+],
+"m376": [
+"male",
+"planting"
+],
+"m377": [
+"reason",
+"start"
+],
+"m378": [
+"hold",
+"grip"
+],
+"m379": [
+"book, text",
+"sentence"
+],
+"m380": [
+"cloth, clothing",
+"rope"
+],
+"m381": [
+"want",
+"curiosity"
+],
+"m382": [
+"story",
+"history"
+],
+"m383": [
+"cause to be",
+"creation"
+],
+"m384": [
+"mountain",
+"volcano"
+],
+"m385": [
+"cut",
+"cutting"
+],
+"m386": [
+"test case",
+"quiz"
+],
+"m387": [
+"work",
+"profit"
+],
+"m388": [
+"lack, absence",
+"fragment"
+],
+"m389": [
+"rose, the hue between purple and red",
+"drawing"
+],
+"m390": [
+"prompt, command",
+"engine"
+],
+"m391": [
+"childlike song",
+"lullaby"
+],
+"m392": [
+"opposite",
+"boundary"
+],
+"m393": [
+"again, repeat",
+"together"
+],
+"m394": [
+"belong, have",
+"palm"
+],
+"m395": [
+"hope",
+"afterlife"
+],
+"m396": [
+"parent",
+"father"
+],
+"m397": [
+"sweet",
+"taste"
+],
+"m398": [
+"edge, border",
+"finish"
+],
+"m399": [
+"song",
+"cheer"
+],
+"m400": [
+"humanlike speech",
+"conversation"
+],
+"m401": [
+"bed",
+"bedroom"
+],
+"m402": [
+"help",
+"lighten"
+],
+"m403": [
+"need",
+"debt"
+],
+"m404": [
+"wonder",
+"request"
+],
+"m405": [
+"metal",
+"crystal"
+],
+"m406": [
+"rise",
+"climb"
+],
+"m407": [
+"pattern",
+"cycle"
+],
+"m408": [
+"kind, type",
+"set"
+],
+"m409": [
+"house",
+"city"
+],
+"m410": [
+"time",
+"always"
+],
+"m411": [
+"prompt, command",
+"robot"
+],
+"m412": [
+"break",
+"destroy"
+],
+"m413": [
+"heavy",
+"slippery"
+],
+"m414": [
+"part",
+"sample"
+],
+"m415": [
+"continue",
+"perseverance"
+],
+"m416": [
+"surpass, be more than",
+"surpassing"
+],
+"m417": [
+"heavy",
+"weight"
+],
+"m418": [
+"worthy, deserve",
+"firing"
+],
+"m419": [
+"book, text",
+"compound"
+],
+"m420": [
+"book, text",
+"fabric"
+],
+"m421": [
+"fall",
+"descending"
+],
+"m422": [
+"tree",
+"crystal"
+],
+"m423": [
+"day",
+"daytime"
+],
+"m424": [
+"machine",
+"wrench"
+],
+"m425": [
+"see",
+"look"
+],
+"m426": [
+"sharp",
+"feather"
+],
+"m427": [
+"metal",
+"diamond"
+],
+"m428": [
+"need",
+"ambition"
+],
+"m429": [
+"language",
+"speech"
+],
+"m430": [
+"hold",
+"pause"
+],
+"m431": [
+"duty",
+"justice"
+],
+"m432": [
+"duty",
+"obey"
+],
+"m433": [
+"help",
+"teach"
+],
+"m434": [
+"belong, have",
+"belly"
+],
+"m435": [
+"flow",
+"stream"
+],
+"m436": [
+"ember, the hue between red and yellow",
+"flame"
+],
+"m437": [
+"male",
+"reproduction"
+],
+"m438": [
+"thing",
+"element"
+],
+"m439": [
+"know",
+"wisdom"
+],
+"m440": [
+"exist",
+"presence"
+],
+"m441": [
+"copy",
+"match"
+],
+"m442": [
+"tool",
+"labor"
+],
+"m443": [
+"lack, absence",
+"nothing"
+],
+"m444": [
+"many",
+"countless"
+],
+"m445": [
+"know",
+"belief"
+],
+"m446": [
+"female",
+"womb"
+],
+"m447": [
+"person",
+"parrot"
+],
+"m448": [
+"rainwear",
+"umbrella"
+],
+"m449": [
+"kind, type",
+"symmetry"
+],
+"m450": [
+"true",
+"image"
+],
+"m451": [
+"sharp",
+"scratch"
+],
+"m452": [
+"know",
+"memory"
+],
+"m453": [
+"duty",
+"repay"
+],
+"m454": [
+"true",
+"truth"
+],
+"m455": [
+"strong",
+"burden"
+],
+"m456": [
+"try",
+"action"
+],
+"m457": [
+"edge, border",
+"boundary"
+],
+"m458": [
+"fall",
+"descent"
+],
+"m459": [
+"sick, ill",
+"weakness"
+],
+"m460": [
+"middle",
+"center"
+],
+"m461": [
+"divide",
+"separating"
+],
+"m462": [
+"answer",
+"question"
+],
+"m463": [
+"break",
+"destruction"
+],
+"m464": [
+"make",
+"create"
+],
+"m465": [
+"pattern",
+"rhythm"
+],
+"m466": [
+"friend",
+"spouse"
+],
+"m467": [
+"dark",
+"dim"
+],
+"m468": [
+"thread, line",
+"sleeve"
+],
+"m469": [
+"rose, the hue between purple and red",
+"twilight"
+],
+"m470": [
+"opposite",
+"border"
+],
+"m471": [
+"self, identity",
+"recipient"
+],
+"m472": [
+"join",
+"unite"
+],
+"m473": [
+"dignity",
+"worth"
+],
+"m474": [
+"money",
+"tool"
+],
+"m475": [
+"can, be able",
+"success"
+],
+"m476": [
+"song",
+"laugh"
+],
+"m477": [
+"use",
+"crafting"
+]
+}

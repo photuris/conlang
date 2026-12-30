@@ -1,0 +1,1962 @@
+{
+"t001": [
+"terra",
+"narya"
+],
+"t002": [
+"terra",
+"lawa"
+],
+"t003": [
+"terra",
+"fasta"
+],
+"t004": [
+"terra",
+"kana"
+],
+"t005": [
+"terra",
+"talsa"
+],
+"t006": [
+"terra",
+"malma"
+],
+"t007": [
+"terra",
+"ranya"
+],
+"t008": [
+"terra",
+"mana"
+],
+"t009": [
+"terra",
+"farka"
+],
+"t010": [
+"terra",
+"masa"
+],
+"t011": [
+"terra",
+"sata"
+],
+"t012": [
+"terra",
+"mampa"
+],
+"t013": [
+"terra",
+"mara"
+],
+"t014": [
+"terra",
+"manya"
+],
+"t015": [
+"terra",
+"kawa"
+],
+"t016": [
+"control",
+"saryinraspa"
+],
+"t017": [
+"terra",
+"mawa"
+],
+"t018": [
+"terra",
+"makwa"
+],
+"t019": [
+"terra",
+"lanka"
+],
+"t020": [
+"terra",
+"maka"
+],
+"t021": [
+"control",
+"mafenfaska"
+],
+"t022": [
+"terra",
+"sakwa"
+],
+"t023": [
+"terra",
+"larma"
+],
+"t024": [
+"terra",
+"karta"
+],
+"t025": [
+"terra",
+"paya"
+],
+"t026": [
+"terra",
+"fanya"
+],
+"t027": [
+"terra",
+"ralsa"
+],
+"t028": [
+"terra",
+"narsa"
+],
+"t029": [
+"terra",
+"fanka"
+],
+"t030": [
+"terra",
+"laya"
+],
+"t031": [
+"terra",
+"nama"
+],
+"t032": [
+"terra",
+"falta"
+],
+"t033": [
+"terra",
+"narta"
+],
+"t034": [
+"terra",
+"kalta"
+],
+"t035": [
+"terra",
+"fata"
+],
+"t036": [
+"terra",
+"laspa"
+],
+"t037": [
+"terra",
+"taska"
+],
+"t038": [
+"terra",
+"maya"
+],
+"t039": [
+"terra",
+"palya"
+],
+"t040": [
+"terra",
+"lana"
+],
+"t041": [
+"terra",
+"napa"
+],
+"t042": [
+"terra",
+"paska"
+],
+"t043": [
+"terra",
+"tama"
+],
+"t044": [
+"terra",
+"kampa"
+],
+"t045": [
+"terra",
+"ranka"
+],
+"t046": [
+"terra",
+"marya"
+],
+"t047": [
+"terra",
+"maxa"
+],
+"t048": [
+"terra",
+"lapa"
+],
+"t049": [
+"terra",
+"palka"
+],
+"t050": [
+"terra",
+"lampa"
+],
+"t051": [
+"terra",
+"ralpa"
+],
+"t052": [
+"terra",
+"rarsa"
+],
+"t053": [
+"terra",
+"pakwa"
+],
+"t054": [
+"terra",
+"tampa"
+],
+"t055": [
+"terra",
+"sarya"
+],
+"t056": [
+"terra",
+"kara"
+],
+"t057": [
+"terra",
+"fasa"
+],
+"t058": [
+"terra",
+"faska"
+],
+"t059": [
+"terra",
+"faya"
+],
+"t060": [
+"terra",
+"kalya"
+],
+"t061": [
+"terra",
+"pafa"
+],
+"t062": [
+"terra",
+"larpa"
+],
+"t063": [
+"terra",
+"raxa"
+],
+"t064": [
+"terra",
+"sarsa"
+],
+"t065": [
+"terra",
+"narpa"
+],
+"t066": [
+"terra",
+"sama"
+],
+"t067": [
+"terra",
+"maha"
+],
+"t068": [
+"terra",
+"panka"
+],
+"t069": [
+"terra",
+"tanta"
+],
+"t070": [
+"terra",
+"rata"
+],
+"t071": [
+"terra",
+"taka"
+],
+"t072": [
+"terra",
+"kata"
+],
+"t073": [
+"terra",
+"lanya"
+],
+"t074": [
+"terra",
+"sansa"
+],
+"t075": [
+"terra",
+"sanka"
+],
+"t076": [
+"terra",
+"lala"
+],
+"t077": [
+"terra",
+"manta"
+],
+"t078": [
+"terra",
+"sawa"
+],
+"t079": [
+"terra",
+"pawa"
+],
+"t080": [
+"terra",
+"kalka"
+],
+"t081": [
+"terra",
+"fampa"
+],
+"t082": [
+"terra",
+"parya"
+],
+"t083": [
+"terra",
+"nana"
+],
+"t084": [
+"terra",
+"laha"
+],
+"t085": [
+"terra",
+"pansa"
+],
+"t086": [
+"terra",
+"larta"
+],
+"t087": [
+"terra",
+"naya"
+],
+"t088": [
+"terra",
+"laxa"
+],
+"t089": [
+"terra",
+"nanta"
+],
+"t090": [
+"terra",
+"kama"
+],
+"t091": [
+"terra",
+"saspa"
+],
+"t092": [
+"terra",
+"kanka"
+],
+"t093": [
+"control",
+"lalunnarya"
+],
+"t094": [
+"terra",
+"rawa"
+],
+"t095": [
+"terra",
+"tarka"
+],
+"t096": [
+"terra",
+"lasa"
+],
+"t097": [
+"terra",
+"kalma"
+],
+"t098": [
+"terra",
+"kalsa"
+],
+"t099": [
+"terra",
+"larya"
+],
+"t100": [
+"terra",
+"fawa"
+],
+"t101": [
+"terra",
+"marka"
+],
+"t102": [
+"terra",
+"mala"
+],
+"t103": [
+"terra",
+"panya"
+],
+"t104": [
+"terra",
+"malya"
+],
+"t105": [
+"terra",
+"falsa"
+],
+"t106": [
+"terra",
+"lalta"
+],
+"t107": [
+"terra",
+"salka"
+],
+"t108": [
+"terra",
+"nanka"
+],
+"t109": [
+"terra",
+"rarta"
+],
+"t110": [
+"terra",
+"paxa"
+],
+"t111": [
+"terra",
+"kansa"
+],
+"t112": [
+"terra",
+"naspa"
+],
+"t113": [
+"terra",
+"tawa"
+],
+"t114": [
+"terra",
+"ransa"
+],
+"t115": [
+"terra",
+"fala"
+],
+"t116": [
+"terra",
+"sanya"
+],
+"t117": [
+"terra",
+"tasa"
+],
+"t118": [
+"terra",
+"safa"
+],
+"t119": [
+"control",
+"marpunnarya"
+],
+"t120": [
+"terra",
+"narma"
+],
+"t121": [
+"terra",
+"kasa"
+],
+"t122": [
+"terra",
+"rara"
+],
+"t123": [
+"terra",
+"fanta"
+],
+"t124": [
+"terra",
+"saxa"
+],
+"t125": [
+"terra",
+"talta"
+],
+"t126": [
+"control",
+"mahunpaxa"
+],
+"t127": [
+"terra",
+"salya"
+],
+"t128": [
+"terra",
+"paha"
+],
+"t129": [
+"terra",
+"pala"
+],
+"t130": [
+"terra",
+"parna"
+],
+"t131": [
+"terra",
+"ralma"
+],
+"t132": [
+"terra",
+"fafa"
+],
+"t133": [
+"control",
+"farnenkapa"
+],
+"t134": [
+"terra",
+"faxa"
+],
+"t135": [
+"terra",
+"kaxa"
+],
+"t136": [
+"terra",
+"salta"
+],
+"t137": [
+"terra",
+"nala"
+],
+"t138": [
+"terra",
+"ranta"
+],
+"t139": [
+"terra",
+"tala"
+],
+"t140": [
+"terra",
+"mafa"
+],
+"t141": [
+"terra",
+"lakwa"
+],
+"t142": [
+"terra",
+"nata"
+],
+"t143": [
+"terra",
+"marsa"
+],
+"t144": [
+"terra",
+"sapa"
+],
+"t145": [
+"terra",
+"nafa"
+],
+"t146": [
+"terra",
+"kanya"
+],
+"t147": [
+"terra",
+"saya"
+],
+"t148": [
+"terra",
+"taxa"
+],
+"t149": [
+"terra",
+"tana"
+],
+"t150": [
+"terra",
+"rana"
+],
+"t151": [
+"terra",
+"lasta"
+],
+"t152": [
+"terra",
+"pampa"
+],
+"t153": [
+"terra",
+"laka"
+],
+"t154": [
+"terra",
+"fansa"
+],
+"t155": [
+"terra",
+"farsa"
+],
+"t156": [
+"terra",
+"tanya"
+],
+"t157": [
+"terra",
+"narna"
+],
+"t158": [
+"terra",
+"rama"
+],
+"t159": [
+"terra",
+"masta"
+],
+"t160": [
+"terra",
+"nansa"
+],
+"t161": [
+"terra",
+"kaska"
+],
+"t162": [
+"terra",
+"tapa"
+],
+"t163": [
+"terra",
+"lara"
+],
+"t164": [
+"control",
+"tarminkapa"
+],
+"t165": [
+"terra",
+"lama"
+],
+"t166": [
+"terra",
+"parpa"
+],
+"t167": [
+"terra",
+"sala"
+],
+"t168": [
+"terra",
+"sarka"
+],
+"t169": [
+"terra",
+"tarma"
+],
+"t170": [
+"terra",
+"raya"
+],
+"t171": [
+"terra",
+"farya"
+],
+"t172": [
+"terra",
+"kasta"
+],
+"t173": [
+"terra",
+"pasta"
+],
+"t174": [
+"terra",
+"rarna"
+],
+"t175": [
+"terra",
+"salsa"
+],
+"t176": [
+"terra",
+"tansa"
+],
+"t177": [
+"terra",
+"farma"
+],
+"t178": [
+"terra",
+"nalya"
+],
+"t179": [
+"control",
+"salyontarsa"
+],
+"t180": [
+"terra",
+"raka"
+],
+"t181": [
+"terra",
+"marna"
+],
+"t182": [
+"terra",
+"sasta"
+],
+"t183": [
+"terra",
+"mapa"
+],
+"t184": [
+"terra",
+"nalta"
+],
+"t185": [
+"terra",
+"maska"
+],
+"t186": [
+"terra",
+"salma"
+],
+"t187": [
+"terra",
+"mata"
+],
+"t188": [
+"terra",
+"para"
+],
+"t189": [
+"terra",
+"rasta"
+],
+"t190": [
+"terra",
+"fana"
+],
+"t191": [
+"terra",
+"fama"
+],
+"t192": [
+"terra",
+"sana"
+],
+"t193": [
+"terra",
+"rarma"
+],
+"t194": [
+"terra",
+"palma"
+],
+"t195": [
+"terra",
+"raha"
+],
+"t196": [
+"terra",
+"tarsa"
+],
+"t197": [
+"terra",
+"takwa"
+],
+"t198": [
+"terra",
+"tara"
+],
+"t199": [
+"terra",
+"faha"
+],
+"t200": [
+"terra",
+"karma"
+],
+"t201": [
+"terra",
+"kafa"
+],
+"t202": [
+"terra",
+"ralya"
+],
+"t203": [
+"terra",
+"raska"
+],
+"t204": [
+"terra",
+"lalsa"
+],
+"t205": [
+"control",
+"salkunnarya"
+],
+"t206": [
+"terra",
+"parma"
+],
+"t207": [
+"terra",
+"karya"
+],
+"t208": [
+"control",
+"tarmonmampa"
+],
+"t209": [
+"terra",
+"kaya"
+],
+"t210": [
+"terra",
+"kapa"
+],
+"t211": [
+"control",
+"malminmaska"
+],
+"t212": [
+"terra",
+"mansa"
+],
+"t213": [
+"terra",
+"fara"
+],
+"t214": [
+"terra",
+"karsa"
+],
+"t215": [
+"terra",
+"marpa"
+],
+"t216": [
+"terra",
+"farpa"
+],
+"t217": [
+"terra",
+"nasta"
+],
+"t218": [
+"terra",
+"pana"
+],
+"t219": [
+"terra",
+"nalsa"
+],
+"t220": [
+"terra",
+"farna"
+],
+"t221": [
+"control",
+"pahonmapa"
+],
+"t222": [
+"terra",
+"parta"
+],
+"t223": [
+"control",
+"marnenlala"
+],
+"t224": [
+"terra",
+"taha"
+],
+"t225": [
+"control",
+"parnunkasa"
+],
+"t226": [
+"terra",
+"rarka"
+],
+"t227": [
+"terra",
+"taspa"
+],
+"t228": [
+"terra",
+"malka"
+],
+"t229": [
+"terra",
+"taya"
+],
+"t230": [
+"terra",
+"lata"
+],
+"t231": [
+"terra",
+"salpa"
+],
+"t232": [
+"terra",
+"talya"
+],
+"t233": [
+"terra",
+"rafa"
+],
+"t234": [
+"terra",
+"nara"
+],
+"t235": [
+"terra",
+"rakwa"
+],
+"t236": [
+"terra",
+"santa"
+],
+"t237": [
+"terra",
+"raspa"
+],
+"t238": [
+"terra",
+"nanya"
+],
+"t239": [
+"terra",
+"lansa"
+],
+"t240": [
+"control",
+"narunkarya"
+],
+"t241": [
+"terra",
+"falya"
+],
+"t242": [
+"terra",
+"panta"
+],
+"t243": [
+"terra",
+"sarma"
+],
+"t244": [
+"terra",
+"naha"
+],
+"t245": [
+"terra",
+"sara"
+],
+"k001": [
+"control",
+"rastonmapa"
+],
+"k002": [
+"kimi",
+"nafa"
+],
+"k003": [
+"kimi",
+"lasta"
+],
+"k004": [
+"kimi",
+"laspa"
+],
+"k005": [
+"kimi",
+"rasta"
+],
+"k006": [
+"kimi",
+"tarma"
+],
+"k007": [
+"kimi",
+"malma"
+],
+"k008": [
+"kimi",
+"taya"
+],
+"k009": [
+"kimi",
+"narya"
+],
+"k010": [
+"kimi",
+"karya"
+],
+"k011": [
+"kimi",
+"larya"
+],
+"k012": [
+"kimi",
+"lawa"
+],
+"k013": [
+"kimi",
+"nala"
+],
+"k014": [
+"kimi",
+"parma"
+],
+"k015": [
+"kimi",
+"lampa"
+],
+"k016": [
+"control",
+"parninlala"
+],
+"k017": [
+"kimi",
+"ranka"
+],
+"k018": [
+"kimi",
+"ranya"
+],
+"k019": [
+"kimi",
+"ransa"
+],
+"k020": [
+"kimi",
+"karma"
+],
+"k021": [
+"kimi",
+"taka"
+],
+"k022": [
+"kimi",
+"taska"
+],
+"k023": [
+"kimi",
+"palma"
+],
+"k024": [
+"kimi",
+"farsa"
+],
+"k025": [
+"kimi",
+"lakwa"
+],
+"k026": [
+"kimi",
+"lala"
+],
+"k027": [
+"kimi",
+"nalya"
+],
+"k028": [
+"kimi",
+"sakwa"
+],
+"k029": [
+"kimi",
+"tampa"
+],
+"k030": [
+"kimi",
+"lalta"
+],
+"k031": [
+"kimi",
+"salsa"
+],
+"k032": [
+"kimi",
+"safa"
+],
+"k033": [
+"kimi",
+"fanka"
+],
+"k034": [
+"kimi",
+"malya"
+],
+"k035": [
+"kimi",
+"masa"
+],
+"k036": [
+"kimi",
+"lasa"
+],
+"k037": [
+"kimi",
+"pana"
+],
+"k038": [
+"kimi",
+"pawa"
+],
+"k039": [
+"kimi",
+"maxa"
+],
+"k040": [
+"kimi",
+"faxa"
+],
+"k041": [
+"kimi",
+"rafa"
+],
+"k042": [
+"kimi",
+"farma"
+],
+"k043": [
+"kimi",
+"taha"
+],
+"k044": [
+"kimi",
+"rarka"
+],
+"k045": [
+"kimi",
+"mawa"
+],
+"k046": [
+"kimi",
+"palya"
+],
+"k047": [
+"kimi",
+"mapa"
+],
+"k048": [
+"kimi",
+"panta"
+],
+"k049": [
+"kimi",
+"sanya"
+],
+"k050": [
+"kimi",
+"farya"
+],
+"k051": [
+"kimi",
+"rakwa"
+],
+"k052": [
+"kimi",
+"nansa"
+],
+"k053": [
+"kimi",
+"fampa"
+],
+"k054": [
+"kimi",
+"sarka"
+],
+"k055": [
+"kimi",
+"tama"
+],
+"k056": [
+"kimi",
+"marka"
+],
+"k057": [
+"kimi",
+"laha"
+],
+"k058": [
+"kimi",
+"faha"
+],
+"k059": [
+"kimi",
+"panka"
+],
+"k060": [
+"kimi",
+"maha"
+],
+"k061": [
+"kimi",
+"marsa"
+],
+"k062": [
+"control",
+"famponrarma"
+],
+"k063": [
+"kimi",
+"lapa"
+],
+"k064": [
+"kimi",
+"kawa"
+],
+"k065": [
+"kimi",
+"marya"
+],
+"k066": [
+"kimi",
+"tanta"
+],
+"k067": [
+"kimi",
+"fansa"
+],
+"k068": [
+"kimi",
+"falya"
+],
+"k069": [
+"kimi",
+"mafa"
+],
+"k070": [
+"kimi",
+"kanka"
+],
+"k071": [
+"kimi",
+"kana"
+],
+"k072": [
+"kimi",
+"fama"
+],
+"k073": [
+"kimi",
+"sata"
+],
+"k074": [
+"kimi",
+"larma"
+],
+"k075": [
+"kimi",
+"rarma"
+],
+"k076": [
+"kimi",
+"kalma"
+],
+"k077": [
+"kimi",
+"mara"
+],
+"k078": [
+"kimi",
+"sarsa"
+],
+"k079": [
+"kimi",
+"tara"
+],
+"k080": [
+"kimi",
+"sarma"
+],
+"k081": [
+"kimi",
+"rata"
+],
+"k082": [
+"kimi",
+"nanta"
+],
+"k083": [
+"control",
+"marnunlala"
+],
+"k084": [
+"control",
+"naryinmasa"
+],
+"k085": [
+"kimi",
+"pala"
+],
+"k086": [
+"kimi",
+"salka"
+],
+"k087": [
+"kimi",
+"mana"
+],
+"k088": [
+"kimi",
+"taxa"
+],
+"k089": [
+"kimi",
+"pasta"
+],
+"k090": [
+"kimi",
+"kafa"
+],
+"k091": [
+"kimi",
+"paska"
+],
+"k092": [
+"kimi",
+"para"
+],
+"k093": [
+"kimi",
+"kansa"
+],
+"k094": [
+"control",
+"nantannarya"
+],
+"k095": [
+"kimi",
+"fana"
+],
+"k096": [
+"kimi",
+"manya"
+],
+"k097": [
+"kimi",
+"tanya"
+],
+"k098": [
+"kimi",
+"mampa"
+],
+"k099": [
+"kimi",
+"nalta"
+],
+"k100": [
+"kimi",
+"napa"
+],
+"k101": [
+"kimi",
+"mala"
+],
+"k102": [
+"kimi",
+"masta"
+],
+"k103": [
+"control",
+"mafunfasta"
+],
+"k104": [
+"kimi",
+"naspa"
+],
+"k105": [
+"kimi",
+"mansa"
+],
+"k106": [
+"kimi",
+"kaya"
+],
+"k107": [
+"kimi",
+"saspa"
+],
+"k108": [
+"kimi",
+"parpa"
+],
+"k109": [
+"kimi",
+"tasa"
+],
+"k110": [
+"kimi",
+"paxa"
+],
+"k111": [
+"kimi",
+"narpa"
+],
+"k112": [
+"kimi",
+"kalta"
+],
+"k113": [
+"kimi",
+"ralsa"
+],
+"k114": [
+"kimi",
+"rarta"
+],
+"k115": [
+"kimi",
+"mata"
+],
+"k116": [
+"control",
+"parpunparma"
+],
+"k117": [
+"kimi",
+"farpa"
+],
+"k118": [
+"kimi",
+"salma"
+],
+"k119": [
+"kimi",
+"raya"
+],
+"k120": [
+"kimi",
+"nalsa"
+],
+"k121": [
+"kimi",
+"fafa"
+],
+"k122": [
+"kimi",
+"sana"
+],
+"k123": [
+"kimi",
+"falta"
+],
+"k124": [
+"kimi",
+"ranta"
+],
+"k125": [
+"kimi",
+"rara"
+],
+"k126": [
+"kimi",
+"fata"
+],
+"k127": [
+"kimi",
+"kaska"
+],
+"k128": [
+"control",
+"kasunmata"
+],
+"k129": [
+"control",
+"narenkarya"
+],
+"k130": [
+"kimi",
+"nasta"
+],
+"k131": [
+"kimi",
+"santa"
+],
+"k132": [
+"kimi",
+"talta"
+],
+"k133": [
+"kimi",
+"tapa"
+],
+"k134": [
+"kimi",
+"fala"
+],
+"k135": [
+"kimi",
+"narta"
+],
+"k136": [
+"kimi",
+"lansa"
+],
+"k137": [
+"kimi",
+"lalsa"
+],
+"k138": [
+"kimi",
+"marpa"
+],
+"k139": [
+"kimi",
+"raxa"
+],
+"k140": [
+"kimi",
+"maska"
+],
+"k141": [
+"kimi",
+"kalsa"
+],
+"k142": [
+"kimi",
+"salta"
+],
+"k143": [
+"kimi",
+"laka"
+],
+"k144": [
+"control",
+"makunfarpa"
+],
+"k145": [
+"kimi",
+"sansa"
+],
+"k146": [
+"kimi",
+"nanka"
+],
+"k147": [
+"kimi",
+"sasta"
+],
+"k148": [
+"kimi",
+"fanta"
+],
+"k149": [
+"kimi",
+"naha"
+],
+"k150": [
+"kimi",
+"paya"
+],
+"k151": [
+"kimi",
+"sawa"
+],
+"k152": [
+"kimi",
+"falsa"
+],
+"k153": [
+"kimi",
+"rana"
+],
+"k154": [
+"kimi",
+"raka"
+],
+"k155": [
+"kimi",
+"rawa"
+],
+"k156": [
+"kimi",
+"sama"
+],
+"k157": [
+"kimi",
+"larpa"
+],
+"k158": [
+"kimi",
+"parya"
+],
+"k159": [
+"kimi",
+"farka"
+],
+"k160": [
+"kimi",
+"raha"
+],
+"k161": [
+"control",
+"fahanrarma"
+],
+"k162": [
+"kimi",
+"kampa"
+],
+"k163": [
+"kimi",
+"kasa"
+],
+"k164": [
+"kimi",
+"panya"
+],
+"k165": [
+"kimi",
+"salpa"
+],
+"k166": [
+"kimi",
+"kasta"
+],
+"k167": [
+"kimi",
+"pakwa"
+],
+"k168": [
+"kimi",
+"nata"
+],
+"k169": [
+"kimi",
+"talya"
+],
+"k170": [
+"kimi",
+"kama"
+],
+"k171": [
+"kimi",
+"marna"
+],
+"k172": [
+"kimi",
+"kalya"
+],
+"k173": [
+"kimi",
+"tala"
+],
+"k174": [
+"kimi",
+"pansa"
+],
+"k175": [
+"kimi",
+"narma"
+],
+"k176": [
+"kimi",
+"malka"
+],
+"k177": [
+"kimi",
+"lara"
+],
+"k178": [
+"kimi",
+"narsa"
+],
+"k179": [
+"kimi",
+"manta"
+],
+"k180": [
+"kimi",
+"kara"
+],
+"k181": [
+"kimi",
+"kata"
+],
+"k182": [
+"kimi",
+"kalka"
+],
+"k183": [
+"kimi",
+"kanya"
+],
+"k184": [
+"kimi",
+"makwa"
+],
+"k185": [
+"kimi",
+"fawa"
+],
+"k186": [
+"kimi",
+"saxa"
+],
+"k187": [
+"kimi",
+"karta"
+],
+"k188": [
+"kimi",
+"rarna"
+],
+"k189": [
+"kimi",
+"pampa"
+],
+"k190": [
+"kimi",
+"parna"
+],
+"k191": [
+"kimi",
+"salya"
+],
+"k192": [
+"control",
+"rankunfasta"
+],
+"k193": [
+"kimi",
+"fanya"
+],
+"k194": [
+"kimi",
+"lama"
+],
+"k195": [
+"kimi",
+"nanya"
+],
+"k196": [
+"kimi",
+"nama"
+],
+"k197": [
+"kimi",
+"lanya"
+],
+"k198": [
+"kimi",
+"fasa"
+],
+"k199": [
+"kimi",
+"tansa"
+],
+"k200": [
+"kimi",
+"fara"
+],
+"k201": [
+"kimi",
+"kapa"
+],
+"k202": [
+"kimi",
+"sala"
+],
+"k203": [
+"kimi",
+"nara"
+],
+"k204": [
+"kimi",
+"tana"
+],
+"k205": [
+"kimi",
+"talsa"
+],
+"k206": [
+"kimi",
+"laxa"
+],
+"k207": [
+"kimi",
+"raspa"
+],
+"k208": [
+"control",
+"kankunmaka"
+],
+"k209": [
+"kimi",
+"ralma"
+],
+"k210": [
+"kimi",
+"sanka"
+],
+"k211": [
+"kimi",
+"taspa"
+],
+"k212": [
+"kimi",
+"ralpa"
+],
+"k213": [
+"control",
+"makunnalsa"
+],
+"k214": [
+"kimi",
+"lata"
+],
+"k215": [
+"kimi",
+"tawa"
+],
+"k216": [
+"kimi",
+"kaxa"
+],
+"k217": [
+"kimi",
+"tarsa"
+],
+"k218": [
+"kimi",
+"palka"
+],
+"k219": [
+"kimi",
+"narna"
+],
+"k220": [
+"kimi",
+"lanka"
+],
+"k221": [
+"kimi",
+"paha"
+],
+"k222": [
+"kimi",
+"larta"
+],
+"k223": [
+"kimi",
+"maka"
+],
+"k224": [
+"kimi",
+"ralya"
+],
+"k225": [
+"kimi",
+"naya"
+],
+"k226": [
+"kimi",
+"tarka"
+],
+"k227": [
+"kimi",
+"faya"
+],
+"k228": [
+"kimi",
+"karsa"
+],
+"k229": [
+"kimi",
+"maya"
+],
+"k230": [
+"kimi",
+"lana"
+],
+"k231": [
+"kimi",
+"sarya"
+],
+"k232": [
+"kimi",
+"rarsa"
+],
+"k233": [
+"kimi",
+"nana"
+],
+"k234": [
+"kimi",
+"parta"
+],
+"k235": [
+"kimi",
+"pafa"
+],
+"k236": [
+"kimi",
+"sapa"
+],
+"k237": [
+"kimi",
+"saya"
+],
+"k238": [
+"kimi",
+"faska"
+],
+"k239": [
+"kimi",
+"fasta"
+],
+"k240": [
+"kimi",
+"laya"
+],
+"k241": [
+"kimi",
+"farna"
+],
+"k242": [
+"kimi",
+"takwa"
+],
+"k243": [
+"kimi",
+"rama"
+],
+"k244": [
+"kimi",
+"raska"
+],
+"k245": [
+"kimi",
+"sara"
+]
+}

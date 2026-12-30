@@ -1,0 +1,602 @@
+{
+"y001": [
+"control",
+"marsinkalta"
+],
+"y002": [
+"sol",
+"bone"
+],
+"y003": [
+"sol",
+"to allow"
+],
+"y004": [
+"control",
+"karyonparta"
+],
+"y005": [
+"sol",
+"to pull"
+],
+"y006": [
+"sol",
+"voice"
+],
+"y007": [
+"sol",
+"to agree"
+],
+"y008": [
+"sol",
+"root of a plant"
+],
+"y009": [
+"sol",
+"tail"
+],
+"y010": [
+"sol",
+"wet"
+],
+"y011": [
+"control",
+"pakwunpaxa"
+],
+"y012": [
+"sol",
+"week"
+],
+"y013": [
+"sol",
+"last, final"
+],
+"y014": [
+"sol",
+"nose"
+],
+"y015": [
+"sol",
+"black"
+],
+"y016": [
+"sol",
+"summer"
+],
+"y017": [
+"sol",
+"cat"
+],
+"y018": [
+"sol",
+"secret"
+],
+"y019": [
+"control",
+"partenkaxa"
+],
+"y020": [
+"sol",
+"first"
+],
+"y021": [
+"sol",
+"to stand upright"
+],
+"y022": [
+"sol",
+"ready"
+],
+"y023": [
+"sol",
+"to taste something"
+],
+"y024": [
+"sol",
+"to run"
+],
+"y025": [
+"sol",
+"to cry, weep"
+],
+"y026": [
+"sol",
+"half"
+],
+"y027": [
+"sol",
+"tired"
+],
+"y028": [
+"sol",
+"to sit"
+],
+"y029": [
+"sol",
+"to win"
+],
+"y030": [
+"control",
+"talinfama"
+],
+"y031": [
+"sol",
+"winter"
+],
+"y032": [
+"sol",
+"salt"
+],
+"y033": [
+"sol",
+"a sound"
+],
+"y034": [
+"control",
+"parnonparna"
+],
+"y035": [
+"sol",
+"easy"
+],
+"y036": [
+"control",
+"fahanparna"
+],
+"y037": [
+"sol",
+"grass"
+],
+"y038": [
+"sol",
+"white"
+],
+"y039": [
+"sol",
+"to laugh"
+],
+"y040": [
+"sol",
+"to refuse"
+],
+"y041": [
+"sol",
+"to lie down"
+],
+"y042": [
+"sol",
+"leg"
+],
+"y043": [
+"sol",
+"to breathe"
+],
+"y044": [
+"sol",
+"safe"
+],
+"y045": [
+"sol",
+"minute"
+],
+"y046": [
+"sol",
+"to walk"
+],
+"y047": [
+"sol",
+"dry"
+],
+"y048": [
+"control",
+"kasonfaska"
+],
+"y049": [
+"sol",
+"important"
+],
+"y050": [
+"sol",
+"horse"
+],
+"y051": [
+"sol",
+"to throw"
+],
+"y052": [
+"control",
+"marpuntaka"
+],
+"y053": [
+"control",
+"laninmaska"
+],
+"y054": [
+"sol",
+"colour"
+],
+"y055": [
+"control",
+"nafontarsa"
+],
+"y056": [
+"sol",
+"enough"
+],
+"y057": [
+"control",
+"raskontarsa"
+],
+"y058": [
+"control",
+"sankunfasta"
+],
+"y059": [
+"sol",
+"to jump"
+],
+"y060": [
+"sol",
+"to push"
+],
+"y061": [
+"sol",
+"leaf"
+],
+"y062": [
+"control",
+"lakonnaspa"
+],
+"y063": [
+"sol",
+"to wash"
+],
+"y064": [
+"sol",
+"fruit"
+],
+"y065": [
+"sol",
+"face"
+],
+"y066": [
+"sol",
+"tongue"
+],
+"y067": [
+"sol",
+"to like, enjoy"
+],
+"y068": [
+"control",
+"nanontarsa"
+],
+"y069": [
+"sol",
+"too much"
+],
+"y070": [
+"sol",
+"dog"
+],
+"y071": [
+"sol",
+"only"
+],
+"y072": [
+"sol",
+"sugar"
+],
+"y073": [
+"sol",
+"ear"
+],
+"y074": [
+"sol",
+"to smell something"
+],
+"y075": [
+"sol",
+"difficult"
+],
+"x001": [
+"control",
+"makonkalta"
+],
+"x002": [
+"sonnet",
+"wet"
+],
+"x003": [
+"sonnet",
+"to walk"
+],
+"x004": [
+"sonnet",
+"nose"
+],
+"x005": [
+"sonnet",
+"face"
+],
+"x006": [
+"sonnet",
+"too much"
+],
+"x007": [
+"control",
+"farsenkalta"
+],
+"x008": [
+"sonnet",
+"summer"
+],
+"x009": [
+"sonnet",
+"tongue"
+],
+"x010": [
+"sonnet",
+"black"
+],
+"x011": [
+"sonnet",
+"enough"
+],
+"x012": [
+"sonnet",
+"tired"
+],
+"x013": [
+"sonnet",
+"difficult"
+],
+"x014": [
+"sonnet",
+"minute"
+],
+"x015": [
+"sonnet",
+"tail"
+],
+"x016": [
+"control",
+"pantuntaka"
+],
+"x017": [
+"sonnet",
+"to run"
+],
+"x018": [
+"sonnet",
+"dog"
+],
+"x019": [
+"sonnet",
+"half"
+],
+"x020": [
+"sonnet",
+"easy"
+],
+"x021": [
+"sonnet",
+"important"
+],
+"x022": [
+"sonnet",
+"to laugh"
+],
+"x023": [
+"sonnet",
+"last, final"
+],
+"x024": [
+"sonnet",
+"a sound"
+],
+"x025": [
+"sonnet",
+"to smell something"
+],
+"x026": [
+"sonnet",
+"voice"
+],
+"x027": [
+"sonnet",
+"sugar"
+],
+"x028": [
+"control",
+"talonraha"
+],
+"x029": [
+"sonnet",
+"safe"
+],
+"x030": [
+"sonnet",
+"leg"
+],
+"x031": [
+"sonnet",
+"ear"
+],
+"x032": [
+"sonnet",
+"colour"
+],
+"x033": [
+"sonnet",
+"salt"
+],
+"x034": [
+"sonnet",
+"to pull"
+],
+"x035": [
+"sonnet",
+"root of a plant"
+],
+"x036": [
+"sonnet",
+"fruit"
+],
+"x037": [
+"sonnet",
+"horse"
+],
+"x038": [
+"sonnet",
+"to refuse"
+],
+"x039": [
+"sonnet",
+"to stand upright"
+],
+"x040": [
+"control",
+"panonkasa"
+],
+"x041": [
+"sonnet",
+"to cry, weep"
+],
+"x042": [
+"sonnet",
+"dry"
+],
+"x043": [
+"sonnet",
+"to taste something"
+],
+"x044": [
+"control",
+"latanmarka"
+],
+"x045": [
+"sonnet",
+"to agree"
+],
+"x046": [
+"sonnet",
+"to push"
+],
+"x047": [
+"sonnet",
+"grass"
+],
+"x048": [
+"sonnet",
+"to jump"
+],
+"x049": [
+"sonnet",
+"winter"
+],
+"x050": [
+"sonnet",
+"secret"
+],
+"x051": [
+"sonnet",
+"to lie down"
+],
+"x052": [
+"sonnet",
+"white"
+],
+"x053": [
+"control",
+"makenmasa"
+],
+"x054": [
+"sonnet",
+"bone"
+],
+"x055": [
+"sonnet",
+"week"
+],
+"x056": [
+"sonnet",
+"first"
+],
+"x057": [
+"sonnet",
+"to like, enjoy"
+],
+"x058": [
+"sonnet",
+"cat"
+],
+"x059": [
+"control",
+"fawonmala"
+],
+"x060": [
+"sonnet",
+"leaf"
+],
+"x061": [
+"sonnet",
+"to win"
+],
+"x062": [
+"control",
+"maxannarpa"
+],
+"x063": [
+"control",
+"masenkaxa"
+],
+"x064": [
+"sonnet",
+"to sit"
+],
+"x065": [
+"sonnet",
+"to wash"
+],
+"x066": [
+"control",
+"rawunransa"
+],
+"x067": [
+"sonnet",
+"ready"
+],
+"x068": [
+"control",
+"karyonmanta"
+],
+"x069": [
+"control",
+"kawunrasta"
+],
+"x070": [
+"sonnet",
+"to throw"
+],
+"x071": [
+"control",
+"narsunfaska"
+],
+"x072": [
+"sonnet",
+"to breathe"
+],
+"x073": [
+"control",
+"kanyunransa"
+],
+"x074": [
+"sonnet",
+"to allow"
+],
+"x075": [
+"sonnet",
+"only"
+]
+}

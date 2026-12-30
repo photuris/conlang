@@ -1,0 +1,2267 @@
+concepticon	meaning	field	said	plain	by_family	lists
+965	world	The physical world	38	26	0.59	4
+626	land	The physical world	41	39	0.94	8
+1228	soil	The physical world	39	38	0.95	118
+2	dust	The physical world	41	35	0.77	68
+640	mud	The physical world	40	35	0.87	29
+671	sand	The physical world	41	37	0.86	124
+2118	mountain or hill	The physical world	41	41	1.00	8
+618	cliff or precipice	The physical world	40	36	0.88	0
+652	plain	The physical world	38	22	0.53	9
+921	valley	The physical world	37	29	0.70	10
+622	island	The physical world	37	30	0.73	17
+166	mainland	The physical world	25	14	0.38	0
+113	shore	The physical world	38	23	0.53	3
+1155	cave	The physical world	41	33	0.79	10
+948	water	The physical world	41	40	0.96	153
+1474	sea	The physical world	39	32	0.69	59
+258	calm	The physical world	31	21	0.46	0
+259	rough(2)	The physical world	28	12	0.21	0
+1768	foam	The physical world	41	37	0.89	13
+645	ocean	The physical world	31	21	0.45	5
+624	lake	The physical world	39	34	0.85	69
+663	bay	The physical world	23	20	0.48	3
+623	lagoon	The physical world	22	17	0.40	4
+660	reef	The physical world	20	13	0.23	1
+1662	cape	The physical world	18	13	0.27	6
+978	wave	The physical world	37	28	0.60	10
+891	tide	The physical world	19	9	0.19	0
+1026	low tide	The physical world	18	7	0.16	1
+613	high tide	The physical world	22	9	0.14	5
+3311	river or stream	The physical world	41	37	0.91	9
+1982	whirlpool	The physical world	35	15	0.33	3
+2144	spring or well	The physical world	39	29	0.68	4
+1145	swamp	The physical world	38	29	0.60	5
+943	waterfall	The physical world	37	14	0.32	8
+420	woods or forest	The physical world	41	37	0.88	67
+1803	wood	The physical world	41	38	0.95	24
+2125	stone or rock	The physical world	41	37	0.88	5
+6	earthquake	The physical world	36	11	0.22	7
+1732	sky	The physical world	41	35	0.83	93
+1343	sun	The physical world	41	35	0.90	160
+1313	moon	The physical world	40	38	0.92	152
+1430	star	The physical world	41	37	0.88	158
+1654	lightning	The physical world	41	25	0.58	42
+1150	thunder	The physical world	40	26	0.61	39
+2007	bolt of lightning	The physical world	36	22	0.52	0
+858	storm	The physical world	38	22	0.46	1
+1733	rainbow	The physical world	41	23	0.61	30
+630	light	The physical world	41	31	0.74	14
+11	darkness	The physical world	41	22	0.64	9
+1388	shade or shadow	The physical world	41	37	0.88	32
+1977	dew	The physical world	41	34	0.79	24
+27	air	The physical world	36	33	0.73	6
+960	wind	The physical world	41	40	0.96	104
+1489	cloud	The physical world	41	37	0.86	144
+249	fog	The physical world	41	34	0.77	60
+658	rain	The physical world	41	38	0.91	91
+784	snow	The physical world	33	28	0.65	56
+617	ice	The physical world	40	33	0.77	45
+952	weather	The physical world	33	27	0.53	0
+221	fire	The physical world	41	40	0.96	156
+889	flame	The physical world	40	21	0.46	5
+778	smoke	The physical world	41	36	0.88	137
+646	ash	The physical world	41	33	0.75	130
+67	embers	The physical world	39	23	0.47	5
+141	to burn(1)	The physical world	41	25	0.53	29
+1428	to burn(2)	The physical world	41	31	0.78	31
+737	to light	The physical world	41	24	0.62	12
+127	to extinguish	The physical world	41	22	0.54	10
+1133	match	The physical world	40	32	0.78	4
+10	firewood	The physical world	40	29	0.83	39
+1188	charcoal	The physical world	40	30	0.79	14
+683	person	Kinship	39	35	0.82	113
+1554	man	Kinship	41	30	0.67	124
+962	woman	Kinship	41	33	0.80	134
+2261	male(1)	Kinship	38	29	0.73	0
+2260	female(1)	Kinship	38	30	0.78	2
+1366	boy	Kinship	40	25	0.59	24
+76	young man	Kinship	39	21	0.51	13
+1646	girl	Kinship	40	23	0.56	30
+77	young woman	Kinship	39	21	0.59	8
+1304	child(1)	Kinship	41	34	0.80	28
+1289	baby	Kinship	39	25	0.55	16
+1200	husband	Kinship	41	37	0.89	76
+1199	wife	Kinship	41	33	0.78	75
+203	to marry	Kinship	41	23	0.57	7
+1259	wedding	Kinship	38	20	0.52	1
+1134	divorce	Kinship	33	11	0.18	1
+1217	father	Kinship	41	39	0.97	101
+1216	mother	Kinship	41	39	0.97	99
+505	parents	Kinship	36	10	0.19	2
+424	married man	Kinship	28	9	0.18	1
+426	married woman	Kinship	29	7	0.17	0
+1620	son	Kinship	40	32	0.81	41
+1357	daughter	Kinship	40	29	0.74	33
+1479	porpoise or dolphin	Animals	21	19	0.43	9
+1801	child(2)	Kinship	40	35	0.77	11
+1262	brother	Kinship	33	25	0.55	22
+1759	older brother	Kinship	35	24	0.59	27
+1760	younger brother	Kinship	34	18	0.46	23
+1263	sister	Kinship	34	24	0.51	24
+1758	older sister	Kinship	36	18	0.46	23
+1761	younger sister	Kinship	34	18	0.45	20
+1640	sibling	Kinship	26	11	0.25	3
+1005	twins	Kinship	38	20	0.48	7
+1383	grandfather	Kinship	39	30	0.85	19
+406	old man	Kinship	36	20	0.55	13
+1496	grandmother	Kinship	39	28	0.73	18
+907	old woman	Kinship	37	17	0.48	13
+1618	grandson	Kinship	37	22	0.56	6
+1619	granddaughter	Kinship	37	20	0.55	2
+1327	uncle	Kinship	27	25	0.62	10
+2692	mother's brother	Kinship	34	29	0.78	11
+1985	father's brother	Kinship	33	25	0.70	5
+1272	aunt	Kinship	28	24	0.60	10
+2693	mother's sister	Kinship	34	26	0.70	4
+2691	father's sister	Kinship	33	29	0.81	6
+1063	nephew	Kinship	32	18	0.50	6
+1642	niece	Kinship	32	16	0.49	1
+1643	cousin	Kinship	34	18	0.45	4
+1669	ancestors	Kinship	39	17	0.35	7
+490	descendants	Kinship	33	16	0.32	2
+2255	father-in-law (of a man)	Kinship	39	22	0.56	3
+2254	father-in-law (of a woman)	Kinship	37	23	0.60	1
+2257	mother-in-law (of a man)	Kinship	38	19	0.48	4
+2256	mother-in-law (of a woman)	Kinship	36	21	0.56	1
+2267	son-in-law (of a man)	Kinship	39	28	0.74	0
+2266	son-in-law (of a woman)	Kinship	37	27	0.73	0
+2265	daughter-in-law (of a man)	Kinship	38	27	0.72	0
+2264	daughter-in-law (of a woman)	Kinship	37	27	0.72	0
+237	stepfather	Kinship	37	7	0.18	0
+236	stepmother	Kinship	37	7	0.20	1
+1059	stepson	Kinship	34	7	0.13	0
+1058	stepdaughter	Kinship	33	6	0.12	0
+1149	orphan	Kinship	38	29	0.71	6
+1756	widow	Kinship	38	20	0.46	9
+1981	widower	Kinship	37	17	0.39	5
+1644	relatives	Kinship	40	27	0.60	6
+194	family	Kinship	39	29	0.65	3
+1209	I	Kinship	40	38	0.92	130
+1215	you (singular)	Kinship	41	39	0.94	125
+262	he/she/it	Kinship	36	34	0.85	17
+1212	we	Kinship	32	26	0.59	88
+1131	we (inclusive)	Kinship	29	23	0.56	27
+1130	we (exclusive)	Kinship	29	22	0.57	19
+1213	you (plural)	Kinship	41	28	0.61	73
+817	they	Kinship	39	25	0.48	69
+619	animal	Animals	41	34	0.81	64
+2263	male(2)	Animals	39	32	0.82	0
+2262	female(2)	Animals	39	31	0.78	0
+631	livestock	Animals	35	21	0.39	0
+649	pasture	Animals	34	24	0.54	1
+263	herdsman	Animals	32	11	0.23	0
+851	stable or stall	Animals	37	26	0.57	0
+1153	cattle	Animals	30	23	0.53	8
+1008	bull	Animals	37	25	0.53	12
+1169	ox	Animals	34	27	0.64	6
+1007	cow	Animals	39	29	0.72	35
+1989	calf	Animals	38	23	0.57	12
+1331	sheep	Animals	38	36	0.81	31
+1344	ram	Animals	31	21	0.42	3
+1345	ewe	Animals	28	17	0.29	2
+820	lamb	Animals	34	19	0.39	7
+1348	boar	Animals	34	21	0.42	1
+1351	sow	Animals	26	12	0.19	1
+1337	pig	Animals	41	37	0.88	63
+1502	goat	Animals	38	37	0.86	40
+2475	he-goat	Animals	30	18	0.34	6
+1972	kid	Animals	31	9	0.16	2
+615	horse	Animals	41	40	0.96	38
+936	stallion	Animals	34	19	0.32	3
+938	mare	Animals	32	17	0.32	4
+1647	foal or colt	Animals	34	18	0.40	1
+1862	donkey	Animals	36	34	0.73	20
+890	mule	Animals	29	24	0.51	1
+265	fowl	Animals	29	18	0.40	8
+1511	cock/rooster	Animals	37	22	0.53	25
+1514	hen	Animals	34	21	0.43	13
+1318	chicken	Animals	37	31	0.73	40
+1187	goose	Animals	35	32	0.73	8
+1360	duck	Animals	38	37	0.92	33
+539	nest	Animals	41	33	0.76	19
+937	bird	Animals	41	39	0.92	158
+950	seagull	Animals	22	17	0.45	5
+758	heron	Animals	29	26	0.65	6
+1905	eagle	Animals	37	33	0.82	27
+307	hawk	Animals	38	34	0.85	22
+1185	vulture	Animals	32	27	0.65	14
+1793	bat	Animals	40	32	0.74	29
+882	parrot	Animals	35	30	0.70	19
+913	crow	Animals	37	34	0.81	15
+1853	dove	Animals	37	32	0.77	19
+735	owl	Animals	40	35	0.92	30
+2009	dog	Animals	41	39	0.95	162
+1136	rabbit	Animals	36	32	0.79	26
+1208	cat	Animals	41	40	0.99	43
+309	opossum	Animals	19	16	0.42	6
+2139	mouse or rat	Animals	41	40	0.99	9
+227	fish	Animals	41	40	0.96	154
+213	fin	Animals	33	25	0.57	3
+266	scale	Animals	36	28	0.66	7
+1916	gill	Animals	29	25	0.53	1
+598	shell	Animals	36	30	0.64	13
+1110	shark	Animals	22	18	0.33	10
+957	whale	Animals	24	18	0.36	7
+1910	stingray	Animals	18	14	0.35	7
+1013	freshwater eel	Animals	26	20	0.37	7
+522	wolf	Animals	30	22	0.50	21
+1386	lion	Animals	36	32	0.71	24
+1820	bear	Animals	31	31	0.74	26
+1312	fox	Animals	35	31	0.72	22
+1936	deer	Animals	35	31	0.77	40
+1350	monkey	Animals	37	35	0.79	37
+1290	elephant	Animals	34	33	0.69	31
+1871	camel	Animals	31	25	0.52	17
+620	insect	Animals	34	27	0.63	8
+310	head louse	Animals	41	40	0.98	9
+267	nit	Animals	37	23	0.46	7
+232	flea	Animals	40	31	0.74	22
+1974	centipede	Animals	35	21	0.51	11
+1538	scorpion	Animals	34	29	0.56	25
+1575	cockroach	Animals	37	29	0.58	14
+587	ant	Animals	41	39	0.97	60
+843	spider	Animals	41	34	0.84	54
+1065	spider web	Animals	38	7	0.16	6
+665	bee	Animals	41	30	0.70	44
+1931	beeswax	Animals	34	15	0.29	8
+88	beehive	Animals	36	17	0.36	3
+1517	wasp	Animals	40	36	0.89	14
+1504	fly	Animals	41	36	0.88	51
+95	sandfly or midge or gnat	Animals	31	26	0.66	3
+1509	mosquito	Animals	40	35	0.81	58
+1219	worm	Animals	40	35	0.80	63
+730	snake	Animals	41	38	0.97	125
+206	firefly	Animals	35	20	0.52	4
+1791	butterfly	Animals	41	28	0.66	38
+607	grasshopper	Animals	41	30	0.77	28
+1543	snail	Animals	39	29	0.63	27
+503	frog	Animals	41	39	0.97	48
+632	lizard	Animals	40	38	0.90	21
+1857	crocodile or alligator	Animals	37	32	0.70	26
+112	turtle	Animals	37	32	0.80	31
+1480	body	The body	40	38	0.94	32
+763	skin or hide	The body	41	37	0.89	124
+2259	flesh	The body	41	41	1.00	30
+2648	hair	The body	41	35	0.82	66
+678	beard	The body	40	34	0.78	33
+189	body hair	The body	38	29	0.73	15
+36	pubic hair	The body	38	26	0.72	2
+576	dandruff	The body	37	23	0.51	0
+946	blood	The body	41	41	1.00	154
+525	vein or artery	The body	41	24	0.52	1
+1394	bone	The body	41	38	0.90	156
+801	rib	The body	41	25	0.55	17
+1393	horn	The body	41	40	0.99	105
+1220	tail	The body	41	40	0.96	140
+1291	back	The body	41	38	0.90	87
+805	spine	The body	41	14	0.28	8
+1256	head	The body	41	39	0.92	154
+1604	temples	The body	31	20	0.41	1
+1605	skull	The body	39	14	0.20	9
+1583	brain	The body	41	38	0.93	24
+1560	face	The body	41	38	0.94	39
+123	forehead	The body	41	32	0.79	29
+798	jaw	The body	40	27	0.62	12
+1730	cheek	The body	40	35	0.81	28
+1510	chin	The body	41	31	0.73	34
+1248	eye	The body	41	36	0.83	164
+1173	eyebrow	The body	41	24	0.52	24
+17	eyelid	The body	40	9	0.20	5
+1540	eyelash	The body	41	15	0.39	14
+1655	to blink	The body	41	18	0.41	6
+1247	ear	The body	41	38	0.90	166
+18	earlobe	The body	34	7	0.14	0
+32	earwax	The body	36	11	0.23	0
+1221	nose	The body	41	39	0.94	162
+1178	nostril	The body	40	5	0.10	7
+208	nasal mucus	The body	40	35	0.83	12
+674	mouth	The body	41	39	0.92	151
+73	beak	The body	39	29	0.66	8
+478	lip	The body	41	29	0.65	43
+1205	tongue	The body	41	37	0.88	155
+1380	tooth	The body	41	41	1.00	156
+139	gums	The body	39	24	0.52	3
+1049	molar tooth	The body	39	22	0.52	6
+1333	neck	The body	41	39	0.94	135
+1347	nape of the neck	The body	37	25	0.58	13
+1346	throat	The body	41	38	0.88	20
+1482	shoulder	The body	41	35	0.86	44
+172	shoulderblade	The body	37	17	0.43	2
+1994	collarbone	The body	34	12	0.34	1
+1673	arm	The body	40	38	0.92	52
+1886	armpit	The body	41	31	0.75	22
+981	elbow	The body	40	26	0.68	35
+799	wrist	The body	39	18	0.41	4
+1277	hand	The body	41	40	0.96	147
+1183	palm of the hand	The body	40	16	0.34	19
+1303	finger	The body	41	29	0.69	59
+1781	thumb	The body	40	13	0.21	28
+1258	fingernail	The body	41	33	0.79	56
+72	claw	The body	40	37	0.89	54
+1297	leg	The body	39	38	0.93	89
+471	thigh	The body	41	34	0.75	37
+498	calf of the leg	The body	38	23	0.54	8
+1371	knee	The body	41	36	0.84	121
+1301	foot	The body	41	38	0.93	134
+803	ankle	The body	41	22	0.56	14
+980	heel	The body	41	28	0.65	20
+318	footprint	The body	41	20	0.44	5
+1389	toe	The body	41	19	0.34	26
+1257	wing	The body	41	38	0.92	89
+1201	feather	The body	41	33	0.79	107
+1592	chest	The body	41	37	0.91	41
+1402	breast	The body	41	38	0.95	119
+796	nipple or teat	The body	39	16	0.35	13
+154	udder	The body	37	32	0.77	4
+1838	navel	The body	41	39	0.95	48
+1223	heart	The body	41	39	0.95	144
+688	lung	The body	40	32	0.73	26
+1224	liver	The body	41	40	0.96	115
+489	kidney	The body	41	34	0.73	11
+1744	spleen	The body	34	31	0.66	3
+819	stomach	The body	41	38	0.93	21
+1991	intestines or guts	The body	41	34	0.80	26
+1681	waist	The body	38	33	0.78	8
+1745	hip	The body	41	37	0.85	7
+834	buttocks	The body	41	33	0.74	20
+804	womb	The body	40	25	0.51	3
+797	testicles	The body	41	31	0.69	18
+1222	penis	The body	41	37	0.95	21
+1407	to breathe	The body	41	17	0.37	61
+1028	to yawn	The body	41	19	0.45	19
+162	to hiccough	The body	41	28	0.64	4
+879	to cough	The body	41	26	0.63	26
+1621	to sneeze	The body	41	29	0.73	14
+126	to perspire	The body	41	17	0.34	4
+1440	to spit	The body	41	23	0.52	63
+1278	to vomit	The body	40	29	0.70	70
+1403	to bite	The body	41	31	0.76	123
+319	to lick	The body	41	32	0.74	22
+268	to dribble	The body	37	16	0.35	0
+1585	to sleep	The body	41	30	0.68	127
+1983	to snore	The body	41	21	0.43	12
+1920	to dream	The body	40	20	0.51	21
+1602	to wake up	The body	41	26	0.57	12
+1159	to fart	The body	40	25	0.59	9
+592	to piss	The body	40	24	0.57	19
+676	to shit	The body	41	24	0.54	12
+549	to have sex	The body	40	25	0.59	5
+52	to shiver	The body	41	28	0.65	10
+138	to bathe	The body	41	22	0.54	21
+1152	to beget	The body	33	17	0.32	0
+1090	to be born	The body	41	23	0.53	10
+1123	pregnant	The body	40	19	0.46	11
+1087	to conceive	The body	34	11	0.23	0
+1422	to be alive	The body	41	28	0.66	64
+1494	to die	The body	41	35	0.82	127
+1904	to drown	The body	39	18	0.44	4
+1417	to kill	The body	41	27	0.69	126
+767	corpse	The body	39	29	0.64	8
+1719	to bury	The body	41	28	0.66	20
+1773	grave	The body	41	33	0.76	8
+785	strong	The body	41	30	0.71	13
+1601	weak	The body	40	29	0.64	6
+1364	healthy	The body	40	25	0.51	3
+1847	sick/ill	The body	41	30	0.68	25
+1534	fever	The body	40	29	0.66	5
+1957	goitre/goiter	The body	30	17	0.31	1
+102	cold	The body	40	28	0.67	4
+1109	wound or sore	The body	41	33	0.80	15
+1148	bruise	The body	39	22	0.51	1
+1903	swelling	The body	40	25	0.69	4
+148	itch	The body	39	21	0.61	4
+1584	blister	The body	39	24	0.48	1
+793	boil	The body	39	33	0.80	4
+1808	pus	The body	40	37	0.89	19
+497	scar	The body	38	30	0.64	9
+499	to cure	The body	40	18	0.39	8
+597	physician	The body	40	32	0.69	5
+1372	medicine	The body	41	34	0.81	23
+655	poison	The body	40	35	0.83	9
+1757	tired	The body	39	29	0.70	10
+168	to rest	The body	41	23	0.58	13
+1564	lazy	The body	41	34	0.78	9
+1125	bald	The body	41	28	0.60	4
+320	lame	The body	39	30	0.72	4
+996	deaf	The body	40	23	0.51	10
+1666	mute	The body	38	26	0.60	3
+1653	blind	The body	40	30	0.69	9
+1463	drunk	The body	41	19	0.46	11
+590	naked	The body	40	29	0.64	8
+1336	to eat	Food and drink	41	35	0.84	147
+256	food	Food and drink	40	21	0.53	16
+269	cooked	Food and drink	40	23	0.57	4
+1959	raw	Food and drink	40	34	0.82	17
+178	ripe	Food and drink	41	30	0.67	26
+1958	unripe	Food and drink	37	26	0.72	7
+1728	rotten	Food and drink	41	28	0.60	65
+1401	to drink	Food and drink	41	34	0.82	128
+1533	to be hungry	Food and drink	41	21	0.50	22
+199	famine	Food and drink	36	22	0.47	0
+3474	to be thirsty	Food and drink	41	15	0.41	3
+1421	to suck	Food and drink	41	33	0.80	61
+321	to chew	Food and drink	41	31	0.74	24
+897	to swallow	Food and drink	40	29	0.74	21
+129	to choke	Food and drink	38	22	0.55	2
+1100	to cook	Food and drink	40	28	0.66	35
+792	to boil	Food and drink	41	28	0.69	8
+2146	to roast or fry	Food and drink	41	35	0.85	1
+183	to bake	Food and drink	37	27	0.65	5
+1143	oven	Food and drink	36	28	0.58	7
+1462	pot	Food and drink	41	35	0.82	26
+854	kettle	Food and drink	34	30	0.67	16
+31	pan	Food and drink	39	30	0.72	13
+481	dish	Food and drink	37	37	0.85	1
+480	plate	Food and drink	40	39	0.97	11
+1530	bowl	Food and drink	39	36	0.81	16
+270	jug/pitcher	Food and drink	35	30	0.61	4
+476	cup	Food and drink	40	36	0.83	17
+271	saucer	Food and drink	31	20	0.45	1
+1378	spoon	Food and drink	41	36	0.87	21
+3210	knife(1)	Food and drink	37	34	0.91	0
+1302	fork	Food and drink	36	30	0.71	12
+272	tongs	Food and drink	37	29	0.70	3
+1526	meal	Food and drink	38	21	0.45	2
+1322	breakfast	Food and drink	35	12	0.20	3
+768	lunch	Food and drink	34	16	0.27	0
+1833	dinner	Food and drink	25	7	0.20	1
+1833	supper	Food and drink	30	10	0.19	1
+275	to peel	Food and drink	41	25	0.62	7
+3448	to sieve or to strain	Food and drink	40	30	0.70	1
+1767	to scrape	Food and drink	39	31	0.78	10
+2017	to stir or to mix	Food and drink	41	28	0.69	5
+1368	bread	Food and drink	40	33	0.76	16
+273	dough	Food and drink	36	26	0.60	3
+274	to knead	Food and drink	41	32	0.72	6
+1594	flour	Food and drink	41	38	0.90	7
+1033	to crush or to grind	Food and drink	41	31	0.70	23
+636	mill	Food and drink	32	21	0.46	0
+224	mortar(1)	Food and drink	36	31	0.69	14
+225	pestle	Food and drink	34	16	0.35	17
+634	meat	Food and drink	41	40	0.96	81
+1874	sausage	Food and drink	29	24	0.49	3
+1547	soup	Food and drink	39	36	0.83	8
+924	vegetables	Food and drink	36	27	0.69	6
+832	bean	Food and drink	38	35	0.80	20
+593	potato	Food and drink	38	28	0.77	23
+1507	fruit	Food and drink	39	31	0.67	77
+1966	bunch	Food and drink	34	28	0.66	2
+322	fig	Food and drink	28	24	0.47	5
+920	grape	Food and drink	33	27	0.66	15
+191	nut	Food and drink	33	29	0.68	12
+1154	olive	Food and drink	23	21	0.43	2
+1484	oil	Food and drink	40	34	0.79	13
+323	grease or fat	Food and drink	40	37	0.94	105
+1274	salt	Food and drink	41	40	0.99	95
+1385	pepper	Food and drink	34	25	0.48	21
+919	chili pepper	Food and drink	36	29	0.72	19
+942	honey	Food and drink	40	36	0.87	27
+862	sugar	Food and drink	41	36	0.85	7
+635	milk	Food and drink	41	36	0.88	31
+93	to milk	Food and drink	37	19	0.46	3
+1569	cheese	Food and drink	32	29	0.67	7
+1245	butter	Food and drink	35	28	0.68	5
+731	drink	Food and drink	39	16	0.38	4
+941	mead	Food and drink	16	8	0.12	1
+1524	wine	Food and drink	36	35	0.82	4
+1639	beer	Food and drink	37	36	0.83	6
+404	fermented drink	Food and drink	31	26	0.62	5
+744	egg	Food and drink	41	37	0.85	151
+1556	yolk	Food and drink	38	14	0.30	0
+158	to put on	Clothing and grooming	41	25	0.59	4
+1895	clothing or clothes	Clothing and grooming	40	26	0.60	25
+881	tailor	Clothing and grooming	30	10	0.16	0
+1616	cloth	Clothing and grooming	40	39	0.94	15
+964	wool	Clothing and grooming	33	23	0.49	4
+916	linen	Clothing and grooming	21	17	0.39	0
+1850	cotton	Clothing and grooming	35	28	0.66	19
+1641	silk	Clothing and grooming	32	29	0.69	1
+325	felt	Clothing and grooming	19	17	0.38	0
+580	fur	Clothing and grooming	38	34	0.79	10
+629	leather	Clothing and grooming	39	32	0.77	3
+121	to spin	Clothing and grooming	38	27	0.66	9
+277	spindle	Clothing and grooming	33	24	0.59	1
+133	to weave	Clothing and grooming	37	32	0.78	19
+1787	loom	Clothing and grooming	28	18	0.45	4
+1457	to sew	Clothing and grooming	41	33	0.80	64
+1382	needle(1)	Clothing and grooming	41	39	0.92	45
+278	awl	Clothing and grooming	27	23	0.56	1
+1161	thread	Clothing and grooming	40	37	0.89	23
+157	to dye	Clothing and grooming	34	19	0.47	5
+326	cloak	Clothing and grooming	24	18	0.32	1
+327	poncho	Clothing and grooming	18	16	0.38	0
+1464	ladder	The house	41	33	0.80	15
+474	(woman's) dress	Clothing and grooming	38	28	0.61	13
+603	coat	Clothing and grooming	36	30	0.66	12
+1622	shirt	Clothing and grooming	41	34	0.75	17
+2012	collar	Clothing and grooming	35	27	0.67	2
+1600	skirt	Clothing and grooming	40	37	0.85	15
+328	grass-skirt	Clothing and grooming	9	4	0.10	3
+809	trousers	Clothing and grooming	40	34	0.85	22
+329	sock or stocking	Clothing and grooming	40	32	0.77	2
+1381	shoe	Clothing and grooming	41	36	0.92	24
+585	boot	Clothing and grooming	37	33	0.81	11
+875	shoemaker	Clothing and grooming	26	7	0.09	0
+2130	hat or cap	Clothing and grooming	40	34	0.82	2
+772	belt	Clothing and grooming	40	30	0.77	20
+867	glove	Clothing and grooming	30	12	0.29	15
+1151	veil	Clothing and grooming	24	17	0.32	1
+1851	pocket	Clothing and grooming	38	37	0.91	6
+757	button	Clothing and grooming	38	36	0.86	13
+64	pin	Clothing and grooming	33	28	0.67	4
+917	ornament or adornment	Clothing and grooming	35	26	0.59	2
+1029	jewel	Clothing and grooming	26	17	0.33	1
+1374	ring	Clothing and grooming	39	29	0.54	25
+1754	bracelet	Clothing and grooming	37	19	0.39	7
+1961	necklace	Clothing and grooming	39	30	0.74	23
+1860	bead	Clothing and grooming	38	33	0.77	4
+770	earring	Clothing and grooming	40	22	0.51	23
+3457	headband or headdress	Clothing and grooming	34	20	0.49	0
+68	tattoo	Clothing and grooming	25	15	0.27	4
+332	handkerchief or rag	Clothing and grooming	38	27	0.67	0
+1021	towel	Clothing and grooming	38	29	0.69	4
+1475	comb	Clothing and grooming	40	30	0.68	34
+1821	brush	Clothing and grooming	34	30	0.71	12
+1043	plait/braid	Clothing and grooming	38	26	0.57	3
+151	razor	Clothing and grooming	36	18	0.34	5
+1926	ointment	Clothing and grooming	37	23	0.42	0
+788	soap	Clothing and grooming	41	39	0.94	7
+1171	mirror	Clothing and grooming	39	27	0.66	10
+363	to live	The house	41	32	0.83	11
+1252	house	The house	41	38	0.90	93
+1678	hut	The house	38	29	0.70	5
+403	garden-house	The house	17	10	0.19	0
+1316	tent	The house	32	27	0.63	7
+736	yard or court	The house	36	31	0.72	2
+408	men's house	The house	10	3	0.06	2
+334	cookhouse	The house	32	15	0.26	1
+335	meeting house	The house	24	9	0.28	1
+1450	room	The house	38	33	0.74	3
+1567	door or gate	The house	41	35	0.83	41
+80	doorpost	The house	31	15	0.35	1
+1596	lock	The house	36	28	0.66	13
+1012	latch or door-bolt	The house	30	23	0.45	0
+1472	key	The house	39	26	0.64	18
+1375	window	The house	39	32	0.77	23
+1632	floor	The house	39	32	0.77	5
+933	wall	The house	38	35	0.81	14
+185	fireplace	The house	38	20	0.40	10
+859	stove	The house	31	25	0.55	10
+1305	chimney	The house	28	15	0.31	5
+1663	bed	The house	40	35	0.83	30
+1044	pillow	The house	38	29	0.68	12
+806	blanket	The house	40	32	0.78	10
+1476	chair	The house	41	32	0.68	24
+1775	table	The house	39	36	0.88	17
+2131	lamp or torch	The house	41	39	0.96	0
+1273	candle	The house	38	33	0.80	17
+745	shelf	The house	34	27	0.67	2
+205	trough	The house	34	29	0.66	1
+769	roof	The house	41	22	0.44	25
+279	thatch	The house	29	13	0.32	5
+280	ridgepole	The house	30	18	0.38	1
+829	rafter	The house	37	23	0.54	3
+1132	beam	The house	40	34	0.76	1
+281	post or pole	The house	39	36	0.86	8
+1227	board	The house	39	33	0.79	5
+876	arch	The house	29	23	0.54	2
+877	mason	The house	26	13	0.28	0
+1006	brick	The house	34	29	0.68	4
+1731	mortar(2)	The house	24	22	0.39	0
+901	adobe	The house	20	13	0.33	2
+979	farmer	Agriculture and vegetation	32	14	0.30	4
+212	field	Agriculture and vegetation	40	36	0.84	20
+586	garden	Agriculture and vegetation	32	29	0.65	14
+1541	to cultivate	Agriculture and vegetation	31	17	0.36	4
+1690	fence	Agriculture and vegetation	39	35	0.86	19
+2002	ditch	Agriculture and vegetation	36	29	0.64	1
+1921	to plough/plow	Agriculture and vegetation	33	22	0.44	2
+1794	furrow	Agriculture and vegetation	27	21	0.47	4
+1418	to dig	Agriculture and vegetation	40	31	0.73	68
+1176	spade	Agriculture and vegetation	34	29	0.67	4
+1901	shovel	Agriculture and vegetation	36	35	0.84	6
+284	hoe	Agriculture and vegetation	36	29	0.68	14
+337	fork(2)/pitchfork	Agriculture and vegetation	29	26	0.57	1
+338	rake	Agriculture and vegetation	35	22	0.48	5
+748	to sow	Agriculture and vegetation	38	30	0.71	10
+714	seed	Agriculture and vegetation	41	34	0.85	111
+190	to mow	Agriculture and vegetation	34	22	0.51	2
+2132	sickle or scythe	Agriculture and vegetation	33	27	0.63	2
+285	to thresh	Agriculture and vegetation	33	22	0.54	1
+223	threshing-floor	Agriculture and vegetation	27	13	0.31	0
+3541	harvest	Agriculture and vegetation	34	19	0.37	0
+605	grain	Agriculture and vegetation	30	24	0.53	5
+1077	wheat	Agriculture and vegetation	35	30	0.71	17
+932	barley	Agriculture and vegetation	28	26	0.57	9
+23	rye	Agriculture and vegetation	17	14	0.29	2
+60	oats	Agriculture and vegetation	21	18	0.43	2
+506	maize/corn	Agriculture and vegetation	38	33	0.72	48
+926	rice	Agriculture and vegetation	36	36	0.86	18
+606	grass	Agriculture and vegetation	40	38	0.93	78
+342	hay	Agriculture and vegetation	33	26	0.56	2
+653	plant	Agriculture and vegetation	34	21	0.44	6
+1486	to plant	Agriculture and vegetation	39	27	0.57	18
+670	root	Agriculture and vegetation	41	39	0.92	134
+3223	branch	Agriculture and vegetation	41	38	0.92	0
+628	leaf	Agriculture and vegetation	41	39	0.94	152
+239	flower	Agriculture and vegetation	41	38	0.90	98
+906	tree	Agriculture and vegetation	41	37	0.92	159
+644	oak	Agriculture and vegetation	22	19	0.46	6
+1950	beech	Agriculture and vegetation	13	10	0.16	2
+1855	birch	Agriculture and vegetation	18	16	0.39	3
+1740	pine	Agriculture and vegetation	28	22	0.59	8
+1915	fir	Agriculture and vegetation	18	16	0.36	2
+968	acorn	Agriculture and vegetation	17	10	0.17	7
+343	vine	Agriculture and vegetation	33	20	0.45	10
+974	tobacco	Agriculture and vegetation	40	36	0.87	32
+1689	to smoke	Agriculture and vegetation	40	22	0.53	10
+1124	pipe	Agriculture and vegetation	36	31	0.70	20
+241	tree stump	Agriculture and vegetation	39	25	0.53	7
+344	tree trunk	Agriculture and vegetation	40	25	0.61	1
+409	forked branch	Agriculture and vegetation	32	17	0.38	1
+1204	bark	Agriculture and vegetation	40	32	0.79	96
+345	sap	Agriculture and vegetation	39	26	0.56	3
+1181	palm tree	Agriculture and vegetation	29	28	0.64	8
+970	coconut	Agriculture and vegetation	31	20	0.48	15
+1126	citrus fruit	Agriculture and vegetation	28	18	0.41	1
+868	banana	Agriculture and vegetation	36	34	0.77	43
+346	banyan	Agriculture and vegetation	15	12	0.23	3
+159	sweet potato	Agriculture and vegetation	27	19	0.51	19
+410	yam	Agriculture and vegetation	22	14	0.26	20
+925	cassava/manioc	Agriculture and vegetation	27	22	0.46	23
+411	gourd	Agriculture and vegetation	31	27	0.61	14
+864	pumpkin or squash	Agriculture and vegetation	38	33	0.75	23
+1927	bamboo	Agriculture and vegetation	33	32	0.72	29
+146	sugar cane	Agriculture and vegetation	31	21	0.50	24
+348	fish poison	Agriculture and vegetation	16	10	0.24	1
+33	nettle	Agriculture and vegetation	28	21	0.42	1
+641	mushroom	Agriculture and vegetation	40	32	0.80	25
+813	to do	Basic actions and technology	38	33	0.76	18
+984	work	Basic actions and technology	41	33	0.78	13
+2004	to bend	Basic actions and technology	41	26	0.63	1
+1470	to fold	Basic actions and technology	41	27	0.64	4
+1917	to tie	Basic actions and technology	41	34	0.81	73
+352	to untie	Basic actions and technology	41	22	0.55	8
+1627	chain	Basic actions and technology	38	33	0.72	16
+1218	rope	Basic actions and technology	41	39	0.98	85
+760	knot	Basic actions and technology	39	35	0.82	9
+2133	to strike or hit or beat	Basic actions and technology	41	35	0.83	7
+354	to pound	Basic actions and technology	39	26	0.57	10
+1432	to cut	Basic actions and technology	41	33	0.79	68
+355	to cut down	Basic actions and technology	38	24	0.57	11
+155	to chop	Basic actions and technology	39	27	0.66	6
+3189	to stab	Basic actions and technology	40	29	0.66	0
+1352	knife(2)	Basic actions and technology	41	37	0.92	53
+356	scissors or shears	Basic actions and technology	39	30	0.71	18
+677	axe/ax	Basic actions and technology	41	39	0.95	45
+290	adze	Basic actions and technology	26	21	0.43	3
+680	to break	Basic actions and technology	41	22	0.52	9
+3190	broken	Basic actions and technology	40	18	0.33	0
+1437	to split	Basic actions and technology	41	25	0.63	49
+1735	to tear	Basic actions and technology	41	30	0.66	10
+1002	statue	Basic actions and technology	25	16	0.33	5
+291	to skin	Basic actions and technology	40	21	0.47	3
+1449	to rub	Basic actions and technology	41	30	0.68	44
+214	to stretch	Basic actions and technology	40	21	0.46	6
+1455	to pull	Basic actions and technology	41	34	0.81	65
+38	to spread out	Basic actions and technology	41	21	0.51	5
+357	to hang up	Basic actions and technology	41	28	0.58	3
+1913	to press	Basic actions and technology	38	27	0.61	8
+1414	to squeeze	Basic actions and technology	41	31	0.76	49
+1487	to pour	Basic actions and technology	41	32	0.79	13
+1453	to wash	Basic actions and technology	41	33	0.79	65
+230	to sweep	Basic actions and technology	41	31	0.77	16
+245	broom	Basic actions and technology	38	19	0.35	24
+1361	tool	Basic actions and technology	37	21	0.47	3
+1042	carpenter	Basic actions and technology	35	19	0.47	0
+1840	to build	Basic actions and technology	41	27	0.67	7
+1501	to bore	Basic actions and technology	39	27	0.60	5
+46	to hollow out	Basic actions and technology	40	22	0.55	2
+1948	saw	Basic actions and technology	37	30	0.66	17
+1481	hammer	Basic actions and technology	39	34	0.84	20
+502	nail	Basic actions and technology	40	35	0.82	18
+1069	glue	Basic actions and technology	38	33	0.77	2
+1001	blacksmith	Basic actions and technology	35	15	0.32	2
+288	to forge	Basic actions and technology	26	14	0.34	1
+1648	anvil	Basic actions and technology	25	14	0.31	2
+211	to cast	Basic actions and technology	24	14	0.31	0
+1369	gold	Basic actions and technology	37	34	0.79	20
+759	silver	Basic actions and technology	36	30	0.70	13
+1825	copper	Basic actions and technology	34	30	0.70	6
+621	iron	Basic actions and technology	38	38	0.90	25
+627	lead	Basic actions and technology	35	33	0.79	0
+3217	tin or tinplate	Basic actions and technology	29	27	0.60	0
+359	potter	Basic actions and technology	30	7	0.14	1
+289	to mould/mold	Basic actions and technology	31	20	0.54	2
+1399	clay	Basic actions and technology	39	30	0.73	9
+604	glass	Basic actions and technology	38	34	0.84	12
+3294	to weave or plait/braid	Basic actions and technology	40	30	0.75	2
+1539	basket	Basic actions and technology	40	38	0.90	30
+195	mat	Basic actions and technology	33	28	0.53	25
+292	rug	Basic actions and technology	29	25	0.52	4
+293	netbag	Basic actions and technology	21	16	0.39	11
+1971	fan	Basic actions and technology	34	19	0.44	10
+360	to fan	Basic actions and technology	34	20	0.45	3
+228	to carve	Basic actions and technology	37	27	0.63	2
+914	sculptor	Basic actions and technology	24	3	0.07	2
+1979	chisel	Basic actions and technology	33	27	0.61	11
+647	paint	Basic actions and technology	40	36	0.91	2
+2001	to paint	Basic actions and technology	40	23	0.55	2
+765	to move	Motion	40	21	0.48	5
+	to turn	Motion	40	23	0.48	0
+1444	to turn around	Motion	41	17	0.39	22
+1113	to wrap	Motion	40	27	0.67	4
+827	to roll	Motion	41	23	0.47	6
+2866	to drop	Motion	38	17	0.43	5
+3199	to twist	Motion	41	29	0.70	2
+568	to rise	Motion	41	29	0.68	3
+501	to raise or lift	Motion	41	22	0.46	13
+1280	to fall	Motion	41	30	0.61	75
+2253	to drip	Motion	39	23	0.56	4
+1456	to throw	Motion	41	32	0.76	69
+702	to catch	Motion	41	31	0.70	11
+1909	to shake	Motion	41	28	0.66	8
+2003	to flow	Motion	39	26	0.65	51
+1088	to sink	Motion	41	27	0.61	3
+1574	to float	Motion	40	24	0.57	48
+1439	to swim	Motion	41	26	0.59	97
+119	to dive	Motion	35	23	0.53	4
+365	to splash	Motion	38	20	0.46	1
+787	to sail	Motion	20	6	0.05	3
+1441	to fly	Motion	41	33	0.78	113
+175	to blow	Motion	40	29	0.69	49
+3456	to crawl	Motion	40	27	0.71	3
+66	to kneel	Motion	38	10	0.16	9
+296	to crouch	Motion	38	23	0.51	6
+1324	to slide or slip	Motion	39	30	0.78	11
+1829	to jump	Motion	41	31	0.70	21
+1135	to kick	Motion	40	29	0.72	10
+1879	to dance	Motion	41	28	0.69	32
+1443	to walk	Motion	40	28	0.65	109
+366	to limp	Motion	39	18	0.38	3
+1519	to run	Motion	41	30	0.73	42
+695	to go	Motion	41	37	0.86	56
+705	to go up	Motion	39	24	0.62	14
+1102	to climb	Motion	39	28	0.68	20
+2014	to go down	Motion	41	24	0.57	9
+1107	to go out	Motion	40	20	0.48	13
+1446	to come	Motion	41	34	0.81	134
+581	to come back	Motion	41	26	0.67	15
+1752	to leave	Motion	41	28	0.68	15
+485	to disappear	Motion	40	28	0.65	3
+956	to flee	Motion	41	26	0.57	2
+1085	to follow	Motion	39	25	0.58	10
+1047	to pursue	Motion	40	22	0.48	5
+1387	to arrive	Motion	41	29	0.64	17
+1778	to approach	Motion	38	13	0.28	2
+749	to enter	Motion	41	25	0.65	18
+700	to carry	Motion	40	35	0.88	23
+412	to carry in hand	Motion	28	19	0.55	2
+413	to carry on shoulder	Motion	32	20	0.57	3
+414	to carry on head	Motion	24	12	0.29	2
+415	to carry under the arm	Motion	25	13	0.36	2
+692	to bring	Motion	40	21	0.50	15
+1127	to send	Motion	40	24	0.55	14
+43	to lead	Motion	38	21	0.44	7
+741	to drive	Motion	34	21	0.46	2
+367	to ride	Motion	34	23	0.59	4
+1452	to push	Motion	41	29	0.71	66
+667	road	Motion	40	38	0.91	68
+2252	path	Motion	41	37	0.92	57
+1011	bridge	Motion	40	37	0.86	16
+122	cart or wagon	Motion	33	30	0.70	13
+710	wheel	Motion	38	32	0.76	15
+1769	axle	Motion	28	24	0.54	2
+14	yoke	Motion	29	25	0.54	2
+740	ship	Motion	34	30	0.67	4
+1844	boat	Motion	38	34	0.84	25
+1970	canoe	Motion	30	26	0.61	25
+416	outrigger	Motion	16	10	0.23	0
+1664	raft	Motion	28	22	0.54	6
+3137	oar	Motion	31	24	0.57	6
+234	paddle	Motion	30	23	0.52	10
+1849	to row	Motion	33	21	0.54	4
+108	rudder	Motion	27	20	0.45	2
+184	mast	Motion	24	17	0.30	1
+786	sail	Motion	25	21	0.43	2
+1870	anchor	Motion	25	21	0.42	11
+610	port	Motion	26	18	0.41	1
+1922	to land	Motion	32	15	0.38	0
+773	to have	Possession	32	27	0.65	8
+684	to own	Possession	32	22	0.57	2
+1749	to take	Possession	41	33	0.79	28
+855	to grasp	Possession	38	29	0.70	10
+1448	to hold	Possession	40	31	0.70	44
+694	to get	Possession	39	30	0.77	13
+1477	to keep	Possession	37	22	0.53	5
+738	thing	Possession	40	33	0.82	15
+1447	to give	Possession	41	34	0.81	130
+85	to give back	Possession	40	14	0.38	0
+1997	to preserve	Possession	38	22	0.56	1
+2008	to rescue	Possession	37	23	0.56	0
+681	to destroy	Possession	38	20	0.41	4
+44	to injure	Possession	39	18	0.34	1
+1468	to look for	Possession	41	31	0.75	22
+719	to find	Possession	41	31	0.72	15
+3072	to lose	Possession	39	21	0.45	2
+1095	to let go	Possession	39	24	0.60	3
+1559	money	Possession	41	39	0.95	15
+1867	coin	Possession	39	28	0.73	2
+712	rich	Possession	37	26	0.56	8
+1674	poor	Possession	39	33	0.81	11
+1934	beggar	Possession	37	13	0.36	1
+1774	stingy	Possession	38	29	0.67	0
+582	to lend	Possession	38	20	0.44	4
+1823	to borrow	Possession	40	21	0.48	5
+369	to owe	Possession	34	17	0.38	1
+1914	debt	Possession	37	31	0.67	1
+718	to pay	Possession	40	27	0.62	7
+1081	bill	Possession	29	21	0.47	0
+873	tax	Possession	35	29	0.65	1
+856	to hire	Possession	29	17	0.41	0
+1122	wages	Possession	39	26	0.54	1
+733	to earn	Possession	34	17	0.44	0
+1869	to buy	Possession	41	29	0.69	32
+1571	to sell	Possession	40	28	0.76	20
+2135	to trade or barter	Possession	39	23	0.59	3
+1082	merchant	Possession	36	10	0.14	0
+633	market	Possession	37	32	0.67	9
+752	shop/store	Possession	39	32	0.78	1
+657	price	Possession	38	30	0.74	5
+1426	expensive	Possession	41	25	0.59	3
+1887	cheap	Possession	39	24	0.54	3
+884	to share	Possession	41	26	0.62	1
+1098	to weigh	Possession	35	21	0.50	1
+1685	after	Spatial relations	40	27	0.64	10
+1686	behind	Spatial relations	41	25	0.61	11
+1816	beside	Spatial relations	40	24	0.60	4
+1326	down	Spatial relations	41	25	0.64	9
+1882	before	Spatial relations	37	25	0.57	10
+1883	in front of	Spatial relations	40	21	0.51	10
+1606	inside	Spatial relations	41	26	0.69	23
+762	outside	Spatial relations	41	23	0.58	18
+1485	under	Spatial relations	39	27	0.65	32
+1591	up	Spatial relations	40	26	0.73	11
+723	place	Spatial relations	40	38	0.93	7
+998	to put	Spatial relations	40	34	0.86	15
+1416	to sit	Spatial relations	41	33	0.79	123
+215	to lie down	Spatial relations	41	28	0.76	50
+1442	to stand	Spatial relations	41	31	0.74	122
+987	to remain	Spatial relations	41	35	0.82	13
+838	remains	Spatial relations	35	21	0.53	0
+7	to gather	Spatial relations	41	28	0.66	11
+371	to pick up	Spatial relations	41	24	0.60	8
+1576	to pile up	Spatial relations	39	18	0.43	4
+1743	to join	Spatial relations	38	24	0.60	4
+1359	to separate	Spatial relations	41	27	0.61	6
+1119	to divide	Spatial relations	39	27	0.64	7
+1156	to open	Spatial relations	41	28	0.67	25
+1046	to shut	Spatial relations	41	28	0.72	13
+761	to cover	Spatial relations	40	27	0.61	13
+602	to hide	Spatial relations	41	33	0.80	14
+1265	high	Spatial relations	41	29	0.66	9
+721	low	Spatial relations	40	29	0.72	2
+1753	top	Spatial relations	41	34	0.78	5
+690	bottom	Spatial relations	40	33	0.75	6
+742	end(1)	Spatial relations	40	33	0.74	1
+372	pointed	Spatial relations	40	24	0.68	2
+863	edge	Spatial relations	40	37	0.88	6
+682	side	Spatial relations	41	36	0.83	2
+1093	middle	Spatial relations	41	33	0.78	8
+1019	right(1)	Spatial relations	41	31	0.71	69
+244	left	Spatial relations	41	33	0.74	67
+1942	near	Spatial relations	41	32	0.69	84
+1406	far	Spatial relations	41	36	0.90	88
+1877	east	Spatial relations	38	24	0.51	8
+1817	west	Spatial relations	38	24	0.54	9
+1598	north	Spatial relations	36	22	0.50	6
+1595	south	Spatial relations	36	24	0.54	6
+479	to grow	Spatial relations	41	29	0.73	24
+1506	to measure	Spatial relations	39	26	0.59	4
+81	fathom	Spatial relations	22	20	0.45	1
+1202	big	Spatial relations	41	39	0.95	143
+1246	small	Spatial relations	41	37	0.89	138
+1203	long	Spatial relations	41	34	0.79	127
+711	tall	Spatial relations	41	34	0.79	14
+1645	short	Spatial relations	40	32	0.68	81
+1243	wide	Spatial relations	41	31	0.75	63
+1267	narrow	Spatial relations	40	30	0.66	60
+1244	thick	Spatial relations	41	33	0.82	69
+2249	thin	Spatial relations	41	31	0.70	9
+1593	deep	Spatial relations	41	33	0.77	23
+193	shallow	Spatial relations	37	24	0.59	12
+1633	flat	Spatial relations	40	28	0.63	14
+1404	straight	Spatial relations	40	29	0.71	56
+297	crooked	Spatial relations	41	29	0.70	10
+1071	hook	Spatial relations	38	32	0.79	9
+192	corner	Spatial relations	40	38	0.93	3
+1367	cross	Spatial relations	38	28	0.61	2
+850	square	Spatial relations	32	20	0.46	7
+1395	round	Spatial relations	41	29	0.61	83
+1467	circle	Spatial relations	39	32	0.74	5
+1845	ball	Spatial relations	39	36	0.86	17
+1048	line	Spatial relations	35	34	0.77	2
+1667	hole	Spatial relations	41	40	0.96	30
+1558	similar	Spatial relations	39	26	0.58	7
+1264	to change	Spatial relations	39	25	0.54	1
+1294	zero	Quantity	29	27	0.60	1
+1493	one	Quantity	41	39	0.92	148
+1498	two	Quantity	41	39	0.94	148
+492	three	Quantity	41	39	0.94	110
+1500	four	Quantity	41	38	0.90	99
+493	five	Quantity	41	38	0.90	94
+1703	six	Quantity	40	38	0.90	52
+1704	seven	Quantity	40	38	0.90	51
+1705	eight	Quantity	40	37	0.85	52
+1483	nine	Quantity	40	37	0.85	49
+1515	ten	Quantity	40	37	0.89	53
+1706	eleven	Quantity	40	12	0.28	18
+1707	twelve	Quantity	40	11	0.26	19
+1709	fifteen	Quantity	40	7	0.19	13
+1710	twenty	Quantity	40	19	0.45	39
+1634	a hundred	Quantity	40	34	0.84	41
+1843	a thousand	Quantity	40	35	0.84	21
+1420	to count	Quantity	40	28	0.67	61
+98	all	Quantity	41	34	0.85	99
+1198	many	Quantity	41	36	0.93	114
+1992	more	Quantity	37	28	0.67	1
+1242	few	Quantity	40	30	0.73	51
+1881	enough	Quantity	39	30	0.72	7
+1241	some	Quantity	38	25	0.65	38
+2023	crowd	Quantity	37	22	0.47	2
+1429	full	Quantity	41	32	0.74	95
+1624	empty	Quantity	39	33	0.74	19
+779	part	Quantity	38	29	0.74	2
+816	half	Quantity	39	27	0.69	14
+1580	only	Quantity	41	31	0.78	9
+728	first	Quantity	41	18	0.41	4
+1529	last	Quantity	40	20	0.49	4
+1384	second	Quantity	36	10	0.21	1
+1888	pair	Quantity	39	30	0.66	2
+1546	twice/two times	Quantity	38	3	0.04	1
+1859	third	Quantity	35	6	0.11	1
+417	three times	Quantity	35	3	0.03	0
+892	time	Time	40	38	0.94	3
+1789	age	Time	34	26	0.66	4
+1231	new	Time	41	34	0.79	128
+1207	young	Time	40	32	0.70	24
+1229	old	Time	41	36	0.84	71
+672	early	Time	38	28	0.67	10
+477	late	Time	36	26	0.54	10
+1376	now	Time	41	33	0.78	23
+1963	immediately	Time	41	23	0.53	2
+1631	fast	Time	40	31	0.72	15
+701	slow	Time	41	30	0.74	15
+754	to hurry	Time	39	26	0.56	1
+425	to be late	Time	38	17	0.33	2
+1806	to begin	Time	39	26	0.60	3
+1186	to last	Time	30	18	0.34	1
+743	end(2)	Time	38	24	0.48	1
+1766	to finish	Time	40	22	0.53	16
+1928	to cease	Time	38	23	0.62	6
+790	ready	Time	38	29	0.64	2
+1676	always	Time	40	24	0.58	4
+1852	often	Time	39	25	0.62	3
+1544	sometimes	Time	38	11	0.20	2
+703	soon	Time	38	24	0.52	1
+418	for a long time	Time	35	22	0.56	4
+1656	never	Time	37	16	0.32	3
+204	again	Time	40	32	0.77	7
+1260	day(1)	Time	41	37	0.89	8
+1233	night	Time	41	39	0.94	138
+729	dawn	Time	41	18	0.45	12
+1339	morning	Time	38	25	0.61	34
+12	midday	Time	40	12	0.31	18
+1807	afternoon	Time	38	18	0.52	10
+1629	evening	Time	39	30	0.77	20
+1283	today	Time	41	24	0.59	34
+1329	tomorrow	Time	41	31	0.76	42
+1179	day after tomorrow	Time	40	10	0.27	11
+1174	yesterday	Time	41	35	0.83	53
+1180	day before yesterday	Time	39	7	0.12	8
+1353	hour	Time	40	36	0.83	2
+1323	clock	Time	39	35	0.82	16
+1469	week	Time	40	37	0.91	9
+1699	Sunday	Time	39	22	0.50	1
+1697	Monday	Time	39	20	0.48	1
+1695	Tuesday	Time	38	20	0.44	1
+1694	Wednesday	Time	38	19	0.43	1
+1693	Thursday	Time	38	22	0.53	1
+1692	Friday	Time	38	23	0.53	1
+1700	Saturday	Time	38	24	0.57	2
+1370	month	Time	39	37	0.93	15
+1226	year	Time	41	39	0.95	79
+1471	winter	Time	37	24	0.56	10
+1537	spring(2)	Time	34	20	0.54	7
+1342	summer	Time	36	25	0.62	13
+1276	autumn/fall	Time	33	21	0.49	9
+691	season	Time	31	21	0.54	1
+1587	to smell(1)	Sense perception	37	19	0.44	6
+380	wrinkled	Sense perception	39	12	0.24	2
+375	to sniff	Sense perception	40	18	0.39	1
+1586	to smell(2)	Sense perception	41	20	0.46	39
+376	fragrant	Sense perception	39	15	0.32	1
+42	stinking	Sense perception	39	19	0.45	10
+21	to taste	Sense perception	36	16	0.40	10
+717	sweet	Sense perception	41	32	0.75	40
+1091	salty	Sense perception	39	22	0.58	15
+887	bitter	Sense perception	41	32	0.83	34
+1906	sour	Sense perception	40	31	0.77	30
+70	brackish	Sense perception	25	11	0.26	0
+1408	to hear	Sense perception	41	34	0.80	120
+1608	to listen	Sense perception	41	24	0.56	12
+1811	sound or noise	Sense perception	40	33	0.85	5
+377	loud	Sense perception	40	24	0.60	6
+1314	quiet	Sense perception	39	30	0.68	6
+1409	to see	Sense perception	41	35	0.81	136
+1819	to look	Sense perception	41	33	0.77	26
+1039	to show	Sense perception	41	18	0.38	7
+708	to shine	Sense perception	39	23	0.53	10
+679	bright	Sense perception	39	25	0.58	5
+1613	colour/color	Sense perception	34	31	0.75	3
+250	light(2)	Sense perception	35	20	0.46	3
+706	dark	Sense perception	38	27	0.60	25
+1335	white	Sense perception	41	33	0.74	140
+163	black	Sense perception	41	32	0.74	142
+156	red	Sense perception	41	33	0.80	132
+837	blue	Sense perception	41	34	0.77	19
+1425	green	Sense perception	41	27	0.60	105
+1424	yellow	Sense perception	41	32	0.70	115
+1892	to touch	Sense perception	39	29	0.66	14
+378	to pinch	Sense perception	41	28	0.61	5
+1079	to feel	Sense perception	40	30	0.70	2
+1884	hard	Sense perception	41	33	0.82	31
+1856	soft	Sense perception	41	32	0.74	25
+1923	rough(1)	Sense perception	38	25	0.55	10
+1234	smooth	Sense perception	41	32	0.72	53
+1396	sharp	Sense perception	40	30	0.73	66
+379	blunt	Sense perception	36	25	0.57	47
+1210	heavy	Sense perception	41	33	0.80	93
+1052	light(1)	Sense perception	40	26	0.53	29
+1726	wet	Sense perception	41	32	0.73	76
+1398	dry	Sense perception	41	28	0.67	124
+1286	hot	Sense perception	41	31	0.75	72
+1232	warm	Sense perception	39	30	0.68	44
+1287	cold	Sense perception	41	32	0.80	122
+704	clean	Sense perception	39	27	0.61	13
+1230	dirty	Sense perception	41	25	0.62	63
+811	soul or spirit	Emotions and values	41	35	0.82	15
+1572	surprised or astonished	Emotions and values	38	21	0.55	3
+720	good luck	Emotions and values	36	22	0.41	0
+56	bad luck	Emotions and values	30	13	0.28	0
+1495	happy	Emotions and values	41	23	0.52	7
+1355	to laugh	Emotions and values	41	33	0.85	85
+1451	to smile	Emotions and values	40	17	0.38	5
+1413	to play	Emotions and values	41	29	0.72	62
+923	to love	Emotions and values	41	29	0.69	21
+578	to kiss	Emotions and values	40	24	0.61	4
+928	to embrace	Emotions and values	40	26	0.62	10
+1783	pain	Emotions and values	41	32	0.74	8
+1668	grief	Emotions and values	39	22	0.54	1
+1000	anxiety	Emotions and values	38	18	0.40	0
+1875	to regret or be sorry	Emotions and values	39	22	0.51	4
+1141	pity	Emotions and values	34	16	0.41	0
+1839	to cry	Emotions and values	41	33	0.79	57
+1651	tear	Emotions and values	40	25	0.57	18
+716	to groan	Emotions and values	39	25	0.63	2
+1607	to hate	Emotions and values	40	21	0.47	7
+82	anger	Emotions and values	40	28	0.64	2
+40	envy or jealousy	Emotions and values	38	24	0.48	1
+1776	shame	Emotions and values	38	27	0.61	8
+174	proud	Emotions and values	35	19	0.43	1
+1779	to dare	Emotions and values	30	18	0.44	0
+3	brave	Emotions and values	40	24	0.58	4
+781	fear	Emotions and values	38	25	0.55	8
+1810	danger	Emotions and values	36	26	0.59	0
+1784	to want	Emotions and values	41	31	0.74	19
+1750	to choose	Emotions and values	40	29	0.72	16
+3212	to hope	Emotions and values	35	18	0.47	1
+100	faithful	Emotions and values	29	10	0.19	0
+1657	true	Emotions and values	41	31	0.76	13
+601	to lie(2)	Emotions and values	41	20	0.45	13
+13	deceit	Emotions and values	35	19	0.45	0
+1528	to forgive	Emotions and values	36	16	0.41	3
+1035	good	Emotions and values	41	37	0.94	137
+1292	bad	Emotions and values	41	32	0.77	88
+1725	right(2)	Emotions and values	40	32	0.75	49
+1390	wrong	Emotions and values	38	19	0.33	9
+134	fault	Emotions and values	33	27	0.57	2
+1293	mistake	Emotions and values	38	19	0.38	1
+381	blame	Emotions and values	33	24	0.56	1
+1687	praise	Emotions and values	33	17	0.38	0
+1427	beautiful	Emotions and values	41	28	0.65	12
+1548	ugly	Emotions and values	41	22	0.45	9
+2018	greedy	Emotions and values	32	19	0.49	2
+1310	clever	Emotions and values	40	27	0.61	1
+1562	mind	Cognition	37	30	0.64	1
+1415	to think(1)	Cognition	39	23	0.58	16
+1513	to think(2)	Cognition	37	25	0.52	0
+1890	to believe	Cognition	40	30	0.72	4
+1536	to understand	Cognition	41	22	0.51	7
+1410	to know	Cognition	41	33	0.76	58
+1932	to guess	Cognition	35	21	0.49	0
+117	to imitate	Cognition	40	23	0.57	2
+1521	to seem	Cognition	32	16	0.38	1
+1609	idea	Cognition	37	24	0.53	1
+698	wise	Cognition	38	21	0.46	1
+1518	stupid	Cognition	38	34	0.80	6
+1899	mad	Cognition	39	28	0.73	4
+504	to learn	Cognition	41	25	0.61	19
+1929	to study	Cognition	38	20	0.44	0
+709	to teach	Cognition	41	22	0.51	10
+753	pupil	Cognition	38	12	0.18	0
+1038	teacher	Cognition	41	25	0.61	4
+673	school	Cognition	41	30	0.69	2
+707	to remember	Cognition	40	16	0.38	11
+1523	to forget	Cognition	41	21	0.48	22
+989	clear	Cognition	33	21	0.48	1
+1764	obscure	Cognition	30	12	0.23	0
+1121	secret	Cognition	35	19	0.41	0
+509	certain	Cognition	35	22	0.49	0
+1626	to explain	Cognition	38	19	0.45	2
+1162	intention	Cognition	32	20	0.49	0
+860	cause	Cognition	31	24	0.54	1
+1308	doubt	Cognition	31	18	0.38	0
+1841	to suspect	Cognition	31	14	0.32	0
+1902	to betray	Cognition	35	15	0.39	1
+643	need or necessity	Cognition	35	19	0.49	1
+686	easy	Cognition	39	24	0.49	9
+584	difficult	Cognition	40	29	0.67	10
+1812	to try	Cognition	40	23	0.60	5
+488	manner	Cognition	31	29	0.62	0
+1577	and	Cognition	35	35	0.82	41
+1157	because	Cognition	40	27	0.66	38
+1459	if	Cognition	39	35	0.80	38
+1014	or	Cognition	37	34	0.84	3
+1268	yes	Cognition	39	37	0.85	20
+1269	no	Cognition	38	36	0.83	30
+1239	how?	Cognition	41	26	0.59	52
+3450	how many?	Cognition	41	25	0.62	0
+531	how much?	Cognition	41	24	0.55	4
+1236	what?	Cognition	41	35	0.84	114
+1238	when?	Cognition	41	26	0.57	54
+1237	where?	Cognition	41	27	0.54	66
+727	which?	Cognition	41	28	0.71	9
+1235	who?	Cognition	41	35	0.88	120
+1270	why?	Cognition	41	17	0.45	17
+1363	voice	Speech and language	41	38	0.90	12
+1261	to sing	Speech and language	41	25	0.58	77
+715	to shout	Speech and language	41	30	0.76	15
+55	to whisper	Speech and language	39	18	0.48	4
+128	to mumble	Speech and language	32	19	0.39	0
+1025	to whistle	Speech and language	41	25	0.64	12
+298	to shriek	Speech and language	35	21	0.50	0
+526	to howl	Speech and language	39	26	0.65	0
+1623	to speak or talk	Speech and language	41	25	0.62	42
+1866	to stutter or stammer	Speech and language	37	20	0.43	2
+1458	to say	Speech and language	41	37	0.90	101
+1711	to tell	Speech and language	41	25	0.61	13
+1115	speech	Speech and language	34	21	0.50	3
+48	to be silent	Speech and language	38	17	0.39	4
+1307	language	Speech and language	40	32	0.78	16
+1599	word	Speech and language	38	34	0.79	14
+1405	name	Speech and language	41	38	0.90	137
+1309	to ask(1)	Speech and language	41	30	0.72	19
+1275	to answer	Speech and language	41	22	0.56	14
+2022	to admit	Speech and language	33	12	0.24	0
+755	to deny	Speech and language	33	20	0.40	1
+1828	to ask(2)	Speech and language	41	32	0.80	11
+1675	to promise	Speech and language	36	13	0.24	1
+49	to refuse	Speech and language	37	15	0.27	5
+83	to forbid	Speech and language	35	19	0.40	1
+299	to scold	Speech and language	39	26	0.70	3
+1084	to call(1)	Speech and language	40	27	0.59	19
+180	to call(2)	Speech and language	40	21	0.44	2
+9	to announce	Speech and language	38	16	0.33	0
+1192	to threaten	Speech and language	40	18	0.48	2
+101	to boast	Speech and language	36	14	0.35	1
+1672	to write	Speech and language	41	31	0.71	13
+724	to read	Speech and language	40	27	0.63	6
+648	paper	Speech and language	41	39	0.92	9
+794	pen	Speech and language	37	30	0.62	13
+963	book	Speech and language	41	38	0.88	15
+1045	poet	Speech and language	25	10	0.16	0
+777	flute	Speech and language	35	30	0.60	17
+908	drum	Speech and language	35	33	0.77	28
+2136	horn or trumpet	Speech and language	31	29	0.68	1
+300	rattle	Speech and language	27	20	0.46	5
+1300	country	Social and political relations	37	31	0.69	6
+89	native country	Social and political relations	29	7	0.11	0
+1391	town	Social and political relations	39	34	0.82	7
+930	village	Social and political relations	40	35	0.80	33
+1010	boundary	Social and political relations	37	28	0.65	2
+789	people	Social and political relations	38	25	0.52	14
+302	clan	Social and political relations	37	29	0.62	4
+301	chieftain	Social and political relations	37	26	0.72	18
+1296	walking stick	Social and political relations	41	32	0.75	7
+1846	to rule or govern	Social and political relations	32	12	0.22	2
+1508	king	Social and political relations	36	32	0.71	11
+1306	queen	Social and political relations	30	13	0.30	5
+482	noble	Social and political relations	19	9	0.10	2
+1032	citizen	Social and political relations	24	10	0.24	0
+383	master	Social and political relations	33	27	0.65	1
+812	slave	Social and political relations	31	23	0.42	9
+255	servant	Social and political relations	36	22	0.53	4
+384	freeman	Social and political relations	21	7	0.23	1
+1998	to command or order	Social and political relations	37	20	0.46	6
+1635	to obey	Social and political relations	35	14	0.42	3
+1003	to permit	Social and political relations	38	20	0.46	0
+1325	friend	Social and political relations	41	34	0.84	24
+1358	enemy	Social and political relations	39	28	0.71	12
+1332	neighbour	Social and political relations	37	21	0.44	2
+791	stranger	Social and political relations	37	18	0.40	5
+1782	guest	Social and political relations	35	28	0.61	5
+1545	host	Social and political relations	29	11	0.28	1
+1897	to help	Social and political relations	41	28	0.64	15
+1550	to prevent	Social and political relations	38	21	0.41	0
+1747	custom	Social and political relations	38	27	0.64	0
+1848	quarrel	Social and political relations	40	23	0.49	0
+2024	plot	Social and political relations	24	11	0.22	0
+1831	to meet	Social and political relations	41	22	0.51	12
+1610	prostitute	Social and political relations	36	23	0.48	1
+1423	to fight	Warfare and hunting	41	24	0.53	59
+579	war or battle	Warfare and hunting	41	34	0.79	2
+1338	peace	Warfare and hunting	34	21	0.47	2
+1561	army	Warfare and hunting	35	25	0.60	2
+1941	soldier	Warfare and hunting	39	33	0.76	5
+951	weapons	Warfare and hunting	37	21	0.51	1
+1763	club	Warfare and hunting	35	32	0.77	7
+386	battle-axe	Warfare and hunting	17	7	0.14	1
+387	sling	Warfare and hunting	31	21	0.46	2
+994	bow	Warfare and hunting	37	31	0.74	45
+977	arrow	Warfare and hunting	38	33	0.77	58
+945	spear	Warfare and hunting	39	36	0.83	34
+1535	sword	Warfare and hunting	32	28	0.61	9
+1566	gun	Warfare and hunting	39	36	0.85	21
+1061	armour	Warfare and hunting	22	12	0.30	1
+1680	helmet	Warfare and hunting	23	16	0.29	8
+1064	shield	Warfare and hunting	26	23	0.43	12
+1938	fortress	Warfare and hunting	23	16	0.29	4
+1671	tower	Warfare and hunting	26	22	0.36	3
+783	victory	Warfare and hunting	35	18	0.40	1
+782	defeat	Warfare and hunting	32	13	0.30	2
+722	attack	Warfare and hunting	31	14	0.33	1
+1330	to defend	Warfare and hunting	36	19	0.45	2
+421	to retreat	Warfare and hunting	36	15	0.35	0
+1696	to surrender	Warfare and hunting	31	7	0.15	1
+1072	captive or prisoner	Warfare and hunting	34	17	0.36	3
+1940	guard	Warfare and hunting	34	18	0.43	5
+1022	booty	Warfare and hunting	24	14	0.26	0
+65	ambush	Warfare and hunting	29	15	0.23	1
+1858	fisherman	Warfare and hunting	33	6	0.05	4
+1074	fishhook	Warfare and hunting	37	25	0.70	15
+19	fishing line	Warfare and hunting	32	14	0.34	3
+388	fishnet	Warfare and hunting	38	25	0.60	11
+389	fish trap	Warfare and hunting	27	23	0.57	7
+2013	bait	Warfare and hunting	31	24	0.53	2
+1435	to hunt	Warfare and hunting	40	27	0.64	57
+1172	to shoot	Warfare and hunting	41	26	0.58	32
+161	to miss	Warfare and hunting	38	22	0.52	0
+1075	trap	Warfare and hunting	40	34	0.82	8
+1170	to trap	Warfare and hunting	37	23	0.55	3
+1062	law	Law	33	28	0.66	2
+1068	court	Law	33	25	0.54	0
+1461	at	Spatial relations	33	33	0.74	36
+1818	to adjudicate	Law	27	12	0.26	1
+1067	judgment	Law	30	13	0.30	1
+861	judge	Law	32	18	0.51	4
+2020	plaintiff	Law	29	5	0.14	0
+1034	defendant	Law	30	5	0.14	0
+1144	witness	Law	34	18	0.45	1
+1939	to swear	Law	31	16	0.30	5
+1712	oath	Law	31	19	0.33	2
+1814	to accuse	Law	35	17	0.45	3
+484	to condemn	Law	25	12	0.25	0
+983	to convict	Law	25	6	0.15	0
+988	to acquit	Law	25	11	0.19	0
+1682	guilty	Law	33	12	0.34	1
+90	innocent	Law	28	6	0.11	1
+390	penalty or punishment	Law	32	20	0.47	0
+218	fine	Law	32	23	0.47	0
+1281	prison	Law	38	27	0.67	5
+845	murder	Law	35	11	0.21	2
+902	adultery	Law	28	14	0.22	1
+953	rape	Law	32	11	0.22	0
+1889	arson	Law	25	5	0.07	0
+1792	perjury	Law	24	4	0.11	0
+713	to steal	Law	41	30	0.72	34
+1160	thief	Law	40	21	0.43	7
+661	religion	Religion and belief	32	22	0.44	1
+3231	god	Religion and belief	41	36	0.84	6
+911	temple	Religion and belief	30	25	0.47	2
+853	altar	Religion and belief	25	20	0.44	2
+1103	sacrifice	Religion and belief	34	20	0.50	6
+257	to worship	Religion and belief	32	12	0.31	3
+24	to pray	Religion and belief	37	22	0.46	6
+852	priest	Religion and belief	36	28	0.63	7
+1702	holy	Religion and belief	34	17	0.35	3
+304	to preach	Religion and belief	31	16	0.33	1
+391	to bless	Religion and belief	34	16	0.34	2
+8	to curse	Religion and belief	37	22	0.52	5
+303	to fast	Religion and belief	37	10	0.17	2
+1565	heaven	Religion and belief	36	24	0.53	1
+878	hell	Religion and belief	34	25	0.52	1
+1973	demon	Religion and belief	36	29	0.66	9
+1945	idol	Religion and belief	25	16	0.33	2
+392	magic	Religion and belief	36	16	0.33	5
+2137	sorcerer or witch	Religion and belief	37	19	0.49	3
+3206	fairy or elf	Religion and belief	25	17	0.28	0
+1175	ghost	Religion and belief	37	30	0.67	15
+107	omen	Religion and belief	32	21	0.54	0
+1315	radio	Modern world	35	32	0.72	4
+1788	television	Modern world	33	29	0.76	12
+1379	telephone	Modern world	37	29	0.66	13
+638	motorcycle	Modern world	35	24	0.59	9
+1111	car	Modern world	40	31	0.74	14
+1070	bus	Modern world	38	33	0.73	12
+1597	airplane	Modern world	40	23	0.58	16
+59	electricity	Modern world	36	31	0.72	0
+662	battery	Modern world	34	27	0.63	3
+616	hospital	Modern world	39	22	0.52	1
+1104	nurse	Modern world	34	16	0.37	4
+395	pill or tablet	Modern world	34	25	0.54	2
+1805	injection	Modern world	34	26	0.60	0
+1488	tap/faucet	Modern world	31	24	0.52	6
+915	sink	Modern world	27	17	0.33	3
+219	toilet	Modern world	38	24	0.51	3
+105	mattress	Modern world	32	27	0.65	4
+815	government	Modern world	35	25	0.57	0
+899	president	Modern world	32	24	0.58	0
+486	minister	Modern world	30	25	0.53	0
+656	police	Modern world	38	29	0.72	0
+599	driver's license	Modern world	28	15	0.31	0
+1066	crime	Modern world	28	19	0.42	0
+240	election	Modern world	32	15	0.36	0
+167	post/mail	Modern world	31	27	0.62	0
+596	postage stamp	Modern world	30	24	0.56	4
+1612	letter	Modern world	41	34	0.74	4
+1284	bank	Modern world	32	28	0.61	0
+1051	tin/can	Modern world	37	33	0.79	2
+1802	screw	Modern world	33	29	0.67	9
+836	screwdriver	Modern world	31	15	0.36	8
+1321	bottle	Modern world	40	40	0.98	16
+874	candy/sweets	Modern world	39	32	0.82	2
+1898	spectacles/glasses	Modern world	37	20	0.50	15
+654	plastic	Modern world	32	29	0.71	1
+1804	bomb	Modern world	30	26	0.56	3
+1677	workshop	Modern world	27	14	0.31	0
+969	cigarette	Modern world	39	33	0.83	13
+1967	calendar	Modern world	30	27	0.65	5
+216	film/movie	Modern world	35	29	0.66	0
+642	music	Modern world	34	30	0.68	2
+1096	song	Modern world	40	31	0.80	12
+1298	newspaper	Modern world	32	25	0.56	2
+591	address	Modern world	28	21	0.41	0
+1356	number	Modern world	36	33	0.74	3
+900	train	Modern world	33	21	0.50	15
+397	birth certificate	Modern world	29	10	0.26	0
+966	to brake	Modern world	30	16	0.41	1
+650	petroleum	Modern world	35	26	0.64	0
+110	motor	Modern world	35	34	0.79	0
+144	machine	Modern world	34	28	0.63	0
+747	bicycle	Modern world	36	29	0.68	13
+1362	street	Modern world	40	36	0.88	2
+37	to liberate	Social and political relations	34	13	0.33	0
+1611	to invite	Social and political relations	36	25	0.59	1
+1790	license plate	Modern world	27	10	0.26	0
+1497	postcard	Modern world	28	12	0.35	1
+1579	to be	Miscellaneous function words	33	30	0.79	12
+1990	to become	Miscellaneous function words	35	25	0.57	4
+1478	without	Miscellaneous function words	30	21	0.46	1
+97	through	Miscellaneous function words	29	25	0.54	1
+200	same	Miscellaneous function words	36	17	0.38	13
+1240	not	Miscellaneous function words	36	33	0.88	82
+1214	this	Miscellaneous function words	40	30	0.75	99
+78	that	Miscellaneous function words	39	28	0.69	95
+136	here	Miscellaneous function words	41	19	0.33	57
+1937	there	Miscellaneous function words	41	22	0.46	54
+197	other	Miscellaneous function words	41	33	0.79	45
+1836	vagina	The body	39	34	0.80	14
+1373	tea	Modern world	38	34	0.79	4
+1299	coffee	Modern world	39	36	0.85	2
+1354	next	Miscellaneous function words	37	17	0.41	1
+912	coyote	Animals	13	12	0.32	4
+1190	hare	Animals	33	26	0.62	10
+1893	quail	Animals	27	22	0.54	2
+828	raccoon	Animals	13	9	0.21	9
+1628	squirrel	Animals	33	25	0.66	27
+1876	reindeer/caribou	Animals	15	13	0.33	1
+1772	elk/moose	Animals	15	12	0.29	5
+1194	beaver	Animals	14	11	0.21	7
+16	sledge/sled	Motion	19	15	0.37	10
+340	lasso	Agriculture and vegetation	21	15	0.34	0
+116	larch	Agriculture and vegetation	11	7	0.11	0
+286	needle(2)	Agriculture and vegetation	22	18	0.38	0
+261	arctic lights	The physical world	15	2	0.08	1
+1137	sinew or tendon	The body	36	33	0.79	12
+247	to tan	The house	26	13	0.29	0
+233	snowshoe	Clothing and grooming	12	5	0.17	0
+393	circumcision	Religion and belief	24	14	0.32	2
+1946	initiation ceremony	Religion and belief	14	7	0.19	1
+287	cone	Agriculture and vegetation	24	16	0.38	2
+311	body louse	Animals	37	36	0.95	2
+1837	vulva	The body	32	25	0.54	9
+312	tapir	Animals	18	15	0.33	12
+295	whetstone	Basic actions and technology	34	14	0.39	0
+294	tumpline	Basic actions and technology	9	7	0.23	0
+1105	camp	The house	32	23	0.51	3
+339	digging stick (=yamstick)	Agriculture and vegetation	20	11	0.28	7
+840	cormorant	Animals	17	16	0.35	0
+2686	prawns or shrimp	Animals	26	25	0.56	0
+883	termites	Animals	29	24	0.53	16
+1527	tick	Animals	32	29	0.61	7
+135	boomerang	Basic actions and technology	15	13	0.27	5
+164	kangaroo	Animals	19	18	0.36	15
+181	anteater	Animals	23	12	0.36	8
+308	toucan	Animals	14	10	0.20	9
+1250	jaguar	Animals	21	19	0.43	15
+407	manioc bread	Food and drink	12	8	0.22	1
+2019	hammock	The house	22	15	0.40	11
+931	millet or sorghum	Agriculture and vegetation	29	27	0.61	14
+1555	chameleon	Animals	27	22	0.46	5
+1911	to draw water	Basic actions and technology	33	17	0.39	4
+361	peg	Basic actions and technology	28	27	0.65	3
+142	to go or return home	Motion	36	17	0.41	2
+934	buffalo	Animals	27	23	0.52	21
+260	savanna	The physical world	24	21	0.45	0
+1193	steam	The physical world	38	32	0.78	2
+405	older sibling	Kinship	18	12	0.28	4
+427	younger sibling	Kinship	19	15	0.35	6
+305	grandparents	Kinship	24	9	0.17	2
+1617	grandchild	Kinship	35	26	0.67	9
+173	sibling’s child	Kinship	20	15	0.35	1
+306	parents-in-law	Kinship	24	13	0.34	1
+1060	child-in-law	Kinship	18	14	0.35	0
+1832	sibling-in-law	Kinship	25	22	0.50	0
+1211	he	Kinship	33	29	0.71	50
+1834	she	Kinship	33	27	0.65	6
+169	it	Kinship	28	22	0.52	1
+210	life	The body	38	23	0.59	4
+1770	carcass	The body	34	22	0.44	0
+1986	disease	The body	40	24	0.64	7
+336	padlock	The house	30	19	0.45	2
+140	paddy	Agriculture and vegetation	16	8	0.18	5
+1116	to damage	Possession	36	17	0.40	0
+1741	above	Spatial relations	40	28	0.68	30
+594	piece	Quantity	38	24	0.53	4
+1964	alone	Quantity	40	22	0.43	5
+1557	beginning	Time	37	16	0.34	2
+1225	day(2)	Time	39	35	0.84	82
+1349	church	Religion and belief	37	25	0.53	15
+1603	mosque	Religion and belief	20	15	0.28	2
+687	nothing	Miscellaneous function words	34	15	0.30	9
+1625	dead	The body	41	25	0.55	12
+1436	to scratch	The body	41	30	0.68	56
+734	to make	Basic actions and technology	41	35	0.85	8
+1251	belly	The body	40	38	0.93	128
+1454	to wipe	Basic actions and technology	35	26	0.59	47
+1431	to freeze	The physical world	32	19	0.56	38
+1340	with	Miscellaneous function words	37	34	0.73	36
+1460	in	Spatial relations	37	32	0.76	39
+4	courtyard	The house				3
+15	otter	Animals				11
+25	dirt	Sense perception				4
+30	dispel	Motion				3
+34	stairs	The house				9
+45	evil	Emotions and values				3
+47	excreta	The body				3
+51	sore	The body				7
+53	spirit	Religion and belief				6
+57	atop	Spatial relations				4
+58	liquid	The physical world				3
+96	crawl	Motion				9
+106	satiated	Food and drink				4
+109	foreign	Cognition				3
+111	drumming	Motion				4
+120	pitcher	Food and drink				7
+124	thorn	Agriculture and vegetation				34
+125	sweat (substance)	The body				18
+131	festival	Social and political relations				3
+137	coca	Agriculture and vegetation				4
+149	itchy	Sense perception				5
+152	hoof	The body				10
+153	grey	Sense perception				7
+165	wallaby	Animals				7
+176	blow (with mouth)	Basic actions and technology				25
+177	betel pepper vine	Agriculture and vegetation				3
+179	ripen	Agriculture and vegetation				4
+186	shin	The body				8
+201	farm	Agriculture and vegetation				8
+202	strength	The body				3
+217	betelnut	Agriculture and vegetation				14
+231	shave	Clothing and grooming				7
+235	flying fox	Animals				8
+251	sharpen (something)	Basic actions and technology				10
+252	frighten	Sense perception				5
+276	banisterium	Food and drink				3
+313	agouti	Animals				11
+314	capybara	Animals				8
+315	curassow	Animals				7
+316	paca	Animals				8
+317	piranha	Animals				7
+324	manioc flour	Food and drink				3
+341	sickle	Agriculture and vegetation				9
+347	sorghum	Agriculture and vegetation				3
+349	achiote	Agriculture and vegetation				9
+351	taro	Agriculture and vegetation				13
+353	strike	Basic actions and technology				14
+362	string	Basic actions and technology				5
+394	shaman (folk healer)	Religion and belief				9
+398	pierce	Basic actions and technology				8
+399	plantain	Agriculture and vegetation				5
+423	get lost	Basic actions and technology				3
+430	twist	Motion				8
+431	upper arm	The body				6
+432	blowgun	Warfare and hunting				5
+433	howler monkey	Animals				8
+434	spider monkey	Animals				4
+435	collared peccary	Animals				3
+436	white-lipped peccary	Animals				5
+437	guan	Animals				6
+439	cebus monkey	Animals				3
+441	chicha	Food and drink				3
+446	lower arm	The body				4
+447	lower leg	The body				4
+449	corn field	Agriculture and vegetation				4
+452	dry season	Time				5
+453	rainy season	Time				6
+456	guinea fowl	Animals				6
+457	blind person	Kinship				4
+465	carry on back	Motion				6
+466	cassowary	Animals				8
+467	crayfish	Animals				3
+472	pelican	Animals				6
+487	shy	Emotions and values				12
+495	revenge	Emotions and values				4
+496	cucumber	Agriculture and vegetation				6
+507	melon	Agriculture and vegetation				5
+514	last year	Time				3
+518	spark	The physical world				4
+519	spot	The physical world				3
+540	palate	The body				3
+544	spicy	Food and drink				7
+558	pass by	Motion				5
+559	brother (of man)	Kinship				3
+562	sister (of woman)	Kinship				3
+570	stand up	Motion				11
+571	sting	The body				7
+574	transit	Motion				5
+575	tread	Motion				3
+577	forefinger	The body				3
+588	broken	Basic actions and technology				6
+595	groundnut (peanut)	Agriculture and vegetation				24
+609	hail	The physical world				12
+614	hill	The physical world				16
+625	lamp	The house				16
+639	mountain	The physical world				128
+651	seal	Animals				12
+659	reed	Agriculture and vegetation				8
+664	resin	The physical world				5
+666	river	The physical world				85
+668	rock	The physical world				12
+675	faeces (excrement)	The body				30
+689	between	Spatial relations				8
+693	from	Spatial relations				5
+696	stir	Food and drink				4
+699	sad	Emotions and values				7
+725	old person	Kinship				3
+732	your (singular)	Possession				7
+739	feed	Food and drink				3
+750	drop	Motion				7
+764	suit	Clothing and grooming				4
+771	hat	Clothing and grooming				22
+774	cabbage	Agriculture and vegetation				9
+775	trumpet	Speech and language				12
+780	our	Miscellaneous function words				6
+795	trout	Animals				3
+802	adam's apple	The body				5
+808	drip (fall in globules)	Motion				5
+810	locust	Animals				3
+814	dress up	Clothing and grooming				3
+818	willow	Agriculture and vegetation				5
+822	how many	Cognition				9
+823	sorcerer	Religion and belief				8
+824	witch	Religion and belief				5
+825	awake	The body				3
+841	fishing spear	Warfare and hunting				3
+842	liquor	Food and drink				3
+846	tiger	Animals				31
+847	thirsty	Food and drink				14
+849	spring (of water)	The physical world				6
+857	stone	The physical world				143
+870	breath	The body				8
+871	rattlesnake	Animals				4
+886	parakeet	Animals				3
+894	toad	Animals				10
+895	tortoise	Animals				16
+896	anaconda (water boa)	Animals				5
+904	berry	Agriculture and vegetation				6
+909	garbage	Modern world				6
+910	death	The body				5
+922	pear	Agriculture and vegetation				14
+935	war	Warfare and hunting				12
+939	horn (instrument)	Speech and language				9
+944	salmon	Animals				5
+949	water leech	Animals				4
+954	well	The physical world				17
+958	wild animal	Animals				4
+967	yeast	Food and drink				3
+972	be able	Basic actions and technology				7
+976	wear	Clothing and grooming				11
+982	lime (fruit)	Agriculture and vegetation				3
+986	tomato	Agriculture and vegetation				17
+991	fry	Food and drink				3
+995	quiver (for arrows)	Warfare and hunting				3
+999	joint	The body				4
+1004	muscle	The body				3
+1016	drizzle	The physical world				4
+1036	owner	Possession				5
+1040	hair	The body				99
+1041	increase	Basic actions and technology				4
+1050	mother-in-law	Kinship				8
+1053	hunter	Warfare and hunting				6
+1055	father-in-law	Kinship				8
+1056	son-in-law	Kinship				9
+1057	daughter-in-law	Kinship				4
+1086	work (activity)	Basic actions and technology				18
+1094	fasten	Basic actions and technology				13
+1101	suffer	The body				3
+1114	bullet	Warfare and hunting				5
+1117	like	Emotions and values				6
+1128	order	Basic actions and technology				4
+1129	painful	Sense perception				6
+1139	leopard	Animals				24
+1142	urine	The body				29
+1146	aubergine	Agriculture and vegetation				10
+1158	step	The house				5
+1165	moustache	The body				8
+1167	gruel	Food and drink				3
+1177	diarrhea	The body				3
+1182	noise	Sense perception				3
+1191	cooked rice	Food and drink				14
+1195	give birth	Kinship				16
+1206	barking	Animals				7
+1253	rain (raining)	The physical world				26
+1254	handle	Basic actions and technology				5
+1266	bride	Kinship				5
+1279	fat (obese)	Spatial relations				15
+1282	fat (from animals)	Food and drink				15
+1288	cap	Clothing and grooming				11
+1295	stick	The physical world				56
+1311	very	Miscellaneous function words				5
+1320	apple	Agriculture and vegetation				18
+1334	guts	The body				52
+1365	kitchen	The house				5
+1392	louse	Animals				127
+1400	thin (slim)	Spatial relations				11
+1411	lie (rest)	Spatial relations				60
+1419	fear (be afraid)	Emotions and values				60
+1433	hit	Basic actions and technology				53
+1434	stab	Basic actions and technology				42
+1445	turn (something)	Motion				8
+1465	box	Modern world				16
+1473	fist	The body				7
+1490	rat	Animals				37
+1491	mouse	Animals				30
+1492	dumb	The body				3
+1503	saliva	The body				19
+1512	rise (oneself)	Motion				6
+1520	crush	Food and drink				4
+1522	sock	Clothing and grooming				15
+1531	branch	Agriculture and vegetation				37
+1551	female	Animals				3
+1553	male	Kinship				9
+1563	python	Animals				6
+1573	swell	Basic actions and technology				52
+1578	iguana	Animals				6
+1581	alligator	Animals				15
+1588	turn	Motion				28
+1589	hummingbird	Animals				6
+1590	wait (for)	Motion				22
+1615	escape	Basic actions and technology				3
+1630	macaw	Animals				7
+1638	truth	Emotions and values				3
+1649	sit down	Motion				14
+1650	watch	Basic actions and technology				4
+1659	doll	Modern world				11
+1660	lose	Possession				6
+1665	beat	Basic actions and technology				11
+1683	bush	Agriculture and vegetation				11
+1708	thirteen	Quantity				8
+1713	eighteen	Quantity				7
+1714	nineteen	Quantity				6
+1715	thirty	Quantity				10
+1716	forty	Quantity				6
+1717	fifty	Quantity				10
+1718	sixty	Quantity				6
+1721	seventy	Quantity				6
+1722	eighty	Quantity				6
+1724	ninety	Quantity				6
+1734	twenty one	Quantity				3
+1746	bladder	The body				7
+1748	ridge	The physical world				3
+1755	undress	Clothing and grooming				4
+1762	stone (of fruit)	Agriculture and vegetation				5
+1777	resemble	Spatial relations				4
+1780	bile	The body				7
+1786	dry up	Basic actions and technology				11
+1797	hedgehog	Animals				8
+1798	gunpowder	Warfare and hunting				3
+1799	hyena	Animals				5
+1809	pimple	The body				3
+1813	tasty	Food and drink				5
+1826	angry	Emotions and values				9
+1830	crane	Animals				3
+1835	marrow	The body				4
+1854	sparrow	Animals				8
+1864	hunger	Food and drink				11
+1865	buzzard	Animals				5
+1885	armadillo	Animals				10
+1891	puma	Animals				5
+1894	ashamed	Emotions and values				8
+1896	fingernail or toenail	The body				18
+1907	mole	Animals				4
+1919	torch	The house				7
+1924	vein	The body				15
+1935	anus	The body				6
+1943	crown (of head)	The body				14
+1944	god	Religion and belief				11
+1949	bedbug	Animals				3
+1956	sunflower	Agriculture and vegetation				5
+1962	roast (something)	Food and drink				13
+1965	loincloth	Clothing and grooming				7
+1993	self	Kinship				5
+1996	get tired	The body				7
+2005	mask	Clothing and grooming				5
+2006	fill	Quantity				10
+2011	coffin	The body				5
+2021	grasp	Possession				3
+2025	pea	Agriculture and vegetation				4
+2026	rice plant	Agriculture and vegetation				11
+2034	frost	Sense perception				6
+2035	pond	The physical world				3
+2038	dragon	Animals				6
+2042	walnut	Agriculture and vegetation				3
+2043	peach	Agriculture and vegetation				11
+2045	column	The house				5
+2046	apron	Clothing and grooming				3
+2051	dustpan	Basic actions and technology				3
+2052	bucket	Basic actions and technology				4
+2055	clay pot	Food and drink				3
+2057	dung (animal faeces)	Animals				4
+2058	stool	The house				14
+2060	story	Speech and language				3
+2063	close (eyes)	Basic actions and technology				3
+2069	soak (verb)	Food and drink				5
+2070	comb (verb)	Clothing and grooming				6
+2071	lay (verb)	Basic actions and technology				6
+2072	use (verb)	Basic actions and technology				5
+2090	my	Possession				5
+2092	his or her	Possession				3
+2098	foot or leg	The body				17
+2099	child	Kinship				63
+2100	thatch or roof	The house				7
+2101	be dead or die	Time				6
+2102	burn	Basic actions and technology				76
+2103	painful or sick	Emotions and values				6
+2104	hold or take	Basic actions and technology				11
+2105	female person	Kinship				10
+2106	male person	Kinship				24
+2108	raining or rain	The physical world				46
+2110	warm (of weather)	The physical world				9
+2111	you two	Kinship				5
+2112	old (aged)	Time				24
+2113	old (used)	Time				13
+2114	belly or stomach	The body				5
+2117	desire	Emotions and values				4
+2119	bow string	Basic actions and technology				3
+2121	arm or hand	The body				18
+2124	smell	Sense perception				33
+2127	bark or skin	The body				3
+2128	claw or nail	The body				15
+2129	breast or milk	The body				3
+2141	tree or wood	Agriculture and vegetation				3
+2142	run away	Basic actions and technology				3
+2148	pick	Basic actions and technology				6
+2154	plough (instrument)	Agriculture and vegetation				4
+2155	cut (with scissors)	Basic actions and technology				5
+2156	cut (with knife)	Basic actions and technology				4
+2159	ground	The physical world				12
+2164	marry (as man)	Kinship				6
+2177	maternal grandmother	Kinship				5
+2178	maternal grandfather	Kinship				5
+2182	left hand	The body				7
+2183	right hand	The body				8
+2191	low (height)	Spatial relations				4
+2194	front (part)	Spatial relations				8
+2209	become extinguished	Basic actions and technology				3
+2223	be angry	Emotions and values				6
+2224	bend (something)	Basic actions and technology				4
+2234	fall (of snow and rain)	Motion				3
+2235	clean (something)	Motion				3
+2241	wild cat	Animals				4
+2242	beetle	Animals				12
+2243	repair	Basic actions and technology				4
+2244	metal	The physical world				5
+2246	bell	Basic actions and technology				13
+2247	caterpillar	Animals				17
+2270	sago	Food and drink				8
+2271	think	Cognition				52
+2272	hot or warm	Sense perception				21
+2273	leech	Animals				8
+2274	your (plural)	Possession				6
+2277	whole	Spatial relations				7
+2279	no or not	Cognition				5
+2283	semen	The body				4
+2288	meteoroid (shooting or shining star)	The physical world				3
+2289	milky way	The physical world				4
+2290	puddle	The physical world				3
+2291	volcano	The physical world				5
+2294	wrinkle	The body				3
+2295	sunset	Time				4
+2296	sunrise	Time				5
+2297	dusk	Time				3
+2306	thin (of leaf and cloth)	Spatial relations				9
+2308	thin	Spatial relations				55
+2314	brother-in-law	Kinship				5
+2316	free	Possession				3
+2317	sister-in-law	Kinship				6
+2323	back (part)	Spatial relations				4
+2324	get wet	Sense perception				3
+2341	cloudy	The physical world				3
+2345	leporid (rabbit or hare)	Animals				4
+2348	crab	Animals				24
+2349	shrimp	Animals				11
+2350	earthworm	Animals				19
+2352	dragonfly	Animals				10
+2353	cicada	Animals				5
+2354	cricket	Animals				4
+2355	gecko	Animals				4
+2359	lotus	Agriculture and vegetation				3
+2363	chaff (husk)	Agriculture and vegetation				5
+2365	radish	Agriculture and vegetation				4
+2366	onion	Agriculture and vegetation				22
+2368	garlic	Agriculture and vegetation				10
+2371	breadfruit	Agriculture and vegetation				6
+2372	sago palm	Agriculture and vegetation				3
+2374	dream	The body				18
+2376	horizontal	Spatial relations				4
+2378	thunder (verb)	The physical world				7
+2381	feather or fur or hair	The body				4
+2382	blue or green	Sense perception				4
+2386	turkey	Animals				11
+2389	coati (coatimundi)	Animals				8
+2397	lobster	Animals				13
+2398	mango	Agriculture and vegetation				11
+2400	their	Possession				3
+2406	home	The house				5
+2408	cake	Modern world				10
+2409	brown	Sense perception				5
+2411	hurt (somebody)	Sense perception				6
+2413	sarong	Clothing and grooming				3
+2414	older brother (of man)	Kinship				6
+2415	older brother (of woman)	Kinship				5
+2416	younger brother (of man)	Kinship				5
+2417	younger brother (of woman)	Kinship				5
+2418	older sister (of man)	Kinship				5
+2419	older sister (of woman)	Kinship				5
+2420	younger sister (of man)	Kinship				5
+2421	younger sister (of woman)	Kinship				6
+2437	acai palm	Agriculture and vegetation				3
+2438	caiman	Animals				6
+2440	pineapple	Agriculture and vegetation				18
+2441	cashew	Agriculture and vegetation				3
+2443	electric eel	Animals				4
+2444	kingfisher	Animals				6
+2445	papaya	Agriculture and vegetation				9
+2446	sloth	Animals				8
+2447	woodpecker	Animals				8
+2451	fourteen	Quantity				7
+2453	seventeen	Quantity				8
+2454	sixteen	Quantity				7
+2455	dreaming or dream	The body				4
+2457	path or road	Motion				28
+2458	perspire or sweat	The body				4
+2459	grindstone	Basic actions and technology				4
+2462	winnowing	Basic actions and technology				3
+2463	moon or month	The physical world				4
+2468	bag	Basic actions and technology				11
+2472	suckle (breastfeed, nurse)	Basic actions and technology				8
+2476	female goat	Animals				3
+2482	together	Spatial relations				4
+2483	cold (of weather)	Sense perception				16
+2485	hide (oneself)	Spatial relations				4
+2486	hide	Spatial relations				18
+2489	abacus	Modern world				3
+2492	boil (something)	Food and drink				5
+2493	boil	Food and drink				7
+2495	elephant tusk	Animals				3
+2497	rattan	The house				7
+2499	kapok tree	Agriculture and vegetation				3
+2500	ginger	Agriculture and vegetation				5
+2502	gong	Modern world				5
+2503	launder (wash clothes)	Basic actions and technology				7
+2504	different	Social and political relations				13
+2505	bedroom	The house				4
+2506	loose	Basic actions and technology				6
+2508	pangolin	Animals				3
+2509	exchange	Basic actions and technology				4
+2510	porcupine	Animals				11
+2516	water buffalo	Animals				4
+2526	power	Social and political relations				4
+2540	lime (material)	The physical world				12
+2543	raven	Animals				5
+2544	shepherd	Basic actions and technology				3
+2547	city	Modern world				4
+2548	barrel	Modern world				10
+2551	organic fat or oil	Food and drink				3
+2558	break (cleave)	Basic actions and technology				7
+2560	paternal grandfather	Kinship				3
+2561	hurt (sense pain)	Sense perception				6
+2575	do or make	Basic actions and technology				13
+2578	pencil	Modern world				12
+2579	toothbrush	Modern world				8
+2580	helicopter	Modern world				11
+2581	octopus	Animals				4
+2584	bench	The house				7
+2586	seahorse	Animals				6
+2587	darts	Modern world				4
+2588	globe	Modern world				5
+2591	rhinoceros	Animals				17
+2595	cactus	Agriculture and vegetation				8
+2597	harp	Modern world				9
+2600	pyramid	The house				7
+2602	funnel	Modern world				7
+2603	accordion	Modern world				11
+2605	asparagus	Agriculture and vegetation				6
+2606	compass	Modern world				6
+2613	skin (human)	The body				18
+2614	skin (animal)	Animals				3
+2615	flesh or meat	The body				45
+2618	camera	Modern world				6
+2619	card	Modern world				5
+2621	curtain	Modern world				5
+2622	engine	Modern world				3
+2623	flag	Modern world				15
+2624	frame	Modern world				4
+2625	map	Modern world				5
+2626	nerve	The body				3
+2627	orange (fruit)	Agriculture and vegetation				15
+2628	plant stem	Agriculture and vegetation				3
+2629	tray	Modern world				3
+2630	whip	Modern world				10
+2631	wire	Modern world				4
+2634	we two	Kinship				4
+2635	they two	Kinship				3
+2636	we two (exclusive)	Kinship				3
+2638	fishing	Basic actions and technology				6
+2640	larva	Animals				4
+2642	he or she	Kinship				22
+2643	ink	Modern world				3
+2646	husband or male person	Kinship				4
+2652	broad or wide	Spatial relations				4
+2653	net (for catching)	Basic actions and technology				4
+2655	jackfruit	Agriculture and vegetation				4
+2657	ladle	Food and drink				7
+2658	coal	The physical world				6
+2662	toenail	The body				3
+2663	umbilical cord	The body				4
+2665	wart	The body				3
+2666	sole (foot)	The body				4
+2668	skeleton	The body				5
+2670	across	Spatial relations				3
+2672	headwaters	The physical world				4
+2673	bird of paradise	Animals				3
+2675	fire or firewood	The physical world				4
+2676	two hundred	Quantity				6
+2678	hair or fur	The body				4
+2679	blow (with nose)	Basic actions and technology				3
+2680	machete	Food and drink				10
+2706	gnaw	Basic actions and technology				4
+2708	talk	Basic actions and technology				11
+2749	unhusked rice	Agriculture and vegetation				3
+2753	until	Time				3
+2754	towards	Spatial relations				5
+2765	cherry	Agriculture and vegetation				12
+2766	watermelon	Agriculture and vegetation				12
+2770	jacket	Clothing and grooming				10
+2774	little finger	The body				6
+2783	scales (measure instrument)	Quantity				6
+2787	consume (drink or eat)	Food and drink				3
+2789	burp	Basic actions and technology				3
+2790	high or tall	Spatial relations				6
+2794	field (upland)	Agriculture and vegetation				3
+2817	emu	Animals				3
+2821	jealous	Emotions and values				3
+2824	knuckle	The body				3
+2826	lie (falsehood)	Emotions and values				3
+2828	moth	Animals				4
+2829	mussels	Animals				3
+2831	penguin	Animals				11
+2837	swan	Animals				15
+2839	white man	Kinship				5
+2842	turmeric	Agriculture and vegetation				3
+2843	cauliflower	Agriculture and vegetation				7
+2844	you (formal address)	Kinship				4
+2884	hang	Basic actions and technology				3
+2894	tumble (fall down)	Basic actions and technology				4
+2907	rot	Basic actions and technology				4
+2909	prepare	Basic actions and technology				4
+2921	then	Time				4
+2924	a little	Basic actions and technology				6
+2963	net	Basic actions and technology				8
+2964	news	Basic actions and technology				3
+2971	sin	Religion and belief				4
+2972	sleep (state)	Basic actions and technology				4
+2982	gift	Basic actions and technology				5
+2990	sack	Basic actions and technology				3
+2992	tip (of object)	Spatial relations				5
+3015	paternal grandmother	Kinship				3
+3017	monitor lizard	Animals				5
+3018	native cat	Animals				3
+3020	break (breaking)	Basic actions and technology				5
+3025	barn or shed	The house				11
+3028	gravel	The physical world				3
+3030	lontar palm	Agriculture and vegetation				3
+3032	starfish	Animals				4
+3033	scared	Emotions and values				4
+3044	bovine	Animals				4
+3054	bear fruit	Agriculture and vegetation				3
+3060	pheasant	Animals				3
+3065	saddle	Basic actions and technology				3
+3066	scarf or turban	Clothing and grooming				4
+3069	false	Emotions and values				3
+3077	swallow (bird)	Animals				3
+3080	split open	Basic actions and technology				5
+3083	balloon	Modern world				11
+3085	carrot	Agriculture and vegetation				10
+3086	computer	Modern world				4
+3088	envelope	Basic actions and technology				11
+3089	giraffe	Animals				14
+3090	guitar	Speech and language				14
+3091	lemon	Agriculture and vegetation				14
+3092	lighter	Basic actions and technology				3
+3094	paintbrush	Basic actions and technology				10
+3096	racket	Modern world				7
+3098	snowman	Basic actions and technology				8
+3099	sofa	The house				9
+3101	swing	Basic actions and technology				13
+3102	tank	Warfare and hunting				5
+3104	thermometer	Basic actions and technology				3
+3105	umbrella	Clothing and grooming				14
+3107	whistle (instrument)	Basic actions and technology				12
+3122	paint (something)	Basic actions and technology				3
+3130	spill (something)	Motion				3
+3138	strawberry	Agriculture and vegetation				12
+3139	ladybug	Animals				4
+3140	vest	Clothing and grooming				10
+3141	tambourine	Speech and language				4
+3142	bison	Animals				4
+3144	gorilla	Animals				10
+3145	hippopotamus	Animals				9
+3152	muntjacs	Animals				5
+3154	wild boar	Animals				7
+3160	slap	Basic actions and technology				3
+3161	chew betel	Food and drink				4
+3171	ringworm	The body				4
+3172	scabies	The body				5
+3174	wake up (someone)	The body				4
+3179	coral rock	The physical world				4
+3188	mighty or powerful or strong	Emotions and values				3
+3193	crossbow	Warfare and hunting				5
+3194	paint (something) or painting	Basic actions and technology				3
+3202	cannon	Warfare and hunting				11
+3208	center or middle	Spatial relations				3
+3220	maternal uncle	Kinship				4
+3224	wring	Basic actions and technology				3
+3230	deceive	Cognition				5
+3244	ear (of grain)	Agriculture and vegetation				3
+3258	falcon	Animals				3
+3260	hornbill	Animals				4
+3279	mantis	Animals				5
+3283	cage	Animals				4
+3287	bloom	Agriculture and vegetation				4
+3289	uncooked rice	Food and drink				7
+3293	you (honorific)	Kinship				3
+3302	quarrel (verb)	Social and political relations				5
+3303	picture (painting)	Basic actions and technology				4
+3308	strike (someone)	Basic actions and technology				3
+3313	jackal	Animals				3
+3320	snare (trap)	Warfare and hunting				3
+3325	pearl	Basic actions and technology				6
+3326	leather or hide	Basic actions and technology				4
+3328	orange (color)	Sense perception				3
+3349	wristwatch	Time				10
+3353	sieve (tool)	Basic actions and technology				3
+3358	sprout (shoot)	Agriculture and vegetation				3
+3364	dry in sun	Basic actions and technology				6
+3365	quickly	Basic actions and technology				3
+3371	wash (oneself)	Basic actions and technology				3
+3382	peacock	Animals				14
+3405	ruler	Basic actions and technology				10
+3411	over there	Spatial relations				5
+3423	drill	Basic actions and technology				5
+3452	much	Cognition				3
+3460	beach	The physical world				5
+3463	riverbank	The physical world				4
+3534	beg	Speech and language				3
+3544	wave (verb)	Basic actions and technology				3
+3548	pull up weeds	Agriculture and vegetation				3
+3549	bird nest	Animals				5
+3551	fetch	Motion				4
+3552	greet	Speech and language				3
+3603	earth or land	The physical world				7
+3606	sturgeon	Animals				3
+3607	moccasin	Clothing and grooming				3
+3608	warrior	Social and political relations				3
+3609	town or village	Social and political relations				6
+3612	indigenous peoples of the americas	Social and political relations				6
+3620	sleepy	The body				5
+3623	intestinal worm	Animals				3
+3626	know	Cognition				63
+3636	co-wife	Kinship				3
+3651	mush (food)	Food and drink				4
+3653	cooking pot	Food and drink				11
+3657	granary	Agriculture and vegetation				3
+3663	cowrie shell	Possession				5
+3675	zebra	Animals				14
+3687	desert	The physical world				4
+3696	throw away	Possession				3
+3702	slippery	Sense perception				5
+3704	odor (smell)	Sense perception				8
+3711	tie (noun)	Clothing and grooming				4
+3725	avocado	Agriculture and vegetation				5
+3727	celery	Agriculture and vegetation				8
+3729	lettuce	Agriculture and vegetation				8
+3735	near (in space)	Spatial relations				3
+3746	vase	Modern world				11
+3748	drop (of a liquid)	The physical world				3
+3762	safe	Emotions and values				4
+3764	bad or evil	Emotions and values				6
+3768	pound (food)	Motion				3
+3777	catfish	Animals				6
+3778	daughter (of male ego)	Kinship				3
+3779	son (of male ego)	Kinship				4
+3797	ostrich	Animals				14
+3802	fern	Agriculture and vegetation				5
+3803	raspberry	Agriculture and vegetation				3
+3805	shy or ashamed	Emotions and values				5
+3808	jungle	The physical world				6
+3809	scream (produce a cry)	Speech and language				3
+3811	miriti palm	Agriculture and vegetation				4
+3830	wall	Basic actions and technology				9
+3838	handspan	The body				3
+3841	windmill	Basic actions and technology				11
+3843	but	Miscellaneous function words				7
+3855	itch (cause itching or feel itchy)	The body				4
+3862	hear or listen	Sense perception				6
+3873	chocolate	Food and drink				3
+3876	dentist	The body				3
+3878	diamond	The physical world				4
+3882	rose	Agriculture and vegetation				6
+3888	skunk	The physical world				10
+3889	cut or hack	Basic actions and technology				3
+3890	nephew or niece	Kinship				3
+3891	earhole	The body				3
+3913	cough (act of coughing)	Basic actions and technology				3
+3917	devil	Religion and belief				3
+3918	calabash	Agriculture and vegetation				7
+3919	peach palm	Agriculture and vegetation				6
+3920	genipa	Agriculture and vegetation				7
+3921	tinamou	Animals				3
+3922	pacu	Animals				3
+3923	female animal	Animals				3
+3927	blue-and-yellow macaw	Animals				3
+3929	brazilian cedar	Agriculture and vegetation				4
+3935	large-bullet-ant	Animals				3
+3948	shotgun	Warfare and hunting				4
+3949	red-footed tortoise	Animals				3
+3951	panda	Animals				3
+3952	refrigerator	Modern world				11
+3984	these (plural of this)	Miscellaneous function words				6
+3985	those (plural of that)	Miscellaneous function words				4
+3991	tortilla	Food and drink				4
+3994	piano (instrument)	Speech and language				10
+3996	top (toy)	The physical world				10
+3997	artichoke	Agriculture and vegetation				8
+3998	ironing board	Modern world				7
+3999	rocking chair	The house				9
+4000	lightbulb	The house				7
+4001	light switch	The house				6
+4002	rolling pin	Food and drink				8
+4003	pliers	Basic actions and technology				11
+4004	record player	Modern world				6
+4005	suitcase	Basic actions and technology				11
+4006	robot	Modern world				5
+4007	walrus	Animals				5
+4008	sandwich	Food and drink				8
+4009	spinning wheel	Basic actions and technology				9
+4010	toaster	Modern world				7
+4011	truck	Modern world				10
+4012	telescope	Basic actions and technology				4
+4013	ambulance	Modern world				4
+4014	microphone	Modern world				5
+4015	pirate	Social and political relations				4
+4016	microscope	Basic actions and technology				4
+4017	jellyfish	Animals				4
+4018	blouse	Clothing and grooming				10
+4019	cigar	Modern world				7
+4020	clown	Social and political relations				12
+4021	dinosaur	Animals				4
+4022	submarine	Modern world				4
+4023	violin	Speech and language				12
+4024	saxophone	Speech and language				5
+4025	lantern	The house				4
+4026	sailboat	Motion				8
+4027	bathtub	Modern world				4
+4028	ashtray	The house				9
+4029	baby carriage	Modern world				6
+4030	doorknob	The house				7
+4031	iron (pressing)	Modern world				9
+4034	sandals	Clothing and grooming				5
+4035	sweater	Clothing and grooming				10
+4036	garbage can	Modern world				8
+4041	salad	Food and drink				3
+4042	planet	The physical world				3
+4050	sailor	Basic actions and technology				3
+4055	dresser	The house				9
+4063	plum	Agriculture and vegetation				3
+4064	rubber	Modern world				3
+4070	rocket	Modern world				7
+4072	drawer	The house				4
+4073	wheelbarrow	Agriculture and vegetation				3
+4077	triangle	Basic actions and technology				3
+4079	lighthouse	Basic actions and technology				3
+4126	biscuit	Food and drink				3
+4136	medal	Social and political relations				3
+4142	squid	Animals				3
+4143	thimble	Clothing and grooming				5
+4144	tractor	Modern world				6
+4145	wrench	Basic actions and technology				7
+4146	slingshot	Warfare and hunting				3
+4151	bat (baseball)	Modern world				6
+4160	goldfish	Animals				4
+4163	slipper	Clothing and grooming				4
+4168	football (object)	Modern world				5
+4172	koala	Animals				3
+4178	puzzle	Modern world				3
+4179	cube	The physical world				3
+1975	check	Cognition				0
+2329	lack (not have)	Basic actions and technology				2
+2339	need (something)	Cognition				2
+2425	problem	Modern world				0
+2524	joy	Emotions and values				0
+2950	meaning	Speech and language				0
+2960	longing (wish)	Emotions and values				0
+2968	reason	Emotions and values				0
+2987	amount	Quantity				0
+2988	pattern	The physical world				1
+3631	pretend	Cognition				1
+3699	continue	Basic actions and technology				0
+402	surpass	Motion				1
+4046	almost	Miscellaneous function words				1
+4075	moment	Time				0
+4103	group	Social and political relations				0
+844	kind (thing)	Cognition				1
+885	opposite	Miscellaneous function words				0

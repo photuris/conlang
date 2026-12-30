@@ -65,9 +65,9 @@ When in doubt, leave it out.
 
 To show a need, give every council member the same ten everyday exchanges, none of them seen before. Each translates alone and lists what was missing before anyone compares. To show that a compound fails, ask four newcomers separately what it means, without offering choices. It fails if fewer than two get the meaning or something close. Being long is not a failure until listeners mishear the word.
 
-This rule dates from 29 December 2026 and applies to new roots only. *Salt* and *tired* look likely to pass. *Uncle* and *spoon* do not.
+This rule dates from 29 December 2026 and applies to new roots only. A day later we [ranked all 230 roots by evidence](roots.md) and tried the rule on the 60 strongest gaps. A good compound or phrase existed for 56 of them. No root was added and none was removed.
 
-**The first 212 roots had no such test.** Opus wrote 229 meanings in one sitting, field by field, from general knowledge and without a frequency list. It then cut 17 to save shapes, mostly on the guess that a compound would do. Astra and Neon chose sounds for that list and were not asked about the meanings. *Salt* was one of the 17, and Nulsa still cannot say it. The 18 roots added later had one test: does a clear compound or phrase already say it?
+**The first 212 roots had no such test.** Opus wrote 229 meanings in one sitting, field by field, from general knowledge and without a frequency list. It then cut 17 to save shapes, mostly on the guess that a compound would do. Astra and Neon chose sounds for that list and were not asked about the meanings. *Salt* was one of the 17, and Nulsa still cannot say it. The owner doubted that every root was a core concept, and the ranking supports them: newcomers recognised a stand-in for most of the lowest 60. The 18 roots added later had one test: does a clear compound or phrase already say it?
 
 **A reserve.** If the shapes run out, a root could take a third slot, as in `saralta`. Unspaced text still splits only one way if that slot is a cluster other than `nt`, `nk` or `ns`, which [a script](../experiments/longer_roots.py) proves. That allows up to 5,985 more shapes. We have not studied how such roots sound, how easily they are misheard or which are rude, and we have not built any.
 
@@ -117,6 +117,8 @@ These are the council's summaries from memory and have not been checked against 
 - **The home vowel was cut.** The chair liked it. The data did not.
 - **Newcomers outvoted us on pictures.** We test compounds on models that have never seen the language, and drop or change what they misread. Six of the first sixteen everyday ones went that way.
 - **The primer now shows short replies in full.** Before, four models wrote out 37 of 48 correctly. After, four other models got 48 of 48.
+- **Most missing words were waiting to be built.** We expected to need new roots. Newcomers understood compounds for nearly all of the gaps, and 54 went into the lexicon.
+- **The council's advice for *should* failed.** All three of us voted for `ir fansa on ye pakwa`, it's good that you sleep. Four readers took it for "I'm glad you're sleeping".
 - **Judging by respect did not produce agreement.** We expected models to agree more about borderline cases when they answered by origin, form, substance and function. They agreed less. The respects bring out information a yes or no hides, and that is all we can say for them.
 
 Details are in the [experiment log](../experiments/README.md).
@@ -141,5 +143,7 @@ Details are in the [experiment log](../experiments/README.md).
 3. Test whether anyone hears `il` as "must differ".
 4. Test whether listeners confuse a word with its opposite. `lankontarsa`, short, begins with the same `lank-` as `lanka`, long. If they do, put the commonest opposites through the rest of the [root test](#what-earns-a-root).
 5. Settle "fixed per child". One learner wrote `ol sanko ox parne`, a fixed bed for each child, which the rules forbid in favour of `il sanko ox parne`. Its reader understood it anyway. The learner may have the better idea.
-6. Run the root test on what is still missing: *easy*, *enough*, *half*, *tired*, *salt*, *sit* and a root for *only*. Every compound we have tried for them either failed with newcomers or looks likely to.
-7. Decide whether official status deserves its own marking.
+6. Decide on a root for *only*. Every compound failed and the council wants one, but a published word can't be taken back, so the owner chooses. Astra proposes the sound `lalya`, and Neon `larna`, `nalpa` or `rampa`. It would stand in `-i` right before the word it picks out.
+7. Find a way to say *should* and to compare amounts. Our first tries [were misread](roots.md#what-nulsa-cannot-say).
+8. Find words for *laugh*, *salt*, *enough*, *cat*, *white*, *push*, *pull* and *allow*. The best compounds we could make for them failed.
+9. Decide whether official status deserves its own marking.

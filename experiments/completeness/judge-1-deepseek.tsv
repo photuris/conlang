@@ -1,0 +1,418 @@
+key	verdict	difference
+k001	same	
+k002	same	
+k003	same	
+k004	wrong	children→a child; hurry→make happen
+k005	less	drops 'my opinion'
+k006	less	pity→sadness
+k007	same	
+k008	less	loses 'first'
+k009	same	
+k010	wrong	drops 'almost'
+k011	same	
+k012	same	
+k013	less	loses 'win'
+k014	wrong	for me→to me
+k015	wrong	don't have to→must not
+k016	same	
+k017	less	thank→joy toward
+k018	less	be careful→check no danger
+k019	same	
+k020	less	ready→able; on time lost
+k021	wrong	conditional→fact
+k022	same	
+k023	same	
+k024	less	tolerant→don't be angry
+k025	same	
+k026	same	
+k027	same	
+k028	same	
+k029	same	
+k030	same	
+k031	less	crow→dark bird
+k032	same	
+k033	same	
+k034	same	
+k035	less	sit→lie down
+k036	same	
+k037	less	garbled
+k038	same	
+k039	same	
+k040	same	
+k041	wrong	question→statement
+k042	same	
+k043	less	yesterday→early in day
+k044	same	
+k045	same	
+k046	less	stopped→finished
+k047	same	
+k048	same	
+k049	same	
+k050	same	
+k051	same	
+k052	same	
+k053	same	
+k054	same	
+k055	same	
+k056	same	
+k057	less	roses→pink flower
+k058	same	
+k059	same	
+k060	same	
+k061	wrong	laughed→sang for joy
+k062	same	
+k063	wrong	can't→don't want
+k064	same	
+k065	same	
+k066	same	
+k067	same	
+k068	same	
+k069	same	
+k070	same	
+k071	same	
+k072	same	
+k073	wrong	step aside→along roadside
+k074	less	visit lost; drops invitation
+k075	same	
+k076	same	
+k077	same	
+k078	same	
+k079	wrong	when→where
+k080	same	
+k081	same	
+k082	same	
+k083	same	
+k084	same	
+k085	less	oak lost; torn→pulled
+k086	same	
+k087	less	grow shorter→stays short
+k088	same	
+k089	same	
+k090	same	
+k091	same	
+k092	same	
+k093	same	
+k094	same	
+k095	same	
+k096	same	
+k097	same	
+k098	same	
+k099	same	
+k100	same	
+k101	same	
+k102	same	
+k103	same	
+k104	same	
+k105	same	
+k106	same	
+k107	same	
+k108	same	
+k109	wrong	fainted→invisible and inaudible
+k110	same	
+k111	less	drops 'only'
+k112	same	
+k113	same	
+k114	less	loses 'first in line'
+k115	same	
+k116	same	
+k117	same	
+k118	same	
+k119	same	
+k120	same	
+k121	wrong	prefer→surpass
+k122	same	
+k123	same	
+k124	same	
+k125	same	
+k126	same	
+k127	same	
+k128	less	garbled: should→duty
+k129	same	
+k130	same	
+k131	same	
+k132	same	
+k133	same	
+k134	same	
+k135	same	
+k136	less	squirrel→bird
+k137	same	
+k138	same	
+k139	same	
+k140	same	
+k141	same	
+k142	same	
+k143	same	
+k144	same	
+k145	wrong	how long→when
+k146	same	
+k147	same	
+k148	same	
+k149	same	
+k150	same	
+k151	less	gay→same-sex; garbled
+k152	same	
+k153	same	
+k154	same	
+k155	same	
+k156	same	
+k157	same	
+k158	same	
+k159	same	
+k160	wrong	come with→bring
+k161	same	
+k162	less	loses 'too late'
+k163	same	
+k164	same	
+k165	same	
+k166	wrong	where→when
+k167	same	
+k168	same	
+k169	less	cabin→basement; logs→petrified wood
+k170	same	
+k171	same	
+k172	less	loses 'top of hill'
+k173	same	
+k174	same	
+k175	less	apple→fruit
+k176	same	
+k177	same	
+k178	same	
+k179	same	
+k180	same	
+k181	same	
+k182	same	
+k183	less	oldest girl→older village
+k184	less	adds 'again'
+k185	same	
+k186	same	
+k187	same	
+k188	less	proud→father's joy-dignity
+k189	same	
+k190	same	
+k191	less	leave→make stay
+k192	same	
+k193	same	
+k194	same	
+k195	same	
+k196	same	
+k197	less	garbled: too soon
+k198	same	
+k199	same	
+k200	same	
+k201	same	
+k202	same	
+k203	same	
+k204	same	
+k205	same	
+k206	same	
+k207	same	
+k208	same	
+k209	same	
+k210	same	
+k211	less	sugar→sweet food
+k212	same	
+k213	same	
+k214	same	
+k215	same	
+k216	less	on hill→below hilltop
+k217	same	
+k218	same	
+k219	less	squirrel→tree-animal; moss→leaves
+k220	same	
+k221	same	
+k222	same	
+k223	same	
+k224	same	
+k225	design	past→future
+k226	same	
+k227	same	
+k228	same	
+k229	same	
+k230	same	
+k231	same	
+k232	same	
+k233	wrong	pretended→tried to sleep
+k234	same	
+k235	same	
+k236	same	
+k237	same	
+k238	same	
+k239	same	
+k240	same	
+k241	same	
+k242	same	
+k243	same	
+k244	same	
+k245	less	robin→bird
+k246	less	seemed→was
+k247	same	
+k248	same	
+k249	same	
+k250	same	
+k251	same	
+k252	same	
+k253	same	
+k254	same	
+k255	same	
+k256	same	
+k257	same	
+k258	same	
+k259	same	
+k260	same	
+k261	same	
+k262	same	
+k263	same	
+k264	same	
+k265	same	
+k266	same	
+k267	same	
+k268	same	
+k269	same	
+k270	same	
+k271	less	robin→bird; apple tree→tree
+k272	same	
+k273	less	crow→dark bird
+k274	same	
+k275	same	
+k276	less	garbled: through branches
+k277	less	for winter→after cold year
+k278	same	
+k279	same	
+k280	same	
+k281	same	
+k282	same	
+k283	same	
+k284	less	drooping→falling; squirrel→tree-animal
+k285	same	
+k286	same	
+k287	same	
+k288	wrong	not yet→no longer
+k289	same	
+k290	less	wild→homeless
+k291	same	
+k292	same	
+k293	same	
+k294	same	
+k295	same	
+k296	less	tomorrow→one coming day
+k297	same	
+k298	same	
+k299	same	
+k300	wrong	open→close
+k301	same	
+k302	less	laughed→glad to hear
+k303	less	mobile→telephone
+k304	same	
+k305	same	
+k306	same	
+k307	same	
+k308	same	
+k309	less	tomorrow→evening
+k310	same	
+k311	same	
+k312	same	
+k313	same	
+k314	same	
+k315	same	
+k316	same	
+k317	same	
+k318	same	
+k319	same	
+k320	same	
+k321	same	
+k322	same	
+k323	same	
+k324	same	
+k325	same	
+k326	same	
+k327	same	
+k328	same	
+k329	same	
+k330	same	
+k331	same	
+k332	same	
+k333	same	
+k334	same	
+k335	less	loses 'first'
+k336	less	some people→part of a person
+k337	same	
+k338	same	
+k339	same	
+k340	same	
+k341	same	
+k342	same	
+k343	same	
+k344	same	
+k345	same	
+k346	same	
+k347	same	
+k348	less	laughed→glad to hear
+k349	same	
+k350	same	
+k351	same	
+k352	same	
+k353	same	
+k354	same	
+k355	same	
+k356	same	
+k357	same	
+k358	same	
+k359	same	
+k360	wrong	who you are→what you think of me
+k361	same	
+k362	same	
+k363	same	
+k364	same	
+k365	same	
+k366	same	
+k367	less	drops simile
+k368	same	
+k369	same	
+k370	wrong	hovercraft→sailboat
+k371	same	
+k372	same	
+k373	same	
+k374	same	
+k375	wrong	gay→loves both sexes
+k376	same	
+k377	same	
+k378	same	
+k379	same	
+k380	same	
+k381	same	
+k382	same	
+k383	wrong	giver/receiver swapped
+k384	same	
+k385	same	
+k386	less	hunting→a particular hunt
+k387	same	
+k388	same	
+k389	same	
+k390	same	
+k391	same	
+k392	same	
+k393	same	
+k394	same	
+k395	same	
+k396	same	
+k397	same	
+k398	same	
+k399	same	
+k400	same	
+k401	same	
+k402	same	
+k403	same	
+k404	same	
+k405	less	valley→beneath earth
+k406	same	
+k407	same	
+k408	same	
+k409	same	
+k410	same	
+k411	same	
+k412	same	
+k413	same	
+k414	same	
+k415	same	
+k416	same	
+k417	same	

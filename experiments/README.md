@@ -268,15 +268,15 @@ Run `uv run python experiments/completeness.py score`.
 
 ## 15. Does the translator tell the truth?
 
-There are no subjects here, only checks. [The test](../site/test/translate.test.mjs) builds 4,000 English sentences from its word list. The translator accepts 2,668. Every result has to pass the checker, and a separate reader turns it back into English without seeing the original. 1,540 of those readings can go through the translator again, and all of them read the same the second time. Readings with "the" or a possessive are left out, because Nulsa can't carry "the".
+There are no subjects here, only checks. [The test](../site/test/translate.test.mjs) builds 4,000 English sentences from its word list. The translator accepts 2,720. Every result has to pass the checker, and a separate reader turns it back into English without seeing the original. 1,508 of those readings can go through the translator again, and all of them read the same the second time. Readings with "the" or a possessive are left out, because Nulsa can't carry "the".
 
 That does not prove that a translation is right. Two council members tried to break it four times, and each time found false translations that had passed everything above. Most came from *he* and *she*. The first time we fixed the cases. The second time we wrote [a check](../site/src/js/references.mjs) that works out whom each `h-` means. After the third we added [a test](../site/test/lost.test.mjs) that takes out one word at a time: if the Nulsa stays the same, that word was being lost in silence. It makes over 3,000 comparisons and finds none. The fourth time the English word itself had two meanings, as in "is this book free?", and the reading repeated it. The reader now prints a word with only one. All of the council's sentences are in the tests too.
 
-Of the 100 fresh sentences it translates 32. Of the first 182 everyday sentences it translates 73, but ten of those are stored phrases that we took from that same set.
+Of the 100 fresh sentences it translates 33. Of the first 182 everyday sentences it translates 75, but ten of those are stored phrases that we took from that same set.
 
 ## 16. Would more roots help?
 
-There are no subjects here, only counts. In [972 translations](completeness/) by two models, 872 of 3,401 content words are compounds, 478 different ones. We asked how many syllables would go if the costliest compounds became roots.
+There are no subjects here, only counts, made when Nulsa had 231 roots. In [972 translations](completeness/) by two models, 872 of 3,401 content words are compounds, 478 different ones. We asked how many syllables would go if the costliest compounds became roots.
 
 | New roots | Two syllables each | Three syllables each |
 | --- | --- | --- |
@@ -302,3 +302,28 @@ Run `uv run python experiments/root_size.py`.
 Two of the four misses are the same sentence, `or parne larni lala`, "the child only sang". Luna and Haiku read "is only a song", because `lala` can be either.
 
 **Caution.** These readers had the rule in front of them, in a slightly earlier wording. The newcomers in experiment 13 did not, so the two results can't be compared directly.
+
+## 18. Are the nine new roots understood?
+
+**Method.** The nine roots of 31 December 2026 went into the lexicon with their short meanings and no rules. GPT 6 Luna, Claude Haiku 5.5, Gemini 4 Hydrogen and DeepSeek V4 Pro read [28 sentences](nine-roots/sentences.tsv). We had written down what each means. Four of the 28 were trials with no right answer. Then we wrote the rules and the same four read [14 new sentences](nine-roots/sentences-2.tsv). Opus marked the readings, so check [the marks](nine-roots/marks.tsv).
+
+**Result.** 82 of 92 readings were right in every part before the rules, and 53 of 56 after. Of the ten misses in the first round, three got the new root right and something else wrong.
+
+- **Big enough.** `mawi tarpa`, enough in a big way, failed with two of four. `tarpi mawa` worked with all four.
+- **Too.** `maponnama`, beyond the limit, was read as *too* in five of eight cases without an entry and in 16 of 16 with one. `tarponnama`, beyond enough, did well too, but it means something else: a bath can be more than warm enough without being too hot.
+- ***Duty* for *should*.** `ir ye karti pakwa` was read as an obligation or as "dutifully" by three of four, so *should* did need a root.
+- **Not advised.** `ir ye ak paspi salsa` only denies the advice, yet all four read "you should not go". With the rule in front of them, only Haiku read a similar sentence exactly. Two made it "you needn't wait" and one "you shouldn't wait". People will slip here too.
+
+**Our mistake.** One sentence is left out of the count. In `ar fampe parnu rasa on he nalta` we meant the child by `he`, but it points to the first one named, the parent. Two of four read it as the grammar says. The rule now names the person inside the clause.
+
+**Changed since.** *White* was `sarna` in this test and is now `maspa`. The readers had the dictionary, so the test says nothing about how any root sounds.
+
+**Caution.** Opus first counted 85 and 55, and Astra found the readings that were marked too kindly. The second round tested the rules by which we had just repaired the first, on the same models.
+
+## 19. Which things does Nulsa miss most?
+
+There are no subjects here, only counts. In the 2,044,152 English sentences of Tatoeba we counted the nouns that the translator's word list lacks. The first dozen things, picked from the list by Opus, who skipped people, places and whatever plainly has a compound, such as *movie*, a moving picture. Plurals count, and so do *telephone*, *bike*, *kitten* and *puppy*: *dog* 10,903, *phone* 6,158, *cat* 5,541, *coffee* 4,153, *train* 4,152, *bus* 4,084, *table* 3,687, *bicycle* 3,189, *wine* 2,364, *horse* 2,272, *tea* 2,212 and *apple* 2,146. For comparison: *tree* 4,800, *animal* 2,741, *plant* 1,540, *salt* 759, *oak* 165.
+
+**Cautions.** Tatoeba is written by language learners and their helpers, so it is full of trains, dogs and people called Tom. English decides what counts as one word. And a missing word may only need a compound.
+
+Run `uv run python experiments/missing_things.py` with the English export of Tatoeba.

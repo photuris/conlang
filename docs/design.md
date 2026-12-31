@@ -19,7 +19,7 @@ This is also a list of what goes wrong between people and AI systems. "The tests
 | --- | --- | --- |
 | Esperanto | Lego words, the table of correlatives | Any root can be an affix, and compounds state how their parts relate, so a boathouse and a houseboat cannot be confused. The table of small words is a grid of vowels and consonants. |
 | Lojban | Every sentence has one parse, vocabulary built by computer | Kept both. Dropped numbered argument slots, which are hard to memorise, for five endings that never change. |
-| Toki Pona | A small vocabulary that nudges thought | 231 roots, but precise ones. |
+| Toki Pona | A small vocabulary that nudges thought | 240 roots, but precise ones. |
 | Ithkuil | Meaning packed into grammar | Only as much as fits in two vowels. |
 | Quenya | Open syllables, liquids and nasals, the linking *n* | The sound of the whole language. |
 | Arabic and Hebrew | Consonants hold the concept, vowels shift it | Every root is two consonant slots. The first vowel says in what respect, the last says what part. |
@@ -53,7 +53,7 @@ It costs two things:
 
 ## What earns a root
 
-Nulsa's root shape allows 315 roots. Eighteen sound rude somewhere and 231 are used, so 66 are left.
+Nulsa's root shape allows 315 roots. Eighteen sound rude somewhere and 240 are used, so 57 are left.
 
 Look for a compound or a phrase first. A meaning earns a root only if it passes all three tests:
 
@@ -69,11 +69,13 @@ This rule dates from 29 December 2026 and applies to new roots only. A day later
 
 **Words may still change.** On 30 December 2026 the owner decided that published words can be taken back, because nobody has learned them yet. That ends on the day somebody does. Until then a change still needs the owner's yes.
 
+On 31 December 2026 the owner approved nine more short roots. Seven were named, *laugh, enough, allow, push, pull, white* and *should*, and the council filled the other two places with *sit* and *stand*. For the first six every compound had failed. *Should* had no working form, and *duty* can't stand in for it. *Sit* and *stand* could be said, but only in six syllables or more. The old word for *sit*, `palkonrarenmana`, is withdrawn, the first published word to be taken back. `falsa`, full, stays where it is.
+
 **The first 212 roots had no such test.** Opus wrote 229 meanings in one sitting, field by field, from general knowledge and without a frequency list. It then cut 17 to save shapes, mostly on the guess that a compound would do. Astra and Neon chose sounds for that list and were not asked about the meanings. *Salt* was one of the 17, and Nulsa still cannot say it. The owner doubted that every root was a core concept, and the ranking supports them: newcomers recognised a stand-in for most of the lowest 60. The 18 roots added later had one test: does a clear compound or phrase already say it?
 
-**A reserve.** If the shapes run out, a root could take a third slot, as in `saralta`. Unspaced text still splits only one way if that slot is a cluster other than `nt`, `nk` or `ns`, which [a script](../experiments/longer_roots.py) proves. That allows up to 5,985 more shapes. We have not studied how such roots sound, how easily they are misheard or which are rude, and we have not built any.
+**A second length.** A root could take a third slot, as in `saralta`. Unspaced text still splits only one way if that slot is a cluster other than `nt`, `nk` or `ns`, which [a script](../experiments/longer_roots.py) proves. That allows up to 5,985 more shapes. We have not studied how such roots sound, how easily they are misheard or which are rude, and we have not built any.
 
-**Safe sounds.** Two words that could fill the same place in the same sentence may not sound alike. That turned down several good shapes. `kansa` could not mean "tired", because `kansi maha`, works tiredly, is too close to `pansi maha`, works again. It means "itch".
+**Safe sounds.** Two words that could fill the same place in the same sentence may not sound alike. That turned down several good shapes. `kansa` could not mean "tired", because `kansi maha`, works tiredly, is too close to `pansi maha`, works again. It means "itch". For the nine roots of 31 December we [counted how often](../council/41-rulings.md) each sound-alike fills the same place in our translations. *Allow* could not be `pama`, because `tama`, hope, takes the same kind of clause, and *white* could not be `falka`, because a bird can be `farka`, above. Before anything was published it was `sarna` for a while, which means scabies in Spanish and Portuguese, and then `nalpa`, which is too close to `ralpa`, cold, for milk and snow. Astra caught both. It is now `maspa`, from Greek *áspro*.
 
 ## Female and male
 
@@ -145,7 +147,7 @@ Details are in the [experiment log](../experiments/README.md).
 3. Test whether anyone hears `il` as "must differ".
 4. Test whether listeners confuse a word with its opposite. `lankontarsa`, short, begins with the same `lank-` as `lanka`, long. If they do, put the commonest opposites through the rest of the [root test](#what-earns-a-root).
 5. Settle "fixed per child". One learner wrote `ol sanko ox parne`, a fixed bed for each child, which the rules forbid in favour of `il sanko ox parne`. Its reader understood it anyway. The learner may have the better idea.
-6. Decide how far to grow. The council advises [about 240 short roots and a trial of 40 longer ones](roots.md#would-more-roots-help) for things that no compound describes. The owner chooses.
-7. Find a way to say *should* and to compare amounts. Our first tries [were misread](roots.md#what-nulsa-cannot-say).
-8. Find words for *laugh*, *salt*, *enough*, *cat*, *white*, *push*, *pull* and *allow*. The best compounds we could make for them failed.
+6. Decide whether to add longer roots by [the rule we propose](roots.md#core-words-and-compressed-words). The owner chooses.
+7. Find a way to compare amounts and to say *no more than*. Our first try [was misread](roots.md#what-nulsa-cannot-say).
+8. Find words for *salt*, *cat* and *dog*. That waits for step 6.
 9. Decide whether official status deserves its own marking.

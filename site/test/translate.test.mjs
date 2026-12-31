@@ -75,6 +75,37 @@ const PAIRS = {
   'Only Tom knows this book.': 'ar larni he Tom ul karyo sanya.',
   'Only the child did not sleep.': 'ar larni parne ak pakwa.',
   'Please give only this book to me.': 'um ye ul larni karyo wu farma.',
+  'You should sleep.': 'ar ye paspi pakwa.',
+  'I love rain and snow.': 'ar we mafo ax ralpanmafo lawa.',
+  'You should eat every day.': 'ar al kani ux ye paspi fanka.',
+  'You should not go.': 'ar paspa on ye ak salsa.',
+  'You should never go.': 'ar paspa on al tampi ux ye ak salsa.',
+  'Should I wait?': 'as we paspi sasta.',
+  'You are allowed to go.': 'ak em ak ye salsa.',
+  'You are not allowed to go.': 'em ak ye salsa.',
+  'The parent lets the child play.': 'ar fampe rasa on parne nalta.',
+  'I do not allow you to take this book.': (
+    'ar we ak rasa on ye ul karyo kalka.'
+  ),
+  'Let him sleep.': 'um ye rasa on he pakwa.',
+  'Tom is allowed to go.': 'ak em ak he Tom salsa.',
+  'There is not enough water here.': 'ar ul paxi ux ak tarpi fasko kaya.',
+  'I like this book again.': 'ar we ul karyo pansi lati lawa.',
+  'My father should go.': 'ar wi nantanfampe paspi salsa.',
+  'If Tom comes, I will let him stay.': (
+    'ar an he Tom fara ux we sari rasa on he mana ux.'
+  ),
+  'Let’s sleep.': 'um we pakwa.',
+  'I have enough food.': 'ar we tarpi kaso ralya.',
+  'The food is not sweet enough.': 'ar kaso ak tarpi salta.',
+  'The water is too hot.': 'ar fasko maponnami karma.',
+  'You have too many books.': 'ar ye maponnami karyo ralya.',
+  'I ate too much.': 'ar we maponnami fanka.',
+  'Push the door.': 'um ye panto palsa.',
+  'The child pulls the boat to the house.': 'ar parne maxo narpu larka.',
+  'The white bird laughed.': 'ar maspi marke lafa.',
+  'Please sit down.': 'um ye mali larsa.',
+  'The child stood up.': 'ar parne mali sampa.',
 };
 
 test('sentences come out as the grammar says', () => {
@@ -153,6 +184,19 @@ const ATTACKS = [
   'I have only two books.', 'Every child reads only one book.',
   'Only two birds fell.', 'I have only a few books.',
   'The child only slept.', 'I am the only child.', 'This is only a book.',
+  'The water should be hot.', 'It should rain.', 'He should be here.',
+  'The rain should fall.', 'No child should sleep.', 'Shouldn’t you go?',
+  'If you should see Tom, wait.', 'You were allowed to go.',
+  'You are always allowed to go.', 'I sleep too.', 'Am I allowed to go?',
+  'Tom will let him stay.', 'Tom wants him to stay.', 'He lets him stay.',
+  'The child allows him to stay.',
+  'I like this book too much.', 'I like this book enough.',
+  'Only the child should not go.',
+  'I allow no one to sit.', 'I let nobody go.',
+  'You should drink enough water and sleep.',
+  'He runs fast enough.', 'I have too many big books.',
+  'You should probably go.', 'Tom is always allowed to go.',
+  'The box is too heavy to carry.', 'I allow that he sleeps.',
 ];
 
 test('it refuses every sentence that the council broke it with', () => {
@@ -200,6 +244,18 @@ test('the reading never repeats an English word with two meanings', () => {
   assert.equal(read('The child is bright.'), 'A child is shining.');
   assert.equal(read('I see a bug.'), 'I see a software bug.');
   assert.equal(read('He told a lie.'), 'The one last named tells a lie.');
+  assert.equal(
+    read('There is not enough water here.'),
+    'Not enough water is here.',
+  );
+  assert.equal(
+    read('There is not enough water.'),
+    'There is not enough water.',
+  );
+  assert.equal(
+    read('There are not many birds.'),
+    'There are not many birds.',
+  );
   const shown = ENGLISH.filter((w) => w.shown);
   shown.forEach((w) => assert.notEqual(w.shown, w.english));
   assert.ok(shown.length > 10);
@@ -213,6 +269,15 @@ test('it offers every reading and picks none', () => {
     'ar hi karyo fahannarye karyonparta.',
   ]);
   assert.equal(said('Today it is cold.').length, 2);
+  assert.deepEqual(said('Let us go.'), [
+    'um ye rasa on we salsa.', 'um we salsa.',
+  ]);
+  assert.equal(said('Please let us go.').length, 2);
+  assert.equal(said('The man should not read his book.').length, 2);
+  assert.deepEqual(said('I drink too much water and sleep.'), [
+    'ar we maponnami fasko ax pakwo narsa.',
+    'ar we maponnami fasko narsa. ar we pakwa.',
+  ]);
   assert.equal(said('Tom sees his brother.').length, 2);
   assert.deepEqual(
     said('I don’t know if it is raining.'),
@@ -297,6 +362,10 @@ function* sentences(count) {
     () => `${who()} will ${pick(['', 'not '])}${deed()}`,
     () => `${who()} can ${pick(['', 'not '])}${deed()}`,
     () => `${who()} did not ${deed()}`,
+    () => `${who()} should ${pick(['', 'not '])}${deed()}`,
+    () => `${who()} will let ${thing()} ${pick(doing)}`,
+    () => `${noun()} is ${pick(['too ', ''])}${pick(states)}`,
+    () => `${who()} will ${pick(seeing)} ${pick(['too many', 'enough'])} birds`,
     () => `I will ${deed()} ${pick(places)} ${noun()}`,
     () => `you are ${pick(['', 'not ', 'still '])}${pick(states)}`,
     () => `there is ${noun()} ${pick(places)} ${noun()}`,

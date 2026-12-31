@@ -81,7 +81,7 @@ const SMALL = new Set([
   ...(
     'not to of for about from and or because if so that who which what where '
     + 'when why how with much can could will shall must may have has had been '
-    + 'there let '
+    + 'there let letus should enough too allowed '
     + 'please very than many few yet anymore any more never no longer still '
     + 'already almost only seem seems always often going whether say tell be '
     + 'one but'
@@ -91,10 +91,16 @@ const CONTRACTIONS = [
   [/\bcan't\b/gi, 'can not'], [/\bcannot\b/gi, 'can not'],
   [/\bwon't\b/gi, 'will not'], [/n't\b/gi, ' not'], [/'m\b/gi, ' am'],
   [/'re\b/gi, ' are'], [/'ll\b/gi, ' will'], [/'ve\b/gi, ' have'],
-  [/\blet's\b/gi, 'let us'],
+  // "Let us go" can also ask for leave. "Let's go" can't.
+  [/\blet's\b/gi, 'letus'],
   [/\b(it|he|she|that|there|what|who|where)'s\b/gi, '$1 is'],
   [/'s\b/gi, " 's"],
 ];
+
+/** Enough, and too much. */
+export const AMOUNTS = ['tarpi', 'maponnami'];
+const LOSES = 'I would lose part of this. Use “must” or “may” without '
+  + '“always”, “never” or “still”.';
 
 export function tokens(sentence) {
   const plain = CONTRACTIONS.reduce(
@@ -113,6 +119,8 @@ const usesGap = (clause) => ['o', 'u', 'e'].some((v) => clause[v]?.gap)
   || Boolean(clause.on && usesGap(clause.on));
 const map = (found, change) => found.map(([value, j]) => [change(value), j]);
 export const role = (word, vowel) => word.slice(0, -1) + vowel;
+/** In "Tom lets him stay", him is not Tom. */
+const notSubject = (who) => ({ ...who, isObject: true });
 
 function number(value) {
   if (value > 999) return null;
@@ -201,7 +209,10 @@ export class English {
 
   qualities(i) {
     const none = [[[], i]];
-    const some = this.look(i, 'quality', 'base').flatMap(
+    // "Enough food" is an amount, and noun() reads it.
+    const some = this.look(i, 'quality', 'base').filter(
+      ([entry]) => entry.nulsa !== 'tarpa',
+    ).flatMap(
       ([entry, j]) => map(this.qualities(j), (rest) => [entry, ...rest]),
     );
 
@@ -273,6 +284,10 @@ export class English {
       ...(this.at(j, 'many') ? [[{ ...start, count: 'panyi' }, j + 1]] : []),
       ...(this.at(j, 'few', 'a few')
         ? [[{ ...start, count: 'panyontarsi' }, j + 1]] : []),
+      ...(this.at(j, 'enough') && !Object.keys(start).length
+        ? [[{ count: 'tarpi' }, j + 1]] : []),
+      ...(this.at(j, 'too many', 'too much') && !Object.keys(start).length
+        ? [[{ count: 'maponnami' }, j + 2]] : []),
     ]);
     const plain = then(counted, (start, j) => then(
       this.qualities(j),
@@ -283,7 +298,10 @@ export class English {
         // "A glass" isn't glass, and "a light" isn't light.
         entry.kind === 'mass' ? !['a', 'al'].includes(start.which)
           : bare || entry.form === 'plural' || Object.keys(start).length > 0
-      )).map(([entry, end]) => [{
+      )
+        // "Enough big houses" and "big enough houses" would look alike.
+        && !(qualities.length && AMOUNTS.includes(start.count)))
+      .map(([entry, end]) => [{
         type: 'noun',
         word: entry.nulsa,
         label: entry.english,
@@ -492,9 +510,11 @@ export class English {
         ? [] : map(forWhom(i), (u) => ({ u })))],
       o: () => [[{}, i]],
       W: () => [[{}, i]],
-      eo: () => then(this.object(i, gap), (o, j) => [
+      // "Eat every day" is about when, and not about what.
+      eo: () => (entry.frame.split('+').includes('e')
+        && this.everyTime(i).length ? [] : then(this.object(i, gap), (o, j) => [
         [{ o }, j], ...map(forWhom(j), (u) => ({ o, u })),
-      ]),
+      ])),
       eu: () => [...alone(), ...then(to(i), (u, j) => [
         [{ u }, j],
         ...map(this.company(j, gap, entry), (found) => ({ ...found, u })),
@@ -517,6 +537,16 @@ export class English {
         ...map(this.clauseAfter(j, gap), (on) => ({ u, on })),
       ]),
       that: () => map(this.clauseAfter(i, gap), (on) => ({ on })),
+      // "Let him sleep", "allow him to sleep". "Let's sleep" is a request.
+      lets: () => (gap ? [] : then(this.joined(i, OBJECTS), (who, j) => {
+        const isLet = entry.english === 'let';
+        if (!isLet && !this.at(j, 'to')) return [];
+
+        return map(
+          this.verb(isLet ? j : j + 1, 'base', notSubject(who)),
+          (on) => ({ on }),
+        );
+      })),
     };
 
     return entry.frame.split('+').flatMap((frame) => map(
@@ -544,7 +574,8 @@ export class English {
           subject,
           kind: 'verb',
           word: entry.nulsa.split(' ').at(-1),
-          helpers: entry.nulsa.split(' ').slice(0, -1),
+          // Part of the word, as in "lati lawa". Nothing may split them.
+          fixed: entry.nulsa.split(' ').slice(0, -1),
           notes: [entry.note],
           past: entry.form === 'past',
           tail: [...before, ...after],
@@ -568,7 +599,7 @@ export class English {
       }));
       const other = entry.english === 'want' && !gap
         ? then(this.joined(j, OBJECTS), (who, k) => (this.at(k, 'to')
-          ? map(this.verb(k + 1, 'base', who), (on) => ({
+          ? map(this.verb(k + 1, 'base', notSubject(who)), (on) => ({
             subject,
             on,
             kind: 'verb',
@@ -594,15 +625,22 @@ export class English {
       this.tail(j),
       (tail) => ({ ...clause, tail }),
     ));
-    const very = this.at(i, 'very') ? i + 1 : i;
-    const qualities = this.look(very, 'quality', 'base').map(([e, j]) => [{
-      ...base,
-      kind: 'state',
-      word: e.nulsa,
-      frame: e.frame,
-      notes: [e.note],
-      helpers: very > i ? ['mawi'] : [],
-    }, j]);
+    const degree = { very: 'mawi', too: 'maponnami' }[this.low[i]];
+    if (degree) this.at(i, this.low[i]);
+    const qualities = this.look(degree ? i + 1 : i, 'quality', 'base').map(
+      ([e, j]) => [{
+        ...base,
+        kind: 'state',
+        word: e.nulsa,
+        frame: e.frame,
+        notes: [e.note],
+        helpers: degree ? [degree] : [],
+      }, j],
+    ).flatMap(([clause, j]) => [
+      [clause, j],
+      ...(!degree && clause.word !== 'tarpa' && this.at(j, 'enough')
+        ? [[{ ...clause, helpers: ['tarpi'] }, j + 1]] : []),
+    ]);
     const minded = then(
       qualities.filter(([c]) => c.word === 'tarma'),
       (clause, j) => (this.at(j, 'of')
@@ -682,9 +720,19 @@ export class English {
         const going = this.at(j, 'going to')
           ? this.verb(j + 2, 'base', subject, gap) : [];
 
+        const allowed = this.at(j, 'allowed to')
+          ? this.verb(j + 2, 'base', subject, gap) : [];
+
         return [
           ...map(this.state(j, subject, gap), (c) => ({ ...c, ...mid })),
           ...map(going, (c) => ({ ...c, ...mid, future: true })),
+          ...map(allowed, (c) => ({
+            ...c,
+            force: mid.no ? 'em ak' : 'ak em ak',
+            isAllowed: true,
+            refuse: Object.keys(mid).some((key) => key !== 'no')
+              || ![undefined, 'ak'].includes(mid.no) ? LOSES : undefined,
+          })),
         ];
       }
       if (helper === 'have') {
@@ -700,6 +748,19 @@ export class English {
         ...this.verb(j, 'base', subject, gap),
         ...(this.at(j, 'be') ? this.state(j + 1, subject, gap) : []),
       ];
+      if (helper === 'should') {
+        // "Ak paspi" only denies the advice. This advises against it.
+        return map(base, (c) => (Object.keys(mid).length ? {
+          kind: 'verb',
+          word: 'paspa',
+          on: { ...c, ...mid },
+          should: c,
+          notes: [],
+          tail: [],
+        } : {
+          ...c, should: c, helpers: ['paspi', ...(c.helpers ?? [])],
+        }));
+      }
       const force = {
         can: (c) => ({ ...c, helpers: ['kati', ...(c.helpers ?? [])] }),
         will: (c) => ({ ...c, future: true }),
@@ -716,11 +777,7 @@ export class English {
         const plain = isDuty ? {} : mid;
         const isMore = isDuty && Object.keys(mid).some((key) => key !== 'no');
         if (isMore) {
-          return map(base, (c) => ({
-            ...c,
-            refuse: 'I would lose part of this. Use “must” or “may” without '
-              + '“always”, “never” or “still”.',
-          }));
+          return map(base, (c) => ({ ...c, refuse: LOSES }));
         }
 
         return mid.no && mid.no !== 'ak' && plain !== mid
@@ -740,7 +797,7 @@ export class English {
     if (word in BE && word !== 'be') return [['be', i + 1, BE[word]]];
     const same = {
       can: 'can', could: 'can', will: 'will', shall: 'will', must: 'must',
-      may: 'may', have: 'have', has: 'have', had: 'have',
+      may: 'may', should: 'should', have: 'have', has: 'have', had: 'have',
     }[word];
 
     return same ? [[same, i + 1]] : [];
@@ -803,6 +860,8 @@ export class English {
         word: 'kaya',
         notes: [],
         no,
+        // "Not enough water" denies the "enough".
+        isLate: Boolean(no),
         tail,
         past: ['was', 'were'].includes(this.low[i + 1]),
       }),
@@ -942,9 +1001,11 @@ export class English {
     const never = this.at(i, 'never');
     const start = i + (no ? 2 : Number(never));
     const mid = { ...(no && { no: 'ak' }), ...(never && { no: 'ak', never }) };
-    const us = this.at(i, 'let us') ? this.verb(i + 2, 'base', {
-      type: 'pronoun', base: 'w',
-    }) : [];
+    const us = this.at(i, 'letus', 'let us') ? this.verb(
+      this.at(i, 'letus') ? i + 1 : i + 2,
+      'base',
+      { type: 'pronoun', base: 'w' },
+    ) : [];
     const be = this.at(start, 'be') ? this.state(start + 1, you) : [];
 
     const front = i === 0 && this.at(i, 'if')

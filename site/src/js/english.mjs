@@ -30,6 +30,9 @@ export function splitSentences(text) {
 const REFUSED_JOIN = 'I can’t join these with “and” or “but” without losing '
   + 'part of the first one. Write two sentences.';
 
+const TWO_WAYS = 'The part after “and” can be a thing or something you do. '
+  + 'Write two sentences.';
+
 /** Is there anything here that a second verb would have to share? */
 function isPlain(clause, isShared) {
   const { subject, tail = [] } = clause;
@@ -125,7 +128,9 @@ function joined(words, joint, index, options) {
   };
   const shared = ends
     .flatMap((end) => parse([...words.slice(0, end), ...rest]))
-    .filter((clause) => !isRequest(clause) && clause.subject);
+    // Nobody snows, so "I love rain and snow" has one meaning.
+    .filter((clause) => !isRequest(clause) && clause.subject
+      && clause.frame !== 'W');
   if (!shared.length) return {};
   if (!isPlain(one.clause, true) || subject.type === 'pair') {
     return { refused: REFUSED_JOIN };
@@ -166,12 +171,15 @@ export function translateSentence(sentence, { index, phrases }, options = {}) {
   if (missing.length) return { missing: [...new Set(missing)] };
   const isQuestion = /\?\s*$/.test(sentence);
   const clauses = english.sentence(isQuestion);
-  if (clauses.length) return write(clauses, options);
   const joint = words.findIndex((w, i) => (
     ['and', 'but'].includes(w.toLowerCase()) && i > 1
   ));
   const { pair, refused } = joint > 0 && !isQuestion
     ? joined(words, joint, index, options) : {};
+  // In "I drink water and sleep", sleep may be a thing or a deed.
+  if (clauses.length && refused) return { refused: TWO_WAYS };
+  const whole = clauses.length ? write(clauses, options) : {};
+  if (clauses.length && !pair) return whole;
   if (refused) return { refused };
   // Is "only" all that stands in the way?
   const rest = words.filter((w) => w.toLowerCase() !== 'only');
@@ -184,12 +192,14 @@ export function translateSentence(sentence, { index, phrases }, options = {}) {
     };
   }
   if (!pair) {
-    return { stuck: words.slice(english.reached).join(' ') || words.at(-1) };
+    const stuck = words.slice(english.reached).join(' ') || words.at(-1);
+
+    return { stuck: stuck.replace(/\bletus\b/i, 'let’s') };
   }
   const all = (key) => pair.flatMap((half) => half[key]);
 
   return {
-    readings: [{
+    readings: [...(whole.readings ?? []), {
       nulsa: pair.map((half) => half.nulsa).join(' '),
       named: pair[1].named,
       notes: [...new Set(all('notes'))],

@@ -43,6 +43,12 @@ const CONTROL = {
   nahi: 'want', lansi: 'try', tari: 'need', mali: 'begin', sarmi: 'continue',
   nari: 'learn', tami: 'hope', rani: 'choose', larpi: 'pretend',
 };
+/** How much of a thing, or of a quality. */
+const AMOUNTS = {
+  panya: 'many', panyontarsa: 'few', tarpa: 'enough', maponnama: 'too much',
+};
+/** Helpers that the English verb says for itself. */
+const HELPERS = ['kati', 'sari', 'malki', 'kaski', 'mawi', 'paspi'];
 const LINKS = {
   a: 'that is also', e: 'from', i: 'like', o: 'of', u: 'for',
 };
@@ -165,9 +171,7 @@ export function reader(rows) {
             return;
           }
           const known = find(word, 'quality') ?? find(word, 'noun', 'mass');
-          const name = count(w.text)
-            || (word === 'panya' && 'many')
-            || (word === 'panyontarsa' && 'few')
+          const name = count(w.text) || AMOUNTS[word]
             || known?.english || nounName(word).name;
           found.push(`${name}${remark}`);
         }
@@ -222,14 +226,15 @@ export function reader(rows) {
       );
       const number = qualities.flatMap((q) => q.parts)
         .map((p) => (p.kind === 'word' ? count(p.text) || (
-          /^panya|^panyon/.test(bare(p.text).word) && 'many') : ''))
+          bare(p.text).word in AMOUNTS && 'many') : ''))
         .find(Boolean);
       const isPlural = number && number !== '1' && !isMass;
       const [first, ...rest] = noun.split(' ');
       const shown = isPlural
         ? [find(word, 'noun')?.forms || plural(first), ...rest].join(' ')
         : noun;
-      const phrase = [...words, shown].join(' ') + remark;
+      const phrase = [...words, shown].join(' ')
+        .replace(/too much(?= )/, isPlural ? 'too many' : 'too much') + remark;
       const picks = {
         al: `every ${phrase}`,
         ul: `this ${phrase}`,
@@ -253,7 +258,14 @@ export function reader(rows) {
       const text = `${pick ? picks[pick] : single}${relative}`;
 
       return {
-        text, subject: text, base: isPlural ? 'many' : 'n', pick, phrase,
+        text,
+        subject: text,
+        base: isPlural ? 'many' : 'n',
+        pick,
+        phrase,
+        isAmount: qualities.flatMap((q) => q.parts).some(
+          (p) => p.kind === 'word' && bare(p.text).word in AMOUNTS,
+        ),
       };
     }
 
@@ -334,7 +346,7 @@ export function reader(rows) {
       const has = ['e', 'o', 'u'].filter((v) => found[v]).join('');
       const sorted = (letters) => [...letters].sort().join('');
       const fits = (row) => row.frame.split('+').some(
-        (f) => (f === 'that' ? found.on
+        (f) => (['that', 'lets'].includes(f) ? found.on
           : [f, f.replace('u', '')].some((g) => sorted(g) === sorted(has))),
       );
 
@@ -359,7 +371,7 @@ export function reader(rows) {
       const { word, remark } = bare(last.text);
       const place = this.place(last.text, qualities);
       if (place && !find(word, 'noun')) {
-        return { ...be, rest: place, lead: o ?? e };
+        return { ...be, isWhere: true, rest: place, lead: o ?? e };
       }
       const helpers = qualities.flatMap((q) => q.parts).map((p) => p.text);
       // "Lati lawa", love slightly, is how to say like.
@@ -399,8 +411,11 @@ export function reader(rows) {
         return { ...be, rest: `${ing(verb.english)}${remark}`, isIt: true };
       }
       const mindful = quality?.frame === 'e';
+      if (word === 'paspa' && !e && !o && found.on) {
+        return { ...be, rest: 'advisable', isIt: true };
+      }
       const described = noun && helpers.some((w) => !(w in CONTROL)
-        && !['kati', 'sari', 'malki', 'kaski', 'mawi', 'pansi'].includes(w)
+        && ![...HELPERS, 'pansi'].includes(w)
         && find(plain(w), 'quality'));
       if (quality && !described && (mindful ? e : o && !(e && verb))) {
         // Nulsa says "the door is open" and "the door opens" the same way.
@@ -473,8 +488,12 @@ export function reader(rows) {
       const words = qualities.flatMap((q) => q.parts)
         .filter((p) => p.kind === 'word').map((p) => p.text)
         .filter((w) => !used.includes(w));
+      const degree = said.isQuality
+        && { maponnami: 'too', tarpi: 'enough' }[words.find((w) => (
+          ['maponnami', 'tarpi'].includes(w)))];
       const manners = words.filter((w) => !(w in CONTROL)
-        && !['kati', 'sari', 'malki', 'kaski', 'mawi'].includes(w));
+        && !HELPERS.includes(w)
+        && !(degree && ['maponnami', 'tarpi'].includes(w)));
       const tail = manners.map((w) => {
         const known = find(plain(w), 'manner');
         if (w === 'raxi') return 'together';
@@ -486,6 +505,7 @@ export function reader(rows) {
         if (said.isQuality) rest = `very ${rest}`;
         else tail.push('greatly');
       }
+      if (degree) rest = degree === 'too' ? `too ${rest}` : `${rest} enough`;
       rest = [rest, ...tail].filter(Boolean).join(' ');
       words.filter((w) => w in CONTROL).reverse().forEach((w) => {
         rest = `to ${verb} ${rest}`.trim();
@@ -504,8 +524,14 @@ export function reader(rows) {
       const now = third ? has : verb;
       const no = denials.join(' ');
       const almost = words.includes('kaski') ? 'almost ' : '';
+      // "Ak paspi" only denies the advice. "Should not" would say more.
+      if (words.includes('paspi') && no) {
+        return `${is} under ${no === 'ak' ? 'no' : `(${no})`} advice to `
+          + `${verb} ${rest}`;
+      }
       const modal = [
         force === 'must' && force,
+        words.includes('paspi') && 'should',
         words.includes('sari') && 'will',
         words.includes('kati') && 'can',
       ].filter(Boolean);
@@ -606,8 +632,13 @@ export function reader(rows) {
           const isNotAll = isNot && lead?.pick === 'al' && lead.isAfterNo;
           if (isNone) lead.subject = `no ${lead.phrase}`;
           if (isNotAll) lead.subject = `not every ${lead.phrase}`;
+          // "Not enough water is here" isn't "enough water is not here".
+          const isFewer = isNot && lead?.isAmount && lead.isAfterNo
+            && !said.isThere;
+          if (isFewer) lead.subject = `not ${lead.subject}`;
           const isNever = isAlways && isNot;
-          const no = isNone || isNotAll || isNever ? [] : denials;
+          const no = isNone || isNotAll || isFewer || isNever
+            ? [] : denials;
           const often = isAlways && (isNever ? 'never' : 'always');
 
           return { said, text: this.finite(said, qualities, no, often) };
@@ -621,8 +652,13 @@ export function reader(rows) {
       }
       if (said.isIt) lead = 'it';
       if (said.isThere) lead = 'there';
-      if (said.isWhere || this.context.isRequest) {
-        late.unshift(...early.splice(0));
+      // "A bird is near the house", but a reason in front stays there.
+      const isReason = (part) => /^(because|if|so that) /.test(part);
+      if (this.context.isRequest) late.unshift(...early.splice(0));
+      if (said.isWhere) {
+        const places = early.filter((part) => !isReason(part));
+        early.splice(0, early.length, ...early.filter(isReason));
+        late.unshift(...places);
       }
       const start = early.length ? `${early.join(', ')}, ` : '';
       const text = [lead ?? (said.lead ? '' : 'someone or something'), joined,

@@ -29,3 +29,10 @@ society: free, at liberty; dignity
 space: left, the left side; right, the right side
 motion: wait
 quality: only
+feeling: laugh
+quality: enough
+speech: allow, let
+motion: push; pull
+sight: white
+society: should, be advisable
+motion: sit; stand, be upright

@@ -147,6 +147,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `nafa` | clean | Arabic *naẓīf* |
 | `kaska` | almost | Basque *kasik* |
 | `larna` | only | coined |
+| `tarpa` | enough | Finnish *tarpeeksi* |
 
 ## Sight
 
@@ -159,6 +160,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `talsa` | sea-hue, the hue between green and blue | Greek *thalassa* |
 | `nala` | dusk, the hue between blue and purple | Korean *noeul* |
 | `larma` | rose, the hue between purple and red | coined |
+| `maspa` | white | Greek *áspro* |
 
 ## Motion
 
@@ -174,6 +176,10 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `kanya` | carry | Warlpiri *kanyi* |
 | `lakwa` | send | coined |
 | `sasta` | wait | Italian *sosta* |
+| `palsa` | push | Latin *pulsāre* |
+| `larka` | pull | Thai *lâak* |
+| `larsa` | sit | Arabic *jalasa* |
+| `sampa` | stand, be upright | Swahili *simama* |
 
 ## Deed
 
@@ -262,6 +268,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `fata` | promise | Hebrew *havtaḥa* |
 | `sansa` | meaning | Latin *sensus* |
 | `kalta` | mistake | Hindi *galtī* |
+| `rasa` | allow, let | Japanese *yurusu* |
 
 ## Feeling
 
@@ -277,6 +284,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `sarsa` | calm | coined |
 | `panka` | shame | Quechua *p'inqay* |
 | `ranta` | longing | Malay *rindu* |
+| `lafa` | laugh | English *laugh* |
 
 ## Society
 
@@ -288,6 +296,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `raha` | peace | Finnish *rauha* |
 | `malya` | free, at liberty | Tagalog *malaya* |
 | `lalta` | dignity | Spanish *alteza* |
+| `paspa` | should, be advisable | Swahili *-paswa* |
 
 ## Abstract
 
@@ -439,6 +448,7 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `manyennarsa` | drink-from-animal | milk, drink from an animal |
 | `manyenparna` | child-from-animal | young animal |
 | `manyonlaponsana` | part-of-end-of-animal | tail |
+| `maponnama` | surpass-of-edge | too much, too, beyond the limit |
 | `markenparna` | child-from-bird | chick, young of a bird |
 | `markensaya` | seed-from-bird | egg, seed from a bird |
 | `markinsalsa` | go-like-bird | fly, go like a bird |
@@ -505,7 +515,6 @@ Each root is shown in its dictionary form. The hook is the word that suggested i
 | `palkonkampa` | outside-of-body | skin, the outside of the body |
 | `palkonmaya` | middle-of-body | belly, the middle of the body |
 | `palkonrama` | stone-of-body | bone |
-| `palkonrarenmana` | stay-from-below-of-body | sit |
 | `palontampa` | time-of-moon | month, time of the moon |
 | `panonkasa` | food-of-bread | sandwich, filled bread |
 | `pantuntaka` | tool-for-door | key |

@@ -67,7 +67,9 @@ export class References {
   leave() { this.clauses.pop(); }
 
   mark(ref) {
-    this.refs.push({ ...ref, clause: this.clauses.at(-1) });
+    this.refs.push({
+      ...ref, clause: this.clauses.at(-1), outer: this.clauses.at(-2),
+    });
 
     return `\u0002${this.refs.length - 1}\u0003`;
   }
@@ -98,6 +100,10 @@ export class References {
       if (ref.kind !== 'h') return '';
       if (inside.length) return this.within(ref, inside.at(-1));
       if (topic) {
+        // "Tom lets him stay" and "Tom wants him to stay" are two people.
+        const isOther = ref.isObject && subjects.get(ref.outer) === topic;
+        if (isOther) return wrong(ref, topic);
+
         return outer.length ? SAME : this.named(ref, topic, nouns.slice(1));
       }
       const found = this.unnamed(ref, outer, before);
@@ -161,7 +167,8 @@ export class References {
     }
     if (outer.some((other) => clash(other, ref))) return SAME;
     const isTwice = !ref.own && (!ref.isOwner || ref.isPredicate)
-      && outer.some((o) => !o.isOwner && o.clause === ref.clause);
+      && outer.some((o) => !o.isOwner && (o.clause === ref.clause
+        || (ref.isObject && o.clause === ref.outer)));
 
     return isTwice ? SAME : '';
   }

@@ -24,7 +24,7 @@ The [practice cards](https://nulsa.vercel.app/practice) follow the teaching orde
 
 ## Would more roots help?
 
-A language in the database has a plain word for 911 of the 1,460 meanings on average. So people do manage far more than Nulsa's 231. But they learn them over a lifetime. We measured what a bigger set would buy.
+A language in the database has a plain word for 911 of the 1,460 meanings on average. So people do manage far more than Nulsa has. But they learn them over a lifetime. When Nulsa had 231 roots, we measured what a bigger set would buy.
 
 | Change | Syllables saved in our translations | Similar-sounding neighbours for each root |
 | --- | --- | --- |
@@ -35,12 +35,41 @@ A language in the database has a plain word for 911 of the 1,460 meanings on ave
 
 The savings are estimates from 972 translations, if each new root replaced one of the costliest compounds. The count leaves out the sentences that Nulsa could not say, so it misses the best reason for more roots. Most of those failed for want of a thing, such as *cat* or *oak*, and no compound tells you which animal is meant.
 
-All three council members therefore gave the same answer on 30 December 2026: keep the short roots few and build with them, and add a second, open set of three-syllable roots for things that compounds can't pin down. Nobody has to learn those until they need one. Astra would start with 40, and Neon would allow 50 to 150 at most. They differ on two points:
+All three council members therefore gave the same answer on 30 December 2026: keep the short roots few and build with them, and add a second, open set of three-syllable roots for things that compounds can't pin down. The owner approved [nine more short roots](design.md#what-earns-a-root), which makes 240, and asked for a system before anything longer is added.
 
-- **Should weak roots make way?** Neon would replace ten now. Astra would replace none, because 66 short shapes are still free. Opus had planned seven swaps and now sides with Astra.
-- **May longer roots build other words?** Astra says yes, so that a kitten can be a young cat. Neon says no, so that nobody has to know them.
+## Core words and compressed words
 
-The owner has not decided yet. [The full answers](../council/37-rulings.md) are on record.
+This is a proposal. No longer root exists yet.
+
+The owner's idea is that language compresses. A "small house animal" becomes a *cat* once people talk about it often enough. So short roots should be kept for core concepts, and longer ones for compressed specifics, such as *oak* or *dog*. The core might be what a caveman would understand.
+
+We checked that last part, and it points the other way. The first two columns say how many of 41 languages have any word and a plain word. The last one says in how many of two million everyday English sentences the word turns up, with plurals, and with *puppy* and *kitten*.
+
+| Meaning | Any word | Plain word | Sentences |
+| --- | --- | --- | --- |
+| dog | 41 | 39 | 10,903 |
+| cat | 41 | 40 | 5,541 |
+| tree | 41 | 37 | 4,800 |
+| animal | 41 | 34 | 2,741 |
+| plant | 34 | 21 | 1,540 |
+| oak | 22 | 19 | 165 |
+| pine | 28 | 22 | 144 |
+
+More languages have a plain word for *dog* than for *animal*, and people say it four times as often. *Oak* depends on where you live. What sets *animal* and *tree* apart is that other words are built from them. All three council members agree with the split. Opus would draw the line by the work a word does:
+
+1. **No root** if a short compound says it and newcomers understand.
+2. **A short root** if it isn't a thing at all, such as a deed, a quality or an amount, or if at least three everyday words are built from it: *tree, bird, water*.
+3. **A longer root** if it is one kind of thing, people often need it, and no short compound tells you which: *dog, cat, oak, salt*.
+
+You could then hear which kind of word it is. On five more rules all three agree:
+
+- **Two lengths, not three.** How early you learn a word is a different question. Stages belong in the teaching order, and the first stage would hold *dog* as well as *go*.
+- **The last stage has branches.** A sailor needs *mast* and a cook needs *cumin*. No adult needs all of it.
+- **Every longer root has a description in short roots**, and it names the class. Whoever knows the short roots can ask about any word and understand the answer. The description explains the word and does not replace it: a ferret also hunts mice indoors.
+- **Its sound comes from a real language**, like the short ones. If all animals sounded alike, the words that most need telling apart would be the hardest to tell apart.
+- **Words enter one at a time**, by [a count](../experiments/missing_things.py) of how often everyday sentences need them, and after a test with newcomers. Leaving out people, places and what plainly has a compound, the things missed most are *dog, phone, cat, coffee, train, bus, table, bicycle, wine, horse, tea* and *apple*. Some of those may turn out to have a good compound.
+
+The council differs on the line itself. Astra would call a word short if our translators used it five times or built two words from it, and longer if there is any other sign of need. Neon would not give every deed and quality a short root, only the small helpers such as *should* and *enough* and whatever builds three everyday words. Neon also counts *blood* as short. [All the answers](../council/41-rulings.md) are on record.
 
 ## The ranking
 
@@ -105,7 +134,7 @@ The [whole table](../experiments/root-worth/ranking.tsv) also shows how far each
 
 **86 roots could go at the same time.** For each of them at least two of three newcomers understood the stand-in, and no stand-in needs another root that has gone. Nulsa could run on about 144 roots, with longer words. We have not tried it on sentences.
 
-We keep all 230. *Return* could be "going again", but short words for common things are worth having. The ranking now decides something else: a new root has to do better than these.
+We kept all 230. *Return* could be "going again", but short words for common things are worth having. The ranking now decides something else: a new root has to do better than these.
 
 ## What was missing
 
@@ -113,7 +142,7 @@ We took the 60 strongest gaps, asked two writers for the best compound or phrase
 
 So most of what we lacked were entries and not roots. The lexicon gained 54 compounds, among them `tayunpanta` ear, a door for hearing, `lalsonranka` tongue, a hand of the mouth, `naltonnama` win, surpassing in play, and `rankenlakwa` throw, sending from the hand.
 
-These still have no good compound: *laugh*, *salt*, *enough*, *cat*, *white*, *push*, *pull* and *allow*.
+For eight we found no good compound: *laugh*, *salt*, *enough*, *cat*, *white*, *push*, *pull* and *allow*. Six of them have been roots since 31 December 2026. *Salt* and *cat* are still missing.
 
 *Only* was the strongest case for a new root. Both writers proposed the same compound, three newcomers guessed at each version, and none understood either. The word also changes who did what. The owner chose `larna`, root 231. Four newcomers who had just read [its rule](grammar.md#meaning-rules) got it right in 44 of 48 readings.
 
@@ -133,10 +162,9 @@ Then we added the new words and tested 100 fresh everyday sentences on the same 
 
 ### What Nulsa cannot say
 
-- **Things.** Most failures lack a word for an animal, plant or object: *kitten*, *bicycle*, *oak*, *ribbon*. That will always be so. 230 roots cannot name everything, and neither do the first 230 words of any language.
-- ***Should*.** All three council members voted for `ir fansa on ye pakwa`, "it's good that you sleep". Four readers took it for "I'm glad you're sleeping".
+- **Things.** Most failures lack a word for an animal, plant or object: *kitten*, *bicycle*, *oak*, *ribbon*. That will always be so. 240 roots cannot name everything, and neither do the first 240 words of any language.
 - **Comparing amounts.** "I have more time than Tom" was read as "I am older than Tom".
-- ***Enough*, *too much* and *no more than*.** *Only* was on this list until `larna`.
+- ***No more than*.** *Only* was on this list until `larna`, and *should*, *enough* and *too much* until 31 December 2026. Our first try at *should* was `ir fansa on ye pakwa`, "it's good that you sleep". Four readers took it for "I'm glad you're sleeping".
 
 Four other gaps in the grammar turned out to have an answer already. *With*, *how long*, *how many* and *when* are now [in the grammar](grammar.md#everyday-constructions).
 
@@ -146,12 +174,12 @@ The [translate page](https://nulsa.vercel.app/translate) knows a small part of E
 
 It showed several. "Give a wall to him" came out as "give a wall to the wall", because `h-` means the first noun you say. Astra and Neon then broke it again and again, mostly with *he* and *she*, and [everything they found is written down](../council/33-rulings.md). The page now works out whom each `h-` means in the finished sentence, and refuses if that isn't who the English meant.
 
-It is small. Of the 100 fresh sentences it translates 32 and refuses the others.
+It is small. Of the 100 fresh sentences it translates 33 and refuses the others.
 
 ## Sources
 
 - Haspelmath, Martin and Uri Tadmor (eds.), 2009. *World Loanword Database*. Leipzig: Max Planck Institute for Evolutionary Anthropology. [wold.clld.org](https://wold.clld.org), CC BY 4.0. We counted its "unanalyzable" words.
 - List, Johann-Mattis and others. 2026. *Concepticon* 3.5. Leipzig: Max Planck Institute for Evolutionary Anthropology. [concepticon.clld.org](https://concepticon.clld.org), CC BY 4.0. We used the 239 lists tagged "basic" and counted each first author once.
-- Everyday sentences: [Tatoeba](https://tatoeba.org), CC BY 2.0. The numbers in [everyday.tsv](../experiments/completeness/everyday.tsv) lead to each sentence and its author.
+- Everyday sentences, and the count of two million: [Tatoeba](https://tatoeba.org), CC BY 2.0. The numbers in [everyday.tsv](../experiments/completeness/everyday.tsv) lead to each sentence and its author.
 - Structure sentences: the 218 [conlang syntax test cases](https://cofl.github.io/conlang/resources/mirror/conlang-syntax-test-cases.html), collected by Gary Shannon. We cite them by number.
 - The figures for semantic primes, Swadesh, Basic English and learners' dictionaries are from memory and have not been checked.

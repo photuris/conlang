@@ -1,5 +1,6 @@
 // Writes a parsed English clause in Nulsa, or says why it can't.
-import { role } from './englishParser.mjs';
+import { AMOUNTS, role } from './englishParser.mjs';
+import { rootsOf } from './nulsa.mjs';
 import { References, strip } from './references.mjs';
 
 /** "Him" or "they", but not "himself". */
@@ -9,6 +10,7 @@ const isTheirs = (n) => n?.owner?.base === 'h' && !n.owner.name;
 
 /** "A woman reads her book": her own, or somebody else's? Try both. */
 export function owners(clause) {
+  if (clause.should && clause.on) return owners(clause.on);
   const { subject, tail = [] } = clause;
   const isOpen = [clause.o, clause.u, ...tail.map((t) => t.place?.noun)]
     .some(isTheirs);
@@ -17,12 +19,16 @@ export function owners(clause) {
     ? [false, true] : [false];
 }
 
+const ADVICE = '“Should” can be advice or a guess here. For a guess, say '
+  + '“probably”.';
 const MODAL = '“Must”, “may” and “have to” only work in a sentence of their '
   + 'own here.';
 
 /** Would "only" shut out something else in Nulsa than it does in English? */
 function shiftsOnly({ subject, o, u, e, tail = [], ...clause }) {
   const others = [o, u, e].filter((n) => n?.only);
+  // "It's better if only Tom doesn't go" sends everybody else.
+  if (clause.should?.subject.only && clause.on) return true;
   if (!subject?.only && !others.length) return false;
   const isEvery = clause.setting?.startsWith('al ') || tail.some((t) => (
     t.setting?.startsWith('al ') || t.place?.noun.which === 'al'
@@ -40,6 +46,15 @@ function shiftsOnly({ subject, o, u, e, tail = [], ...clause }) {
 
 export const SHIFTED = 'With the rest of this sentence, “only” could shut out '
   + 'different things. Say it in two sentences.';
+
+const PEOPLE = ['narya', 'parna', 'fampa', 'rafa', 'rarma'];
+/** Can the subject be given a duty or advice? */
+const isSomebody = ({ subject, frame }) => subject?.said !== 'it'
+  && frame !== 'W' && (!['noun', 'name'].includes(subject?.type)
+    || ['narya', 'parna', 'rafa'].includes(subject.word));
+/** "Is happy" and "is here", but not "sleeps". */
+const isStatic = ({ frame, kind, word }) => frame === 'W' || kind !== 'verb'
+  || word === 'kaya';
 
 /** Reasons to refuse a clause that would come out as something else. */
 export function refusal(clause) {
@@ -64,14 +79,28 @@ export function refusal(clause) {
   if (hidden.some((n) => n?.which === 'no')) {
     return 'I would lose the “no”. Say it with “not”.';
   }
-  const { force = '', tail = [] } = clause;
+  const { force = '', tail = [], should } = clause;
   if (force && clause.unknown) return MODAL;
-  const isPerson = subject?.said !== 'it' && clause.frame !== 'W'
-    && (!['noun', 'name'].includes(subject?.type)
-      || ['narya', 'parna', 'rafa'].includes(subject.word));
-  const isState = clause.frame === 'W' || clause.kind !== 'verb'
-    || clause.word === 'kaya';
-  if (force === 'ak em ak' && (isState || !isPerson)) {
+  const isPerson = isSomebody(clause);
+  const isState = isStatic(clause);
+  if (should) {
+    const { subject: who, tail: rest } = should;
+    const isGuess = isStatic(should) || !(isSomebody(should)
+      || who.type === 'name' || PEOPLE.includes(rootsOf(who.word).at(-1)))
+      || rest.some((t) => ['kalsi', 'saryi', 'kaski'].includes(t.manner));
+    if (isGuess) return ADVICE;
+    if (denials) {
+      return 'Put the “not” in a statement: “the child should not …”.';
+    }
+  }
+  // "If you should see Tom" is no advice.
+  if ([clause.front, clause.back].some((p) => p?.[0] === 'an' && p[1].should)) {
+    return 'Leave out “should” after “if”.';
+  }
+  if (force && clause.past) {
+    return 'I can only say “must” and “may” about now.';
+  }
+  if (force === 'ak em ak' && (isState || !(isPerson || clause.isAllowed))) {
     return '“May” can be permission or chance. Say which.';
   }
   if (force && isState) {
@@ -81,9 +110,23 @@ export function refusal(clause) {
     return 'I can’t join “every” or “no” to this without changing what it '
       + 'means.';
   }
+  const manners = tail.map((t) => t.manner).filter(Boolean);
+  const isLike = clause.fixed?.[0] === 'lati';
+  if ((manners.length > 1 || isLike)
+    && manners.some((m) => AMOUNTS.includes(m))) {
+    return 'I can’t join “enough” or “too much” to “like”, “fast” or “well” '
+      + 'yet.';
+  }
   const late = tail.some((t) => t.yet || t.anymore);
   if (late && no !== 'ak') {
     return 'I would lose “yet” or “any more”. Say it with “not”.';
+  }
+
+  const { on } = clause;
+  if (clause.frame === 'lets'
+    && [on.subject, on.o, on.u, on.e].some((n) => n?.which === 'no')) {
+    return 'To let nobody do it is not to let anybody. Say “I don’t let a '
+      + 'child …”.';
   }
 
   const inner = [clause.on, clause.front?.[1], clause.back?.[1],
@@ -277,7 +320,7 @@ export class Writer {
       word: 'kaya',
       tail: [{ place: given.place }, ...(given.tail ?? [])],
     } : this.withCompany(given);
-    const { subject, tail = [], helpers = [] } = clause;
+    const { subject, tail = [], helpers = [], fixed = [] } = clause;
     (clause.notes ?? []).concat(tail.flatMap((t) => t.notes ?? []))
       .filter(Boolean).forEach((note) => this.notes.add(note));
     if (clause.past && !this.before) this.unsaid.add('that it is in the past');
@@ -312,7 +355,7 @@ export class Writer {
     ) || nouns.some((n) => n.which === 'al') || subject?.which === 'no';
     const scope = { inAl, denied: denied || Boolean(clause.no) };
     const frame = clause.frame ?? 'o';
-    const vowel = frame === 'that' ? 'e' : frame[0];
+    const vowel = ['that', 'lets'].includes(frame) ? 'e' : frame[0];
     const isWeather = frame === 'W';
     const who = subject && !isWeather ? this.noun(
       subject,
@@ -338,10 +381,11 @@ export class Writer {
       clause.front && `${clause.front[0]} ${this.clause(clause.front[1])} ux`,
       ...settings,
       ...(isBare ? [] : early),
-      who,
+      !clause.isLate && who,
       ...theirs,
       no && clause.back && this.back(clause),
       this.no(clause, no),
+      clause.isLate && who,
       ...late,
       ...(isBare ? early : []),
       ...others.filter((o) => !isOther(o)).map((o) => o.text),
@@ -349,6 +393,7 @@ export class Writer {
       clause.helper,
       ...helpers,
       ...manners,
+      ...fixed,
       this.predicate(clause),
       clause.on && `on ${this.clause(clause.on)} ux`,
       !no && clause.back && this.back(clause),

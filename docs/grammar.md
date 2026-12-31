@@ -156,6 +156,10 @@ Further conditions:
 
 Like *no longer*, it takes something for granted: that the rest of the sentence is true of what `larni` picks out. A denial leaves that standing, so `or ak larni parne marko parta` is "not only the child saw a bird". Use `larni` once in a clause. Before a noun it never means "the only child". For that, make the root the main word: `ar ul karyo larna`, this book is the only one. It shuts out other things and not larger amounts: `ar we larni rarsi karyo ralya` says that I have two books and nothing else, and not "no more than two".
 
+**Should.** `paspa` is advice, and the opener says where it comes from: `ir` from your feeling, `er` from somebody else, `ur` from your reasoning. A demand is `em`, and a duty that somebody has is `karta`. `ir ye ak paspi salsa` denies the advice to go and does not advise you to stay. To advise against something, put the denial inside: `ir paspa on ye ak salsa`. For a guess, as in "it should rain", use `kalsa`, likely.
+
+**Enough and too much.** `tarpa` meets a lower limit and `maponnama` goes beyond an upper one. They are separate, because a bath can be more than warm enough without being too hot.
+
 **Topic.** `h-` stands for the first noun or name already spoken in the sentence. Pronouns do not set the topic. If there is none, it keeps the topic of the sentence before. Inside a relative clause it stands for the noun described, and the outer topic is out of reach there. Word order therefore steers reference as well as emphasis.
 
 **Sources.** The opening source covers the whole sentence except inside clauses that name their own. Joining sources with `ax` claims both. `ar` declines to give one, and everyone can hear that it does.
@@ -210,6 +214,13 @@ If two pieces could go in the same place, say the whole sentence.
 | possession | a pronoun quality or `ralya` | `wi karyo`, my book |
 | counting | digits in `-i` | `or rarsi marko pafa` two birds fell |
 | put | `taha` with an `on` clause that ends in the place | `um ye taha on ul karyo narpontaspa` please put this book in the house |
+| should | `paspi` before the predicate | `ir ye paspi pakwa` you should sleep |
+| should not | `paspa`, be advisable, with an `on` clause that holds the denial | `ur paspa on ye ak salsa` you shouldn't go |
+| let, allow | `rasa` with an `on` clause that names the person | `ar fampe rasa on parne nalta` the parent lets the child play |
+| enough | `tarpa`, or `tarpi` before the word it measures | `ar we tarpi kaso ralya` I have enough food |
+| big enough to | `tarpi` before the quality, and an `un` clause | `ar ul maxo tarpi mawa un we ho sata` this boat is big enough for us to use |
+| too, too much | `maponnami`, beyond the limit | `or fasko maponnami karma` the water is too hot |
+| sit down, stand up | `mali` before `larsa` or `sampa` | `or parne mali larsa` the child sat down |
 | only | `larni` before what it picks out | `or larni parne ul marko parta` only the child saw this bird |
 | only if | two denials | `ar an ye ak fara ux we ak fara` if you don't come, I don't come |
 | thank you | `samenkapa` for a gift, `kapa` for anything else | `ir we yu kapa` I feel joy toward you |
@@ -228,6 +239,6 @@ If two pieces could go in the same place, say the whole sentence.
 - Forgetting the `-a` word used to be an error. Now it makes a short reply, and the checker can only point that out.
 - The checker can't tell a time from a place. Once a reply brings a new setting, it lets no `ox` rely on an earlier setting with `al`, and the speaker has to say the whole sentence.
 - `falsa`, full, and `falta`, lack, are nearly opposites and one consonant apart. Avoid pairs such as `faskonfalsa` and `faskonfalta`.
-- Nulsa can't yet say *should*, *enough*, *too much* or *no more than*, or compare amounts, as in "more time than Tom". For *should* and for amounts we tried a recipe on four readers, and none of them understood it. See [which roots earn their place](roots.md#what-nulsa-cannot-say).
+- Nulsa can't yet say *no more than*, or compare amounts, as in "more time than Tom". For amounts we tried a recipe on four readers, and none of them understood it. See [which roots earn their place](roots.md#what-nulsa-cannot-say).
 - `e` covers both natural origin and official act. Neon objects to this, and the objection stands.
 - `ox` tells dimensions apart by the exact word. Two `al` nouns with the same word and the same ending cannot be distinguished without a compound.

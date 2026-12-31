@@ -11,7 +11,7 @@ const LEFT_OUT = new Set((
 test('no word is dropped in silence', () => {
   const extras = [
     '', 'always', 'never', 'still', 'already', 'almost', 'must', 'must not',
-    'can', 'can not', 'may', 'will not',
+    'can', 'can not', 'may', 'will not', 'should', 'should not',
   ];
   const ends = [
     '', 'again', 'quickly', 'today', 'every day', 'with Tom', 'in the house',
@@ -19,7 +19,7 @@ test('no word is dropped in silence', () => {
   ];
   const deeds = ['eat', 'see the bird', 'want to sleep', 'love my big dog',
     'give the small book to Tom', 'think that Mary sleeps',
-    'see only the bird'];
+    'see only the bird', 'eat enough food', 'let Tom sleep'];
   const who = ['I', 'my friends', 'two birds', 'only my friends'];
   const key = (text) => said(text, { picks: Array(9).fill('il') })
     ?.toSorted().join();

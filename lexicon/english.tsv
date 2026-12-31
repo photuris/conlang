@@ -528,7 +528,7 @@ snow	verb	ralpanmafa	W
 leave	verb	salsa	e	left left	Said as “go”.	
 explain	verb	famontaha	eo+e			
 kill	verb	marontaha	eo			
-sit	verb	palkonrarenmana	e	sat sat		
+sit	verb	larsa	e	sat sat		
 run	verb	tantansalsa	eu	ran run		run fast
 throw	verb	rankenlakwa	eou	threw thrown		
 clean	verb	nafontaha	eo			
@@ -599,3 +599,15 @@ near	place	laha
 by	place	laha				
 beside	place	laha				
 outside	place	kampa				
+white	quality	maspa	o			
+enough	quality	tarpa	o			
+laugh	verb	lafa	e			
+push	verb	palsa	eou			
+pull	verb	larka	eou			
+allow	verb	rasa	lets			permit
+let	verb	rasa	lets	let let		permit
+sit down	verb	mali larsa	e	sat sat		
+stand	verb	sampa	e	stood stood		
+stand up	verb	mali sampa	e	stood stood		
+enough	manner	tarpa				
+too much	manner	maponnama				

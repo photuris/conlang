@@ -1,0 +1,43 @@
+id	meant	luna	haiku	hydrogen	deepseek
+n01	The child laughed.	yes	yes	yes	yes
+n02	Please don't laugh.	yes	yes	yes	yes
+n03	My money is enough.	yes	yes	yes	yes
+n04	I have enough food.	yes	yes	yes	yes
+n05	This bag is big enough for me to carry my clothes.	no	no	yes	yes
+n06	The child is old enough to work.	yes	yes	yes	yes
+n07	The water is too hot.	no	yes	yes	no
+n08	The food is too sweet, or only sweeter than it needs to be: a trial.	enough	too	too	too
+n09	I ate too much food.	no	yes	yes	yes
+n10	The parent allows the child to play. Our mistake: he is the parent.	child plays	parent plays	parent plays	child plays
+n11	Do you allow me to go?	yes	yes	yes	yes
+n12	The child is allowed to drink this water.	no	yes	yes	yes
+n13	The friend doesn't let me sleep.	yes	yes	yes	yes
+n14	Please push this door.	yes	yes	yes	yes
+n15	The friend pulled a boat to land.	yes	yes	yes	yes
+n16	My house is white.	yes	yes	yes	yes
+n17	A white bird saw a black bird.	yes	yes	yes	yes
+n18	You should sleep.	no	yes	yes	yes
+n19	A trial: is duty enough to say should?	duty	dutifully	duty	ought
+n20	I'm told I should drink this medicine.	no	yes	yes	yes
+n21	A trial of ak paspi: advice denied, or advice against?	shouldn't	shouldn't	shouldn't	shouldn't
+n22	I reckon you should not go.	yes	yes	yes	yes
+n23	Should I wait?	yes	yes	yes	yes
+n24	Please sit here.	yes	yes	yes	yes
+n25	The child sat down.	no	yes	yes	yes
+n26	Somebody is standing near the door.	no	yes	yes	yes
+n27	Please stand up.	yes	yes	yes	yes
+n28	A trial: is duty enough to say should?	dutifully	dutifully	duty	ought
+m01	The mother lets my friend stay.	yes	yes	yes	yes
+m02	I don't let you take this book.	yes	yes	yes	yes
+m03	This house is too small.	yes	yes	yes	yes
+m04	I drink too much.	yes	yes	yes	yes
+m05	You have too many books.	yes	yes	yes	yes
+m06	This boat is big enough for us to use.	yes	yes	yes	yes
+m07	My water isn't hot enough.	yes	yes	yes	yes
+m08	You shouldn't wait.	yes	yes	yes	yes
+m09	You aren't advised to wait. That doesn't advise against it.	no	yes	no	no
+m10	The doctor stood up.	yes	yes	yes	yes
+m11	Please sit down.	yes	yes	yes	yes
+m12	Every child is allowed to play.	yes	yes	yes	yes
+m13	The water is hot enough, and not too hot.	yes	yes	yes	yes
+m14	Is your house big enough?	yes	yes	yes	yes
